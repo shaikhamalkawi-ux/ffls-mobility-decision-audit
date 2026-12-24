@@ -1,0 +1,7 @@
+# R02 analysis contract (25 December 2026)
+Written before reading second-source results. R01 results already known.
+- Retain DC UCI R01 train/test years and eligibility (2011/2012, 5 source working days). Add Chicago City Divvy 2018/2019 daily counts by membership using official data portal (or operator archives). Monday–Sunday, complete within year, Mon–Fri vs Sat–Sun; holiday definition differs from UCI. Also rerun UCI using weekdays/weekends for sensitivity. No use of holdout composition in fit.
+- Prespecify same R01 full 6 coefficient scales and 5 RHS stress levels; thresholds 65%, 75%, 85%. For external source the whole grid is confirmatory replication of the R01 declared grid, not statistical preregistration or an operational threshold selection.
+- Compare R01 rectangular gate, new observed-total-constrained gate, exact-core, each convention, center and pooled prior. Count issued/incorrect, truth coverage in common support union/intersection and in individual support bands. Report full grid and nonzero coefficient/RHS subset; do not optimize parameter choices. Assess center baseline absolute share MAE and report negative centers.
+- New theorem: exact mass-conditioned share interval, nesting for proportional symmetric RHS stress, exact joint admissibility interval (including zero center components). Verify with rational arithmetic and separate JS evaluator.
+- Data minimization: public daily membership-count derived tables only, source attribution and checksum; never redistribute trip-level data.

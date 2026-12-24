@@ -8,4 +8,24 @@ function inv(A,b){const [[a,c],[d,e]]=A,det=sub(times(a,e),times(c,d));return [d
 function candidate(A,M,N,b,h,k){const x=inv(A,b),y=inv(A,vsub(sc(F(k),h),mv(M,x))),z=inv(A,vsub(sc(F(k),h),mv(N,x))),L=vsub(x,y),U=vadd(x,z);return {x,y,z,L,U,valid:[...x,...y,...z,...L].every(ge)}}
 function decision(c,t){if(!c.valid)return 'invalid';if(sum(c.L)[0]<=0n)return 'uncertain';let u=sub(F(1),t),lo=sub(times(u,c.L[1]),times(t,c.U[0])),hi=sub(times(u,c.U[1]),times(t,c.L[0]));return ge(lo)?'above':!ge(hi)?'below':'uncertain'}
 function compute(data,week,s,e,t){const m=data.metadata,A=m.A.map(r=>r.map(parse)),M=m.M0.map(r=>sc(parse(s),r.map(parse))),N=m.N0.map(r=>sc(parse(s),r.map(parse))),b=week.b.map(parse),h=sc(parse(e),b),a=candidate(A,M,N,b,h,1),d=candidate(A,M,N,b,h,4),th=parse(t),da=decision(a,th),dd=decision(d,th),truth=div(parse(week.actual[1]),parse(week.actual[0]+week.actual[1])),core=a.valid&&d.valid?(a.y.every((v,i)=>sub(v,d.y[i])[0]===0n)&&a.z.every((v,i)=>sub(v,d.z[i])[0]===0n)?'shared':'identity_fragility'):a.valid!==d.valid?'admissibility_fragility':'all_invalid',gate=da===dd&&['above','below'].includes(da)?da:'defer';return {a,d,da,dd,truth,actual:ge(sub(truth,th))?'above':'below',core,gate}}
-if(typeof module!=='undefined')module.exports={compute,num};
+
+const maxF=(a,b)=>ge(sub(a,b))?a:b,minF=(a,b)=>ge(sub(a,b))?b:a;
+function massBounds(c,T){
+ if(!c.valid||T[0]<=0n)return null;
+ const lo=maxF(c.L[1],sub(T,c.U[0])),hi=minF(c.U[1],sub(T,c.L[0]));
+ if(!ge(sub(hi,lo)))throw Error('Empty mass slice');
+ return [div(lo,T),div(hi,T)];
+}
+function intervalDecision(v,t,valid){
+ if(!valid)return 'invalid';
+ if(!v)return 'uncertain';
+ return ge(sub(v[0],t))?'above':!ge(sub(v[1],t))?'below':'uncertain';
+}
+function inside(v,p){return !!v&&ge(sub(p,v[0]))&&ge(sub(v[1],p))}
+function computeR02(data,week,s,e,t){
+ const r=compute(data,week,s,e,t),T=parse(week.b.reduce((a,b)=>a+b,0)),th=parse(t);
+ const m1=massBounds(r.a,T),m4=massBounds(r.d,T),q1=intervalDecision(m1,th,r.a.valid),q4=intervalDecision(m4,th,r.d.valid);
+ const massgate=q1===q4&&['above','below'].includes(q1)?q1:'defer';
+ return {...r,m1,m4,q1,q4,massgate,massTruth:r.a.valid&&r.d.valid&&inside(m4,r.truth),commonTruth:r.a.valid&&r.d.valid&&inside(m1,r.truth)};
+}
+if(typeof module!=='undefined')module.exports={compute,computeR02,num};

@@ -1,0 +1,4 @@
+const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..'),{computeR02}=require('../docs/solver.js'),data=require('../docs/experiment.json');
+const rows=fs.readFileSync(path.join(root,'results/decision_audit.csv'),'utf8').trim().split(/\r?\n/),h=rows.shift().split(',');let n=0;
+for(const line of rows){let r=Object.fromEntries(line.split(',').map((a,i)=>[h[i],a])),d=data[r.source],w=d.weeks.find(w=>w.week===r.week),o=computeR02(d,w,r.coefficient_scale,r.rhs_stress,r.threshold);for(const [a,b] of [['da','M'],['dd','TA'],['gate','gate'],['core','core'],['actual','actual'],['q1','mass1'],['q4','mass4'],['massgate','massgate'],['massTruth','mass_truth'],['commonTruth','common_truth']]){let v=typeof o[a]==='boolean'?String(+o[a]):o[a];if(v!==r[b])throw Error('Mismatch '+a+' '+JSON.stringify(r));n++}}
+console.log('Python/JS categorical checks:',n)
