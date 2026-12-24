@@ -1,0 +1,11 @@
+/* Exact rational arithmetic for the two-convention audit. No network dependencies. */
+const gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b);
+const F=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(!b)throw Error('zero denominator');if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]};
+const parse=s=>{let x=String(s);if(x.includes('/'))return F(...x.split('/'));if(x.includes('.')){let [a,b]=x.split('.');return F(a+b,10n**BigInt(b.length))}return F(x)};
+const add=(x,y)=>F(x[0]*y[1]+y[0]*x[1],x[1]*y[1]), neg=x=>F(-x[0],x[1]), sub=(x,y)=>add(x,neg(y)), times=(x,y)=>F(x[0]*y[0],x[1]*y[1]), div=(x,y)=>F(x[0]*y[1],x[1]*y[0]), num=x=>Number(x[0])/Number(x[1]), sum=v=>v.reduce(add,F(0)), ge=x=>x[0]>=0n;
+const vsub=(x,y)=>x.map((v,i)=>sub(v,y[i])), vadd=(x,y)=>x.map((v,i)=>add(v,y[i])), sc=(x,v)=>v.map(y=>times(x,y)), mv=(A,v)=>A.map(r=>sum(r.map((x,i)=>times(x,v[i]))));
+function inv(A,b){const [[a,c],[d,e]]=A,det=sub(times(a,e),times(c,d));return [div(sub(times(e,b[0]),times(c,b[1])),det),div(sub(times(a,b[1]),times(d,b[0])),det)]}
+function candidate(A,M,N,b,h,k){const x=inv(A,b),y=inv(A,vsub(sc(F(k),h),mv(M,x))),z=inv(A,vsub(sc(F(k),h),mv(N,x))),L=vsub(x,y),U=vadd(x,z);return {x,y,z,L,U,valid:[...x,...y,...z,...L].every(ge)}}
+function decision(c,t){if(!c.valid)return 'invalid';if(sum(c.L)[0]<=0n)return 'uncertain';let u=sub(F(1),t),lo=sub(times(u,c.L[1]),times(t,c.U[0])),hi=sub(times(u,c.U[1]),times(t,c.L[0]));return ge(lo)?'above':!ge(hi)?'below':'uncertain'}
+function compute(data,week,s,e,t){const m=data.metadata,A=m.A.map(r=>r.map(parse)),M=m.M0.map(r=>sc(parse(s),r.map(parse))),N=m.N0.map(r=>sc(parse(s),r.map(parse))),b=week.b.map(parse),h=sc(parse(e),b),a=candidate(A,M,N,b,h,1),d=candidate(A,M,N,b,h,4),th=parse(t),da=decision(a,th),dd=decision(d,th),truth=div(parse(week.actual[1]),parse(week.actual[0]+week.actual[1])),core=a.valid&&d.valid?(a.y.every((v,i)=>sub(v,d.y[i])[0]===0n)&&a.z.every((v,i)=>sub(v,d.z[i])[0]===0n)?'shared':'identity_fragility'):a.valid!==d.valid?'admissibility_fragility':'all_invalid',gate=da===dd&&['above','below'].includes(da)?da:'defer';return {a,d,da,dd,truth,actual:ge(sub(truth,th))?'above':'below',core,gate}}
+if(typeof module!=='undefined')module.exports={compute,num};
