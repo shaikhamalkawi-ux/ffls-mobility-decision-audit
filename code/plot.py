@@ -15,6 +15,7 @@ for i in range(len(scale)):
 ax[0].set_xticks(range(5),[f'{x*100:g}%'for x in stress]);ax[0].set_yticks(range(6),[str(x)for x in scale]);ax[0].set_xlabel('RHS stress');ax[0].set_ylabel('Coefficient-envelope scale');ax[0].set_title('(a) Both admissible, distinct solutions')
 primary=[r for r in rr if float(r['scale'])==0 and float(r['threshold'])==.75]
 issued=np.array([int(r['gate_issued']) for r in primary]);er=np.array([int(r['gate_errors']) for r in primary]);x=np.arange(5)
-ax[1].bar(x,issued-er,label='Correct issued',color='#2c8277');ax[1].bar(x,er,bottom=issued,label='Wrong issued',color='#c56442');ax[1].bar(x,41-issued,bottom=issued,color='#e0e8ec',label='Deferred')
+ax[1].bar(x,issued-er,label='Correct issued',color='#2c8277');ax[1].bar(x,er,bottom=issued-er,label='Wrong issued',color='#c56442');ax[1].bar(x,41-issued,bottom=issued,color='#e0e8ec',label='Deferred')
 ax[1].set_xticks(x,[f'{e*100:g}%'for e in stress]);ax[1].set_xlabel('RHS stress (coefficient scale 0)');ax[1].set_ylabel('Held-out weeks');ax[1].set_ylim(0,44);ax[1].legend(loc='upper center',bbox_to_anchor=(.5,-.25),ncol=2,frameon=False,fontsize=7);ax[1].set_title('(b) Decision audit at threshold 75%')
+(root/'manuscript').mkdir(exist_ok=True)
 fig.savefig(root/'manuscript'/'decision_audit.pdf',bbox_inches='tight')
