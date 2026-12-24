@@ -29,3 +29,30 @@ function computeR02(data,week,s,e,t){
  return {...r,m1,m4,q1,q4,massgate,massTruth:r.a.valid&&r.d.valid&&inside(m4,r.truth),commonTruth:r.a.valid&&r.d.valid&&inside(m1,r.truth)};
 }
 if(typeof module!=='undefined')module.exports={compute,computeR02,num};
+
+// R03 independent vertex-enumeration implementation of total-band share range.
+const cmp=(a,b)=>ge(sub(a,b));
+function bandVertices(c,a,b){
+ if(!c.valid||a[0]<=0n||!cmp(b,a))return null;
+ const L=c.L,U=c.U,ps=[];
+ function put(q,r){let T=add(q,r);if(cmp(q,L[0])&&cmp(U[0],q)&&cmp(r,L[1])&&cmp(U[1],r)&&cmp(T,a)&&cmp(b,T))ps.push(div(r,T))}
+ for(const q of [L[0],U[0]])for(const r of [L[1],U[1]])put(q,r);
+ for(const t of [a,b]){for(const q of [L[0],U[0]])put(q,sub(t,q));for(const r of [L[1],U[1]])put(sub(t,r),r)}
+ if(!ps.length)return null;
+ return [ps.reduce(minF),ps.reduce(maxF)]
+}
+function baseR03(data,week,s,e){
+ const m=data.metadata,chosen=m.mode==='monthly'?m.month_models[String(week.month)]:m;
+ const r=computeR02({metadata:chosen},week,s,e,'0.75');
+ return {...r,T:parse(week.b.reduce((a,b)=>a+b,0))};
+}
+function bandR03(r,delta){
+ const d=parse(delta),a=times(sub(F(1),d),r.T),b=times(add(F(1),d),r.T);
+ return {...r,lo:a,hi:b,v1:bandVertices(r.a,a,b),v4:bandVertices(r.d,a,b)}
+}
+function queryR03(r,t){
+ const th=parse(t),da=decision(r.a,th),dd=decision(r.d,th),q1=intervalDecision(r.m1,th,r.a.valid),q4=intervalDecision(r.m4,th,r.d.valid),b1=intervalDecision(r.v1,th,r.a.valid),b4=intervalDecision(r.v4,th,r.d.valid);
+ const g=(a,b)=>a===b&&['above','below'].includes(a)?a:'defer';
+ return {...r,da,dd,q1,q4,b1,b4,gate:g(da,dd),massgate:g(q1,q4),bandgate:g(b1,b4),bandTruth:r.a.valid&&r.d.valid&&inside(r.v4,r.truth),joint:r.a.valid&&r.d.valid,actual:ge(sub(r.truth,th))?'above':'below'}
+}
+if(typeof module!=='undefined')module.exports={baseR03,bandR03,queryR03,num,bandVertices};

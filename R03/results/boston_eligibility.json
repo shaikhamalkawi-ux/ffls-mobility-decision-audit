@@ -1,0 +1,17 @@
+{
+  "observed_days": 731,
+  "excluded": [
+    [
+      "2015-12-28",
+      "incomplete or cross-year",
+      3
+    ],
+    [
+      "2016-12-26",
+      "incomplete or cross-year",
+      7
+    ]
+  ],
+  "eligible": 103,
+  "missing_dates": []
+}

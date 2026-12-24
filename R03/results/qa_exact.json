@@ -1,0 +1,11 @@
+{
+  "vertex": 198300,
+  "zero_band": 39660,
+  "box_inclusion": 50685,
+  "arithmetic_nesting": 18990,
+  "threshold_breakpoint": 594900,
+  "box_preservation": 27175,
+  "band_implies_exact": 31212,
+  "wrong_outside": 10896,
+  "nested_bands": 40548
+}

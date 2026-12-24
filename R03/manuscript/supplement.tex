@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,graphicx,url}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\title{Supplementary Material\\Interval-Mass Decision Certificates for Fully Fuzzy Linear Systems: Cross-Network Audit of Three Bike-Sharing Systems}
+\author{}
+\date{R03 --- 25 December 2026}
+\begin{document}
+\maketitle
+\section{Source provenance and independent evidence}
+Washington, DC: UCI Bike Sharing, DOI \url{https://doi.org/10.24432/C5W894}, CC BY 4.0. Official archive \url{https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip}; SHA-256 \url{b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401}. Original day.csv SHA-256 \url{a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be}. All 731 dates unique with class counts summing to total. Calendar weekdays: 51/52 training/test weeks; workday sensitivity: 42/41, overlapping observations.
+\par Chicago: eight official Divvy quarterly archives, \url{https://divvybikes.com/system-data}; terms \url{https://divvybikes.com/data-license-agreement}; index \url{https://divvy-tripdata.s3.amazonaws.com/index.html}. Records are counted by local start date and Customer/Subscriber label; trip ID uniqueness checked within each archive. Total 7,421,086 records, 730 dates. 103 complete calendar weeks (52/51). The archive hashes identify source bytes.
+\input{divvy_archives.tex}
+\par Boston: all 24 official Hubway monthly archives in 2016--2017, available through Bluebikes \url{https://bluebikes.com/system-data}, provider index \url{https://s3.amazonaws.com/hubway-data/index.html}; terms \url{https://bluebikes.com/data-license-agreement}. Each archived CSV is checked for its month, parseable local start date and exact class vocabulary; no trip ID is present and uniqueness is not asserted. The record counts sum to 2,549,977 across 731 observed dates, with 51 training and 52 testing weeks. Excluded 10 days from two incomplete/cross-year Monday-start weeks. No synthetic data, interpolation, trip-level redistribution or duration filtering. The provider may itself filter the recorded trip population. Exact archive URLs, byte sizes, member names and individual SHA-256 values are provided in \texttt{data/boston\_manifest.json}; daily study checksum is recorded for regeneration. All three sources retrieved on 25 December 2026 (UAE date).
+\input{boston_archives.tex}
+\section{Frozen analysis and coefficients}
+The R03 analysis contract was written before seeing Boston observations. Its training year is 2016 and holdout 2017; Chicago 2018/2019; DC 2011/2012. The calendar weekday split is applied identically in each network. Transfer uses origin training profiles, elementwise ranges and historical shares, with no target training or target class labels. Only test row marginals enter inversion; test labels are reserved for evaluation. All 9 ordered pairs and 3 local monthly fits are included, plus legacy DC working-day sensitivity. Local month-specific fitting pools training weeks by Monday month; fallback for under two weeks or singularity is predeclared (none occurred). Source years differ, so city and period effects cannot be isolated. Exact fractions of pooled matrices and all monthly profiles, prior shares, spreads and determinants are in \texttt{results/metadata.json}. 
+\par Full grid: coefficient scales 0, .05, .10, .25, .50, 1; symmetric RHS stress 0, .025, .05, .10, .20; threshold .65, .75, .85; relative total half-widths 0, .025, .05, .10, .20. Bands are centered on the observed total and are not an empirically estimated uncertainty model. Repeated network-weeks support descriptive comparisons, not independent-sample significance.
+\section{Proof details and independent verification}
+For admitted nonnegative rectangular endpoints, feasible sums form the closed interval $J=[\max(a,L_1+L_2),\min(b,U_1+U_2)]$. If nonempty, a feasible share at each $S\in J$ has endpoints $\max(L_2/S,1-U_1/S)$ and $\min(U_2/S,1-L_1/S)$. The first is minimized when its two functions exchange dominance (at $S=U_1+L_2$) or at the nearest feasible endpoint. The second is maximized at the clamped $L_1+U_2$. Degenerate boxes or zero endpoints satisfy the same monotonicity; the positive lower band avoids division by zero. Convexity and continuity establish all intermediate values. For threshold $t$, violation of uniform above requires a feasible $S$ strictly inside $(L_2/t,U_1/(1-t))$; violation of uniform below requires a feasible $S$ in $[L_1/(1-t),U_2/t]$. Empty or reversed breakpoint intervals obey the standard set convention. Equality is above.
+\par The independent oracle enumerates corners inside the band, intersections of vertical/horizontal edges with both sum lines and endpoints in degenerate cases. A linear-fractional function with strictly positive denominator takes its extrema on polygon vertices: along a segment it is a convex combination of the endpoint ratios weighted by the positive denominators. Thus the oracle is independent of clamped breakpoint logic.
+\par Proportional symmetric RHS stress gives $y_k=k\epsilon x-p,z_k=k\epsilon x-r$, with $p=A^{-1}Mx,r=A^{-1}Nx$. Both spreads nonnegative and $x-y_k\ge0$ give the joint admissibility window in the paper. A zero center requires $p_i=0,r_i\le0$; any negative center invalidates the candidate. Under joint admission, the $k=4$ support contains the $k=1$ support, and intersection with an identical band preserves inclusion. Changing the band does not change the fuzzy solution or admission. An error implies the observed share lies outside the admitted outer interval when the observed sum is in the band; the converse is false.
+\section{All network-pair diagnostics}
+The table gives share MAEs on all test weeks in percentage points; Neg. counts inversion centers with a negative coordinate. Monthly profiles use local earlier-year weeks only. Chicago-to-Boston performs better than Boston's pooled inversion, but Boston monthly inversion worsens substantially. No model selection is made from this outcome.
+\input{metadata_tables.tex}
+\section{Complete scenario outcomes}
+The following table shows issued/errors for every network pair at $t=.75$ with both scales positive. Each band uses the same systems; $n$ and jointly admissible count are unchanged by band width. The full summary retains every grid point, including both single conventions, priors and center inversion, containment, admission, and all thresholds. An empty issue set has no defined conditional error fraction. The certificate JSONL retains fraction endpoints and all bands.
+\input{results_tables.tex}
+\section{Reproduction and quality assurance}
+\begin{enumerate}
+\item Run \texttt{python code/fetch\_data.py}; for Chicago and Boston use \texttt{python code/aggregate\_divvy.py ARCHIVES --download} and \texttt{python code/aggregate\_boston.py ARCHIVES --download}. Compare source hashes and derived checksums. Source terms apply; CC0 covers original code only.
+\item Run \texttt{python code/audit\_r03.py}: 19,830 systems and 297,450 queries. Logged counters include 198,300 vertex comparisons, 39,660 exact-total checks, 50,685 box inclusion checks, 18,990 arithmetic nesting checks, 594,900 threshold breakpoint checks, 27,175 box-preservation checks, 31,212 band-implies-exact checks, 10,896 erroneous-issue/outside checks and 40,548 adjacent-band nesting checks. These are executed assertions, not independent observations.
+\item Run \texttt{python code/test\_band\_theorem.py}: 17,069 additional exact assertions on arbitrary boxes, ties and widening (3,000 vertex, 1,719 widening, 12,350 breakpoint/tie). Run \texttt{node code/test\_browser.js}: 2,677,050 categorical comparisons of nine fields over 297,450 queries, all matched. JavaScript uses independent vertex enumeration; both engines use rational arithmetic and no clipping.
+\item Run \texttt{python code/plot\_r03.py}; the figure requires matplotlib and pandas. Start a local server in the project directory with \texttt{python -m http.server 8000 --directory docs}. Select network configuration, week, scale, stress, band and threshold.
+\end{enumerate}
+\begin{center}\small
+\begin{tabular}{lp{.54\linewidth}}\toprule
+Artifact & Content\\\midrule
+\texttt{PROTOCOL.md} & Frozen design before new source inspection\\
+\texttt{data/*manifest.json} & Source archives, bytes, SHA-256 and counts\\
+\texttt{results/weekly\_observations.csv} & Aggregated weekly class and day-type evidence\\
+\texttt{results/metadata.json} & Exact profiles, spread ranges, counts, MAE\\
+\texttt{results/decision\_audit.csv} & All 297,450 query decisions and truth flags\\
+\texttt{results/exact\_certificates.jsonl} & Exact candidates and band share intervals\\
+\texttt{results/scenario\_summary.csv} & Full scenario-level coverage/error counts\\
+\texttt{results/qa\_exact.json} & Exact verification assertion counts\\
+\texttt{results/qa\_browser.log} & Independent JS/Python agreement\\
+\texttt{docs/} & Application and compact scenario evidence\\
+\bottomrule
+\end{tabular}\end{center}
+\end{document}

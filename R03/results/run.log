@@ -1,0 +1,14 @@
+DC_to_DC_pooled 51 52 0.14525266102177295 {'negative_centers': 12, 'shared': 40, 'identity_fragility': 233, 'all_invalid': 1086, 'admissibility_fragility': 201}
+DC_to_Chicago_pooled 51 51 0.3121966609915272 {'negative_centers': 29, 'all_invalid': 1296, 'shared': 22, 'identity_fragility': 119, 'admissibility_fragility': 93}
+DC_to_Boston_pooled 51 52 0.24701764259575792 {'negative_centers': 30, 'all_invalid': 1342, 'shared': 22, 'identity_fragility': 110, 'admissibility_fragility': 86}
+Chicago_to_DC_pooled 52 52 0.1924490355689864 {'negative_centers': 4, 'shared': 48, 'identity_fragility': 318, 'all_invalid': 898, 'admissibility_fragility': 296}
+Chicago_to_Chicago_pooled 52 51 0.18323016095109937 {'negative_centers': 21, 'all_invalid': 1143, 'shared': 30, 'identity_fragility': 188, 'admissibility_fragility': 169}
+Chicago_to_Boston_pooled 52 52 0.1528713469992418 {'negative_centers': 14, 'all_invalid': 1097, 'shared': 38, 'identity_fragility': 230, 'admissibility_fragility': 195}
+Boston_to_DC_pooled 51 52 0.3063039560338017 {'negative_centers': 3, 'shared': 49, 'identity_fragility': 320, 'all_invalid': 926, 'admissibility_fragility': 265}
+Boston_to_Chicago_pooled 51 51 0.24223750362092328 {'negative_centers': 20, 'all_invalid': 1154, 'shared': 31, 'identity_fragility': 188, 'admissibility_fragility': 157}
+Boston_to_Boston_pooled 51 52 0.2213796288678094 {'negative_centers': 13, 'all_invalid': 1108, 'shared': 39, 'identity_fragility': 232, 'admissibility_fragility': 181}
+DC_to_DC_monthly 51 52 0.1287612226591159 {'negative_centers': 8, 'shared': 44, 'identity_fragility': 396, 'all_invalid': 849, 'admissibility_fragility': 271}
+Chicago_to_Chicago_monthly 52 51 0.1615363640353486 {'negative_centers': 15, 'all_invalid': 884, 'shared': 36, 'identity_fragility': 383, 'admissibility_fragility': 227}
+Boston_to_Boston_monthly 51 52 0.4132908815028276 {'negative_centers': 15, 'all_invalid': 900, 'shared': 37, 'identity_fragility': 400, 'admissibility_fragility': 223}
+DC-workday_to_DC-workday_pooled 42 41 0.12623805343321085 {'negative_centers': 4, 'shared': 37, 'identity_fragility': 208, 'all_invalid': 808, 'admissibility_fragility': 177}
+TOTAL SYSTEMS 19830 QUERIES 297450 CHECKS {'vertex': 198300, 'zero_band': 39660, 'box_inclusion': 50685, 'arithmetic_nesting': 18990, 'threshold_breakpoint': 594900, 'box_preservation': 27175, 'band_implies_exact': 31212, 'wrong_outside': 10896, 'nested_bands': 40548}

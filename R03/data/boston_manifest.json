@@ -1,0 +1,249 @@
+{
+  "source": "Official Hubway archives hosted by Bluebikes; study evidence only",
+  "archives": [
+    {
+      "archive": "201601-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201601-hubway-tripdata.zip",
+      "sha256": "88339cd5a5464245129a4675d245953274c34d7ab03fb3290da42047e6ee9ae7",
+      "size": 288017,
+      "member": "201601-hubway-tripdata.csv",
+      "rows": 12055,
+      "customer": 2776,
+      "subscriber": 9279
+    },
+    {
+      "archive": "201602-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201602-hubway-tripdata.zip",
+      "sha256": "1f473473f2faec38df219e5f1ce7af3cd17a71e72920d16a975def3ae8caa936",
+      "size": 280624,
+      "member": "201602-hubway-tripdata.csv",
+      "rows": 14643,
+      "customer": 3122,
+      "subscriber": 11521
+    },
+    {
+      "archive": "201603-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201603-hubway-tripdata.zip",
+      "sha256": "7e71e80274f98478212a8087cdd0ef1785c723907821e6bfd6b24cf45680832a",
+      "size": 1090720,
+      "member": "201603-hubway-tripdata.csv",
+      "rows": 41277,
+      "customer": 13159,
+      "subscriber": 28118
+    },
+    {
+      "archive": "201604-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201604-hubway-tripdata.zip",
+      "sha256": "d380ce6f3323d174115ee57dde40130f48540aec14e911db0345d575b145dddd",
+      "size": 2361994,
+      "member": "201604-hubway-tripdata.csv",
+      "rows": 84262,
+      "customer": 27548,
+      "subscriber": 56714
+    },
+    {
+      "archive": "201605-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201605-hubway-tripdata.zip",
+      "sha256": "0357707c8a98ebcd0182bc2eeaf9356f6d85fe74d73863758138619aa94f21fd",
+      "size": 3118186,
+      "member": "201605-hubway-tripdata.csv",
+      "rows": 129260,
+      "customer": 28539,
+      "subscriber": 100721
+    },
+    {
+      "archive": "201606-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201606-hubway-tripdata.zip",
+      "sha256": "9e4871887d06b9c7ded1a6119e83f3ca7e8370a3fdebca6b711321691f85d968",
+      "size": 3970661,
+      "member": "201606-hubway-tripdata.csv",
+      "rows": 164667,
+      "customer": 34912,
+      "subscriber": 129755
+    },
+    {
+      "archive": "201607-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201607-hubway-tripdata.zip",
+      "sha256": "14368060f63b9037870f4b489c53ec0d244ac483186ed6f07ba5e5917645f42d",
+      "size": 4835779,
+      "member": "201607-hubway-tripdata.csv",
+      "rows": 167385,
+      "customer": 38988,
+      "subscriber": 128397
+    },
+    {
+      "archive": "201608-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201608-hubway-tripdata.zip",
+      "sha256": "202726441738fa2259c599ba3ec32febf9b40f28ca831cee72182ac175b995c2",
+      "size": 5067259,
+      "member": "201608-hubway-tripdata.csv",
+      "rows": 174198,
+      "customer": 37758,
+      "subscriber": 136440
+    },
+    {
+      "archive": "201609-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201609-hubway-tripdata.zip",
+      "sha256": "6bb1e74d1874a3e2d5c539ab54c9e043dbc54c6c11f162cd44a1c9004bdf29a9",
+      "size": 4856663,
+      "member": "201609-hubway-tripdata.csv",
+      "rows": 165690,
+      "customer": 31506,
+      "subscriber": 134184
+    },
+    {
+      "archive": "201610-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201610-hubway-tripdata.zip",
+      "sha256": "25aa8945c5186d91bf75cf5f76766a2a76f71d26fe19e160f038da668475afb5",
+      "size": 4075832,
+      "member": "201610-hubway-tripdata.csv",
+      "rows": 137865,
+      "customer": 19916,
+      "subscriber": 117949
+    },
+    {
+      "archive": "201611-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201611-hubway-tripdata.zip",
+      "sha256": "e75be35bb1dec9165efd88be7c36c0d7851559a0b3e16d9a69f56ed552d33b3d",
+      "size": 2981482,
+      "member": "201611-hubway-tripdata.csv",
+      "rows": 99910,
+      "customer": 11274,
+      "subscriber": 88636
+    },
+    {
+      "archive": "201612-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201612-hubway-tripdata.zip",
+      "sha256": "7c85230cf7be350a53e87e9c415366ec0f59fa94e2dd143021c553b423f43776",
+      "size": 1335967,
+      "member": "201612-hubway-tripdata.csv",
+      "rows": 44991,
+      "customer": 2766,
+      "subscriber": 42225
+    },
+    {
+      "archive": "201701-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201701-hubway-tripdata.zip",
+      "sha256": "f04f3a7935b572877309379aba0d71bf26a0e54bc1a099d05ac567da11e572a9",
+      "size": 492050,
+      "member": "201701-hubway-tripdata.csv",
+      "rows": 19518,
+      "customer": 1081,
+      "subscriber": 18437
+    },
+    {
+      "archive": "201702-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201702-hubway-tripdata.zip",
+      "sha256": "f483fdcb93148c3c98b61c08c6f4bc247e2f138d3cf98e548c3559fb00ba1f84",
+      "size": 405708,
+      "member": "201702-hubway-tripdata.csv",
+      "rows": 17272,
+      "customer": 1061,
+      "subscriber": 16211
+    },
+    {
+      "archive": "201703-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201703-hubway-tripdata.zip",
+      "sha256": "7a8069d711ca75ba94b8c14bc98ec9276e6359d595a4ce2bf5fcd61ba964ea7d",
+      "size": 823792,
+      "member": "201703-hubway-tripdata.csv",
+      "rows": 31253,
+      "customer": 1905,
+      "subscriber": 29348
+    },
+    {
+      "archive": "201704-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201704-hubway-tripdata.zip",
+      "sha256": "76694e411dbb90332d7d28c664fb0e16fb75f6b13150e83d490d689b96edc910",
+      "size": 2950622,
+      "member": "201704-hubway-tripdata.csv",
+      "rows": 99860,
+      "customer": 22538,
+      "subscriber": 77322
+    },
+    {
+      "archive": "201705-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201705-hubway-tripdata.zip",
+      "sha256": "6d1c3a6c0040a253052dbe4e3140dfa19f3e6c88e282d42ab152253101cde293",
+      "size": 3887066,
+      "member": "201705-hubway-tripdata.csv",
+      "rows": 127894,
+      "customer": 22292,
+      "subscriber": 105602
+    },
+    {
+      "archive": "201706-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201706-hubway-tripdata.zip",
+      "sha256": "2e4ddae9b846afb442f8fbfe0135240a7ac41baefa2bda789ae1792b75ec3c57",
+      "size": 4978386,
+      "member": "201706-hubway-tripdata.csv",
+      "rows": 161910,
+      "customer": 31054,
+      "subscriber": 130856
+    },
+    {
+      "archive": "201707-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201707-hubway-tripdata.zip",
+      "sha256": "1f1cf1d818c3e72d587f10771acc90b48e4b238675d53356687f3268ccb96b86",
+      "size": 5411309,
+      "member": "201707-hubway-tripdata.csv",
+      "rows": 175833,
+      "customer": 40320,
+      "subscriber": 135513
+    },
+    {
+      "archive": "201708-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201708-hubway-tripdata.zip",
+      "sha256": "65849b2ff185e63b892c7648a0bf2d954f5e3c8d916ad77b35fef6a6ed953136",
+      "size": 5001514,
+      "member": "201708-hubway-tripdata.csv",
+      "rows": 190651,
+      "customer": 34295,
+      "subscriber": 156356
+    },
+    {
+      "archive": "201709-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201709-hubway-tripdata.zip",
+      "sha256": "19be2541e93712097642fe6069514e2a42497e02de971cf4e511ea0a7dbb1c29",
+      "size": 4349910,
+      "member": "201709-hubway-tripdata.csv",
+      "rows": 165386,
+      "customer": 22962,
+      "subscriber": 142424
+    },
+    {
+      "archive": "201710-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201710-hubway-tripdata.zip",
+      "sha256": "f877305573c8056c2f0810d173c0624403cf9ed6842febffe77c9eabbd3ac6fd",
+      "size": 4293714,
+      "member": "201710-hubway-tripdata.csv",
+      "rows": 163662,
+      "customer": 21232,
+      "subscriber": 142430
+    },
+    {
+      "archive": "201711-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201711-hubway-tripdata.zip",
+      "sha256": "f1ed7a5507af49d5e776072686a4e23af494c91fba2ccefefc0fb11510fff60b",
+      "size": 2777098,
+      "member": "201711-hubway-tripdata.csv",
+      "rows": 105463,
+      "customer": 8316,
+      "subscriber": 97147
+    },
+    {
+      "archive": "201712-hubway-tripdata.zip",
+      "url": "https://s3.amazonaws.com/hubway-data/201712-hubway-tripdata.zip",
+      "sha256": "ffb7a5570cf351291c9a1b6a093faacc066306e9b54e5aa5675442d401301b72",
+      "size": 1422113,
+      "member": "201712-hubway-tripdata.csv",
+      "rows": 55072,
+      "customer": 1980,
+      "subscriber": 53092
+    }
+  ],
+  "days": 731,
+  "rows": 2549977,
+  "daily_sha256": "5821209a07f595eb8ec938352b090d74e9cfecb67eb86f49bae577209afb7230",
+  "trip_id_available": false
+}

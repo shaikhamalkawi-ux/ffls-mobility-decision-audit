@@ -1,0 +1,164 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\IfFontExistsTF{Liberation Serif}{\setmainfont{Liberation Serif}}{}}
+\fi
+\usepackage{amsmath,amssymb,booktabs,graphicx,cite,url}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\RR}{\mathbb R}
+\begin{document}
+\title{Interval-Mass Decision Certificates for Fully Fuzzy Linear Systems: Cross-Network Audit of Three Bike-Sharing Systems}
+\author{}
+\maketitle
+\begin{abstract}
+An exact fuzzy solution certificate is not necessarily an empirically reliable decision. We derive sharp member-share bounds for two positive triangular fully fuzzy linear system (FFLS) conventions when total mass lies in a positive interval, including exact conservation as a special case. The bounds require only two clamped breakpoints, and yield necessary and sufficient threshold conditions without clipping inadmissible solutions. We add independent Boston Hubway archives (2,549,977 trips, 2016--2017) to Washington, DC and Chicago data, and evaluate nine train--test network pairs and three training-month models. Across 19,830 scenario systems and 297,450 threshold/band queries, certificates are checked with exact rational arithmetic. At a 75\% threshold, the 3,100 genuinely fuzzy local pooled systems yield 25 rectangular issues (21 errors), 42 exact-total issues (29 errors), and 27 issues (21 errors) with a 20\% total band. Among six cross-network transfers, unclipped share MAE ranges from 15.29 to 31.22 percentage points. Training-month inversion improves two local networks but worsens Boston (22.14 to 41.33 points). These negative results distinguish mathematical certification from model transportability and demonstrate why decision coverage, error and support containment must be reported separately.
+\end{abstract}
+\begin{IEEEkeywords}
+fully fuzzy linear systems, interval conservation, decision certificate, transfer validation, bike sharing
+\end{IEEEkeywords}
+\section{Introduction}
+Mobility services often measure aggregate trips while planning questions concern member and nonmember composition. Historical class-dependent profiles provide a possible inversion model, but their transport across time is uncertain. A fully fuzzy linear system (FFLS) describes uncertainty in both coefficients and right-hand sides; different fuzzy arithmetic conventions may produce different candidates for the very same input. A useful audit must distinguish existence, equality of fuzzy vectors, agreement on a downstream predicate, and empirical agreement with observed class composition.
+
+Fuzzy sets and arithmetic depend on the adopted representation \cite{zadeh1965,dubois1978}. Computational decomposition and positive-solution criteria \cite{dehghan2006comp,dehghan2006decomp,malkawi2014positive,malkawi2014finite} have been complemented by alternative operations and solution concepts \cite{abbasi2015ta,abbasi2022,ghanbari2022,alazzam2026}, perturbation analysis \cite{guo2023pert}, and verified cardinality \cite{malkawi2026cardinality}. Cardinality within a prescribed arithmetic does not establish query agreement across arithmetics. Related decision and output-level audits in engineering \cite{malkawi2026ev,malkawi2026rvc,malkawi2026air} emphasize the separation of conditional mathematical evidence from external validation. Bikeshare studies likewise identify substantial differences in member and customer travel patterns \cite{zhou2015,faghih2015}; treating historical profile estimates as invariant merits scrutiny.
+
+We derive (i) exact interval-mass share extrema and threshold breakpoints; (ii) monotone certificate nesting as total uncertainty increases, retaining joint admission; (iii) an independent three-network temporal and cross-network experiment that compares pooled and month-specific profiles with historical baselines. The aim is conditional auditing, not predicting journeys or ranking fuzzy arithmetics.
+\section{Declared arithmetic family}
+Represent the triangular coefficient and right-hand side by $(A,M,N)$ and $(b,h,g)$ (center, left and right spreads). Assume a nonsingular $2\times2$ center matrix, exactly two active positive products per row, nonnegative spreads and nonnegative input lower endpoints. The positive center-spread approximation \cite{malkawi2014positive} has row center $Ax$ and spreads $Ay+Mx,Az+Nx$. Direct transmission-average arithmetic (TA) \cite{abbasi2015ta,abbasi2022}, with half-spread multiplication and two-product addition, has spreads $(Ay+Mx)/4,(Az+Nx)/4$. These are specific arithmetic/equality rules, not the exact extension principle. For $k\in\{1,4\}$, the unique algebraic candidate is
+\begin{equation}
+ x=A^{-1}b,\quad y_k=A^{-1}(kh-Mx),\quad z_k=A^{-1}(kg-Nx).
+ \label{eq:solve}
+\end{equation}
+The candidate is admitted iff $x,y_k,z_k,L_k=x-y_k\geq0$ componentwise, with $U_k=x+z_k$. Since the center is nonsingular, a failed candidate implies no positive triangular solution under that convention. No clipping is permitted. Its marginal support box is $B_k=[L_{k,1},U_{k,1}]\times[L_{k,2},U_{k,2}]$.
+
+If both are admitted, $y_4-y_1=3A^{-1}h$ and $z_4-z_1=3A^{-1}g$ imply equality of the fuzzy vectors iff $h=g=0$. The four mutually exclusive cases are shared solution, both admissible but distinct, exactly one admissible, and neither admissible. The first has a nonempty intersection of solution sets; it is not equivalent to agreement on a predicate.
+
+\section{Sharp conservation-conditioned certificates}
+\subsection{Rectangular and mass-conditioned queries}
+For a nonnegative two-class vector $q$, the query $P_t(q)=\one\{q_2/(q_1+q_2)\geq t\}$ uses $0<t<1$. A rectangular certificate requires admission and $L_{k,1}+L_{k,2}>0$. The sharp minimum and maximum of the linear contrast $(1-t)q_2-tq_1$ on $B_k$ are $(1-t)L_{k,2}-tU_{k,1}$ and $(1-t)U_{k,2}-tL_{k,1}$. The above-threshold answer is uniform iff the minimum is nonnegative; the below-threshold answer is uniform iff the maximum is strictly negative. Otherwise it is undetermined. The corners establish both necessity and sufficiency for the declared box.
+
+Here we additionally know the positive observed total $T=b_1+b_2$. The center allocation matrix has column sums one, i.e., $\one^\top A=\one^\top$, so $\one^\top x=T$. Instead of changing the arithmetic, we restrict the query domain to
+\begin{equation}
+ C_k(T)=B_k\cap\{q:\one^\top q=T\}.
+\end{equation}
+
+\textbf{Theorem 1 (sharp mass-conditioned share).}
+For every admitted candidate, $C_k(T)$ is nonempty and the attainable values of $q_2/T$ on this domain form exactly the closed interval
+\begin{equation}
+ I_k(T)=\left[
+ \frac{\max(L_{k,2},T-U_{k,1})}{T},
+ \frac{\min(U_{k,2},T-L_{k,1})}{T}
+ \right].
+ \label{eq:mass}
+\end{equation}
+
+\emph{Proof:} Admission implies $x\in B_k$ and $\one^\top x=T$, so $x\in C_k(T)$. Substitution of $q_1=T-q_2$ converts the four coordinate constraints into $q_2\in[L_{k,2},U_{k,2}]\cap[T-U_{k,1},T-L_{k,1}]$. Conversely each value in this intersection gives a feasible $q$ via the substitution. Division by $T>0$ preserves order; both attained endpoints establish sharpness. $\square$
+
+Write the endpoints $a_k,d_k$ of $I_k$. The family gate issues above iff both candidates are admissible and $\min_k a_k\geq t$; below iff both are admissible and $\max_k d_k<t$. Else it defers. Equality to $t$ is above, not below. Because $C_k(T)\subseteq B_k$, every rectangular issued answer remains the same mass-conditioned answer. Therefore the issued set weakly expands with the conservation equality; the number of correct answers need not increase in proportion. The circle of inference is restricted to the support model: $C_k$ is not claimed to consist of actual solutions under extension-principle arithmetic. The intersection is a post-solution query domain, not a repair of invalid fuzzy supports, nor a measurement error confidence interval.
+
+\subsection{Stress nesting and admissibility interval}
+Consider proportional symmetric RHS stress $h=g=\epsilon b$ with $0\leq\epsilon\leq1$, and fixed $M,N$. Define $p=A^{-1}Mx$ and $r=A^{-1}Nx$. Then $y_k=k\epsilon x-p$ and $z_k=k\epsilon x-r$.
+
+\textbf{Theorem 2 (joint admission and nesting).}
+If any component of $x$ is negative, no candidate is admissible. If $x\geq0$, a zero component $x_i=0$ requires $p_i=0$ and $r_i\leq0$. Under these necessary conditions, the exact family-admissible stress set is
+\begin{align}
+ \epsilon_{\min}&=\max\left(0,\max_{k,i:x_i>0}\frac{p_i}{kx_i},
+                              \max_{k,i:x_i>0}\frac{r_i}{kx_i}\right),\\
+ \epsilon_{\max}&=\min\left(1,\min_{k,i:x_i>0}\frac{x_i+p_i}{kx_i}\right).
+ \label{eq:stress}
+\end{align}
+It is $[\epsilon_{\min},\epsilon_{\max}]$ if ordered, empty otherwise. For every stress in this set, $B_1\subseteq B_4$ and $I_1(T)\subseteq I_4(T)$; the family query therefore equals the TA query on its corresponding support domain after joint admission.
+
+\emph{Proof:} The nonnegative spread and lower-endpoint inequalities are $k\epsilon x_i\geq p_i$, $k\epsilon x_i\geq r_i$ and $k\epsilon x_i\leq x_i+p_i$. For positive $x_i$ take the intersection of these closed intervals for both $k$ and $[0,1]$. For a zero component the inequalities reduce to $p_i\leq0$, $r_i\leq0$ and $p_i\geq0$. These conditions are sufficient as they exhaust admission constraints. Finally, $y_4-y_1=z_4-z_1=3\epsilon x\geq0$, implying $L_4\leq L_1$ and $U_1\leq U_4$. Intersecting nested boxes with the same mass hyperplane and projecting preserves inclusion. $\square$
+
+The interval identifies whether any stress can make both conventions admissible; it does not authorize choosing a stress to secure a preferred result. In particular, even though TA is widest when both are valid, a TA-only decision cannot bypass invalidity of the other convention. The theorem is specific to proportional symmetric stress; unlike the first theorem, nesting is not asserted for arbitrary fuzzy right-hand sides.
+
+
+\subsection{Interval-total extension}
+Let a declared external band be $0<a\leq S\leq b$ for $S=q_1+q_2$. For an admitted box $B=[L_1,U_1]\times[L_2,U_2]$, put
+\begin{equation}
+ A_0=\max(a,L_1+L_2),\qquad B_0=\min(b,U_1+U_2).
+\end{equation}
+An empty feasible interval ($A_0>B_0$) defers. Write $c(v)=\max(A_0,\min(B_0,v))$.
+\textbf{Theorem 3 (sharp interval-mass share).} If $A_0\leq B_0$, define $S_-=c(U_1+L_2)$ and $S_+=c(L_1+U_2)$. The exact share range over the box intersected with the total band is
+\begin{align}
+ \ell&=\max(L_2/S_-,1-U_1/S_-),\\
+ u&=\min(U_2/S_+,1-L_1/S_+).
+\end{align}
+\emph{Proof:} At any feasible $S$, the exact fixed-total range follows from Theorem 1 (its endpoint argument does not require $S=T$). Its lower endpoint is the maximum of a nonincreasing and a nondecreasing function, which switch at $U_1+L_2$. Its upper endpoint is the minimum of a nonincreasing and a nondecreasing function, switching at $L_1+U_2$. Hence the constrained extrema occur at the two clamped breakpoints, including zero endpoints and degenerate boxes. The feasible set is compact and convex with $S>0$; the continuous image under the share map is a closed interval. Both endpoints are attained. $\square$
+
+\textbf{Corollary (exact threshold breakpoints).} For the feasible total range $J=[A_0,B_0]$, the uniform above-threshold decision holds iff
+\begin{equation}
+ J\cap(L_2/t,U_1/(1-t))=\varnothing.
+\end{equation}
+The uniform below-threshold decision holds iff
+\begin{equation}
+ J\cap[L_1/(1-t),U_2/t]=\varnothing.
+\end{equation}
+An interval with reversed bounds is empty. Indeed, the lower endpoint is below $t$ precisely when both of its terms are below $t$; the upper endpoint reaches $t$ precisely when both terms are at least $t$. The strict/open and weak/closed distinction ensures that equality is classified above, not below. If neither uniform condition holds, the query defers. Joint admission of both conventions remains compulsory.
+
+\textbf{Corollary (nested decisions).} When a positive band contains the observed $T$, both admitted boxes contain $x$ and therefore the intersection is nonempty. Enlarging the band can only lower $\ell$ and raise $u$; issued decisions on a larger band remain the same on any contained nonempty band. Under symmetric stress, the two intersected supports remain nested by Theorem 2. Every rectangular issue is preserved for a nonempty band, and every band issue is preserved at exact $T$. For an observed $q^*$ with total in the band, any erroneous uniform certificate implies $q^*$ lies outside the admitted outer share interval. Containment is a separate model-validity diagnostic, not a probability guarantee.
+
+\section{Independent source evidence and protocol}
+\begin{table}[t]\centering\caption{Historical data and complete weekday weeks.}\label{tab:data}
+\small\begin{tabular}{llrrr}\toprule
+Network & Years & Days & Training & Test\\\midrule
+DC (UCI) & 2011--12 &731&51&52\\
+Chicago &2018--19&730&52&51\\
+Boston &2016--17&731&51&52\\\bottomrule
+\end{tabular}\end{table}
+UCI Bike Sharing \cite{bikeuci,fanaee2014} reports casual and registered daily rental counts. The official Divvy archives \cite{divvydata} contain 7,421,086 customer/subscriber trips; the independent official Hubway archives \cite{hubwaydata,hubwayreport} contain 2,549,977 customer/subscriber trips across 24 monthly files. These nine million-plus trip records are not generated or simulated; they are aggregated by local start date and class. All 731 Boston dates are present. Archive hashes and schema checks are included in the supplement. Boston has no trip ID field, so uniqueness is not claimed; Chicago checks IDs within archives. We do not distribute trip-level records. Complete Monday--Sunday weeks wholly inside a year are retained (Table~\ref{tab:data}); weekday public holidays count as weekdays. A separate DC working-day sensitivity retains 42/41 train/test weeks and overlaps the primary DC data.
+
+Let $D_{ijw}$ be the observed count in week $w$ by day type $i$ and membership class $j$. Only the marginal counts $b_{iw}=\sum_j D_{ijw}$ enter inversion in the test year; $q^*_{jw}=\sum_iD_{ijw}$ is the evaluation reference. The earlier year's class-specific profiles give
+\begin{equation}
+ A_{ij}=\frac{\sum_{w\in\mathrm{train}} D_{ijw}}{\sum_{w\in\mathrm{train}} q^*_{jw}}.
+\end{equation}
+These centers are column-stochastic. From $A^{(w)}_{ij}=D_{ijw}/q^*_{jw}$ define $M=s(A-\min_w A^{(w)})$, $N=s(\max_w A^{(w)}-A)$ elementwise. All ranges and profiles use the training year alone. Evaluate every ordered origin--target pair (three local, six transfers) with the same weekday definition, without target fitting. Also fit local month-specific profiles and ranges using the month of the Monday date, with pooled fallback for fewer than two training weeks or singularity (none required). Negative inversion centers defer rather than being clipped.
+
+The complete grid is $s\in\{0,.05,.10,.25,.50,1\}$, $h=g=\epsilon b$ with $\epsilon\in\{0,.025,.05,.10,.20\}$, thresholds $t\in\{.65,.75,.85\}$ and total bands $[(1-\delta)T,(1+\delta)T]$ for $\delta\in\{0,.025,.05,.10,.20\}$. This is a prescribed perturbation of the true observed total, not calibrated measurement uncertainty. We compare the rectangular, exact-total and interval-total gates, both single arithmetic decisions, the unclipped center, pooled prior and training-month prior. MAE uses all held-out center shares, including invalid centers. Repeated scenario rows are not independent weeks; no inference of statistical significance is made.
+
+\section{Results}
+\begin{table}[t]\centering\caption{Unclipped share MAE (percentage points). Row: training network; column: test network.}\label{tab:mae}
+\small\begin{tabular}{lrrr}\toprule
+Origin & DC & Chicago & Boston\\\midrule
+DC &14.53&31.22&24.70\\
+Chicago &19.24&18.32&15.29\\
+Boston &30.63&24.22&22.14\\\midrule
+Local monthly &12.88&16.15&41.33\\
+Local pooled prior &4.61&9.28&8.45\\
+Local monthly prior &2.79&4.29&8.07\\\bottomrule
+\end{tabular}\end{table}
+\begin{table}[t]\centering\caption{Issued/errors at $t=.75$, $s,\epsilon>0$. $n$ scenario systems per band; the first three groups use overlapping test weeks.}\label{tab:issue}
+\scriptsize\begin{tabular}{lrrrrr}\toprule
+Group & $n$ & Box & $\delta=0$ & $\delta=.1$ & $\delta=.2$\\\midrule
+Local pooled &3100&25/21&42/29&34/25&27/21\\
+Transfer &6200&89/74&136/106&103/83&95/77\\
+Local monthly &3100&163/108&255/129&204/114&191/112\\
+DC workday &820&3/3&6/5&4/3&4/3\\\bottomrule
+\end{tabular}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{interval_tradeoff.pdf}\caption{At the 75\% threshold: exact-total and widened-band issuance, distinguished by observed correctness. Repeated scenarios are not independent cases.}\label{fig:tradeoff}\end{figure}
+\subsection{Independent replication and transfer}
+The primary set comprises 155 distinct held-out network-weeks. Including all transfer and monthly configurations and the overlapping DC workday sensitivity gives 19,830 scenario systems ($30$ per pair-week), 297,450 band/threshold queries. Unclipped inversion MAE is 14.53--22.14 points for local pooled models; six external transfers range from 15.29 to 31.22 points (Table~\ref{tab:mae}). Chicago-to-Boston is better than Boston's own pooled inversion, but Boston-to-DC is markedly worse than local DC. This is not evidence of a universal optimal origin. The local historical priors outperform the local inversion MAE in all three networks. Month-specific fitting worsens Boston despite improving DC and Chicago. The full data retain these failures.
+
+\subsection{Information versus observed correctness}
+At $t=.75$, $s,\epsilon>0$, Boston's local pooled model admits 76 of 1,040 systems; the box, exact-total and 20\% band rules issue 13, 19, and 13 decisions, with 12, 18, and 12 errors. At the same settings both Chicago and DC exhibit errors as in the earlier study. Table~\ref{tab:issue} shows all groups: expansion from box to exact total increases issuance, but also erroneous issues. Widening the band reduces or preserves the number of issued and erroneous decisions; the error fraction among issued need not improve. Within the local pooled group, observed share containment among jointly admitted supports grows from 155/217 to 172/217 as $\delta$ grows from 0 to .2. For local monthly models, simultaneous admission increases to 711 of 3,100, but at $\delta=0$ observed containment is only 408/711. Conditioning the query is not model calibration.
+
+For example, Boston week beginning 16 January 2017, $s=.05,\epsilon=.1,t=.75$, has observed member share 92.62\%; both arithmetic candidates are admitted and issue below the threshold at exact total. The empirical outcome is above. This observed mismatch is not an algebraic certificate failure: the recorded share lies outside the admitted support interval. All exact supports and endpoints are available in the evidence archive.
+
+\subsection{Executable checks}
+The audit independently enumerates rational vertices of each box intersected with the total band and checks the analytic extrema, breakpoint decisions, exact-total limits, inclusion and error-outside properties. A separate arbitrary-box boundary test checks degeneracies, ties and widening. The JavaScript application independently uses vertex enumeration; scenario decisions are matched against the Python audit. No floating-point threshold comparison or clipping is used. Supplement lists counts, definitions and reproduction steps.
+
+\section{Discussion and conclusion}
+The interval theorem is a deterministic result for admitted marginal boxes, not a claim about joint alpha-cut dependence or true class proportions. The two arithmetic conventions are specific and the stress and band are declared sensitivity levels, not fitted uncertainty. Old and noncontemporaneous city years confound geography and period; the cross-city experiments test transport, not causal differences. Aggregate membership is the only inferred quantity; trip demand and current ridership are not forecast. The results argue for reporting conditional issue coverage, error and empirical containment separately and comparing simple baselines. The method strengthens verified FFLS audits \cite{malkawi2026cardinality} by supporting a declared uncertain total without weakening admission; independent data show why mathematical precision alone cannot justify operational recommendations.
+\section*{Data and code availability}
+UCI Bike Sharing: \href{https://doi.org/10.24432/C5W894}{DOI: 10.24432/C5W894}. Chicago source: \href{https://divvybikes.com/system-data}{official Divvy historical data}; Boston: \href{https://bluebikes.com/system-data}{official Hubway archives}; source terms apply. The supplement provides archive hashes and reproduction steps.
+\ifdefined\publiclinks
+\par\noindent Code and study evidence: \href{https://github.com/shaikhamalkawi-ux/ffls-mobility-decision-audit}{GitHub repository}.\par\noindent Interactive demonstration: \href{https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/}{GitHub Pages}.
+\fi
+\section*{AI disclosure}
+AI assistance was used for code development, verification support and language editing; the authors remain responsible for the study and conclusions.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
