@@ -1,0 +1,12 @@
+{
+  "seed": 20261225,
+  "assertion_groups": 482,
+  "lp_oracle_cases_by_classes": {
+    "2": 36,
+    "3": 36,
+    "4": 36,
+    "5": 36
+  },
+  "maximum_endpoint_difference": 1.5572691025589336e-08,
+  "exact_mass_point_and_infeasible": "pass"
+}

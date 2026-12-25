@@ -1,0 +1,1 @@
+https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-cons-def/exports/csv?select=date_heure%2Ceolien%2Csolaire%2Cgaz&where=date_heure+%3E%3D+%272021-01-01T00%3A00%3A00Z%27+and+date_heure+%3C+%272026-01-01T00%3A00%3A00Z%27&timezone=UTC&use_labels=false&delimiter=%2C

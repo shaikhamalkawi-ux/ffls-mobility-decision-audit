@@ -1,0 +1,612 @@
+{
+  "visibility": "domain",
+  "fields": [
+    {
+      "name": "perimetre",
+      "description": "Uniquement France pour ce jeu de données.",
+      "annotations": {
+        "sortable": true,
+        "disjunctive": true,
+        "facetsort": "alphanum"
+      },
+      "label": "Périmètre",
+      "type": "text",
+      "label_fr": "Périmètre",
+      "label_en": "Périmètre",
+      "description_fr": "Uniquement France pour ce jeu de données.",
+      "description_en": "Uniquement France pour ce jeu de données."
+    },
+    {
+      "name": "nature",
+      "description": "",
+      "annotations": {
+        "facetsort": "alphanum",
+        "disjunctive": true,
+        "sortable": true,
+        "facet": true
+      },
+      "label": "Nature",
+      "type": "text",
+      "label_fr": "Nature",
+      "label_en": "Nature",
+      "description_fr": "",
+      "description_en": ""
+    },
+    {
+      "name": "date",
+      "description": null,
+      "annotations": {
+        "sortable": true,
+        "disjunctive": true,
+        "facetsort": "alphanum"
+      },
+      "label": "Date",
+      "type": "text",
+      "label_fr": "Date",
+      "label_en": "Date",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "heure",
+      "description": null,
+      "annotations": {
+        "timeserie_precision": "hour",
+        "facetsort": "alphanum",
+        "disjunctive": true,
+        "sortable": true
+      },
+      "label": "Heure",
+      "type": "text",
+      "label_fr": "Heure",
+      "label_en": "Heure",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "date_heure",
+      "description": null,
+      "annotations": {
+        "timeserie_precision": "minute",
+        "facetsort": "alphanum",
+        "facet": true,
+        "timerangeFilter": true
+      },
+      "label": "Date et Heure",
+      "type": "datetime",
+      "label_fr": "Date et Heure",
+      "label_en": "Date et Heure",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "consommation",
+      "description": null,
+      "annotations": {},
+      "label": "Consommation (MW)",
+      "type": "int",
+      "label_fr": "Consommation (MW)",
+      "label_en": "Consommation (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "prevision_j1",
+      "description": "Prévision, réalisée la veille pour le lendemain, de la consommation.",
+      "annotations": {},
+      "label": "Prévision J-1 (MW)",
+      "type": "int",
+      "label_fr": "Prévision J-1 (MW)",
+      "label_en": "Prévision J-1 (MW)",
+      "description_fr": "Prévision, réalisée la veille pour le lendemain, de la consommation.",
+      "description_en": "Prévision, réalisée la veille pour le lendemain, de la consommation."
+    },
+    {
+      "name": "prevision_j",
+      "description": "Prévision, réalisée le jour même, de la consommation.",
+      "annotations": {},
+      "label": "Prévision J (MW)",
+      "type": "int",
+      "label_fr": "Prévision J (MW)",
+      "label_en": "Prévision J (MW)",
+      "description_fr": "Prévision, réalisée le jour même, de la consommation.",
+      "description_en": "Prévision, réalisée le jour même, de la consommation."
+    },
+    {
+      "name": "fioul",
+      "description": null,
+      "annotations": {},
+      "label": "Fioul (MW)",
+      "type": "int",
+      "label_fr": "Fioul (MW)",
+      "label_en": "Fioul (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "charbon",
+      "description": null,
+      "annotations": {},
+      "label": "Charbon (MW)",
+      "type": "int",
+      "label_fr": "Charbon (MW)",
+      "label_en": "Charbon (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "gaz",
+      "description": null,
+      "annotations": {},
+      "label": "Gaz (MW)",
+      "type": "int",
+      "label_fr": "Gaz (MW)",
+      "label_en": "Gaz (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "nucleaire",
+      "description": null,
+      "annotations": {},
+      "label": "Nucléaire (MW)",
+      "type": "int",
+      "label_fr": "Nucléaire (MW)",
+      "label_en": "Nucléaire (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "eolien",
+      "description": null,
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "Eolien (MW)",
+      "type": "int",
+      "label_fr": "Eolien (MW)",
+      "label_en": "Eolien (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "solaire",
+      "description": null,
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "Solaire (MW)",
+      "type": "int",
+      "label_fr": "Solaire (MW)",
+      "label_en": "Solaire (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "hydraulique",
+      "description": null,
+      "annotations": {},
+      "label": "Hydraulique (MW)",
+      "type": "int",
+      "label_fr": "Hydraulique (MW)",
+      "label_en": "Hydraulique (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "pompage",
+      "description": "Puissance consommée par les pompes dans les Stations de Transfert d'Energie par Pompage (STEP)",
+      "annotations": {},
+      "label": "Pompage (MW)",
+      "type": "int",
+      "label_fr": "Pompage (MW)",
+      "label_en": "Pompage (MW)",
+      "description_fr": "Puissance consommée par les pompes dans les Stations de Transfert d'Energie par Pompage (STEP)",
+      "description_en": "Puissance consommée par les pompes dans les Stations de Transfert d'Energie par Pompage (STEP)"
+    },
+    {
+      "name": "bioenergies",
+      "description": null,
+      "annotations": {},
+      "label": "Bioénergies (MW)",
+      "type": "int",
+      "label_fr": "Bioénergies (MW)",
+      "label_en": "Bioénergies (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "ech_physiques",
+      "description": "Solde des échanges physiques aux interconnexions avec les autres pays:\nExportateur si négatif, importateur si positif.",
+      "annotations": {},
+      "label": "Ech. physiques (MW)",
+      "type": "int",
+      "label_fr": "Ech. physiques (MW)",
+      "label_en": "Ech. physiques (MW)",
+      "description_fr": "Solde des échanges physiques aux interconnexions avec les autres pays:\nExportateur si négatif, importateur si positif.",
+      "description_en": "Solde des échanges physiques aux interconnexions avec les autres pays:\nExportateur si négatif, importateur si positif."
+    },
+    {
+      "name": "taux_co2",
+      "description": "Estimation des émissions de carbone générées par la production d'électricité en France.",
+      "annotations": {},
+      "label": "Taux de CO2 (g/kWh)",
+      "type": "int",
+      "label_fr": "Taux de CO2 (g/kWh)",
+      "label_en": "Taux de CO2 (g/kWh)",
+      "description_fr": "Estimation des émissions de carbone générées par la production d'électricité en France.",
+      "description_en": "Estimation des émissions de carbone générées par la production d'électricité en France."
+    },
+    {
+      "name": "ech_comm_angleterre",
+      "description": "Solde des échanges commerciaux entre la France et l'Angleterre.\nExportateur si négatif, importateur si positif.",
+      "annotations": {},
+      "label": "Ech. comm. Angleterre (MW)",
+      "type": "int",
+      "label_fr": "Ech. comm. Angleterre (MW)",
+      "label_en": "Ech. comm. Angleterre (MW)",
+      "description_fr": "Solde des échanges commerciaux entre la France et l'Angleterre.\nExportateur si négatif, importateur si positif.",
+      "description_en": "Solde des échanges commerciaux entre la France et l'Angleterre.\nExportateur si négatif, importateur si positif."
+    },
+    {
+      "name": "ech_comm_espagne",
+      "description": "Solde des échanges commerciaux entre la France et l'Espagne.\nExportateur si négatif, importateur si positif.",
+      "annotations": {},
+      "label": "Ech. comm. Espagne (MW)",
+      "type": "int",
+      "label_fr": "Ech. comm. Espagne (MW)",
+      "label_en": "Ech. comm. Espagne (MW)",
+      "description_fr": "Solde des échanges commerciaux entre la France et l'Espagne.\nExportateur si négatif, importateur si positif.",
+      "description_en": "Solde des échanges commerciaux entre la France et l'Espagne.\nExportateur si négatif, importateur si positif."
+    },
+    {
+      "name": "ech_comm_italie",
+      "description": "Solde des échanges commerciaux entre la France et l'Italie.\nExportateur si négatif, importateur si positif.",
+      "annotations": {},
+      "label": "Ech. comm. Italie (MW)",
+      "type": "int",
+      "label_fr": "Ech. comm. Italie (MW)",
+      "label_en": "Ech. comm. Italie (MW)",
+      "description_fr": "Solde des échanges commerciaux entre la France et l'Italie.\nExportateur si négatif, importateur si positif.",
+      "description_en": "Solde des échanges commerciaux entre la France et l'Italie.\nExportateur si négatif, importateur si positif."
+    },
+    {
+      "name": "ech_comm_suisse",
+      "description": "Solde des échanges commerciaux entre la France et la Suisse.\nExportateur si négatif, importateur si positif.",
+      "annotations": {},
+      "label": "Ech. comm. Suisse (MW)",
+      "type": "int",
+      "label_fr": "Ech. comm. Suisse (MW)",
+      "label_en": "Ech. comm. Suisse (MW)",
+      "description_fr": "Solde des échanges commerciaux entre la France et la Suisse.\nExportateur si négatif, importateur si positif.",
+      "description_en": "Solde des échanges commerciaux entre la France et la Suisse.\nExportateur si négatif, importateur si positif."
+    },
+    {
+      "name": "ech_comm_allemagne_belgique",
+      "description": "Solde des échanges commerciaux entre la France et la zone Allemagne et Belgique.\nExportateur si négatif, importateur si positif.",
+      "annotations": {},
+      "label": "Ech. comm. Allemagne-Belgique (MW)",
+      "type": "text",
+      "label_fr": "Ech. comm. Allemagne-Belgique (MW)",
+      "label_en": "Ech. comm. Allemagne-Belgique (MW)",
+      "description_fr": "Solde des échanges commerciaux entre la France et la zone Allemagne et Belgique.\nExportateur si négatif, importateur si positif.",
+      "description_en": "Solde des échanges commerciaux entre la France et la zone Allemagne et Belgique.\nExportateur si négatif, importateur si positif."
+    },
+    {
+      "name": "fioul_tac",
+      "description": "Production des Turbines à Combustion fonctionnant au fioul.",
+      "annotations": {},
+      "label": "Fioul - TAC (MW)",
+      "type": "int",
+      "label_fr": "Fioul - TAC (MW)",
+      "label_en": "Fioul - TAC (MW)",
+      "description_fr": "Production des Turbines à Combustion fonctionnant au fioul.",
+      "description_en": "Production des Turbines à Combustion fonctionnant au fioul."
+    },
+    {
+      "name": "fioul_cogen",
+      "description": "Production des cogénérations fonctionnant au fioul",
+      "annotations": {},
+      "label": "Fioul - Cogénération (MW)",
+      "type": "int",
+      "label_fr": "Fioul - Cogénération (MW)",
+      "label_en": "Fioul - Cogénération (MW)",
+      "description_fr": "Production des cogénérations fonctionnant au fioul",
+      "description_en": "Production des cogénérations fonctionnant au fioul"
+    },
+    {
+      "name": "fioul_autres",
+      "description": "Autres technologies fonctionnant au fioul",
+      "annotations": {},
+      "label": "Fioul - Autres (MW)",
+      "type": "int",
+      "label_fr": "Fioul - Autres (MW)",
+      "label_en": "Fioul - Autres (MW)",
+      "description_fr": "Autres technologies fonctionnant au fioul",
+      "description_en": "Autres technologies fonctionnant au fioul"
+    },
+    {
+      "name": "gaz_tac",
+      "description": "Production des Turbines à Combustion fonctionnant au gaz",
+      "annotations": {},
+      "label": "Gaz - TAC (MW)",
+      "type": "int",
+      "label_fr": "Gaz - TAC (MW)",
+      "label_en": "Gaz - TAC (MW)",
+      "description_fr": "Production des Turbines à Combustion fonctionnant au gaz",
+      "description_en": "Production des Turbines à Combustion fonctionnant au gaz"
+    },
+    {
+      "name": "gaz_cogen",
+      "description": "Production des cogénérations fonctionnant au gaz",
+      "annotations": {},
+      "label": "Gaz - Cogénération (MW)",
+      "type": "text",
+      "label_fr": "Gaz - Cogénération (MW)",
+      "label_en": "Gaz - Cogénération (MW)",
+      "description_fr": "Production des cogénérations fonctionnant au gaz",
+      "description_en": "Production des cogénérations fonctionnant au gaz"
+    },
+    {
+      "name": "gaz_ccg",
+      "description": "Production des Cycles Combinés Gaz",
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "Gaz - CCG (MW)",
+      "type": "int",
+      "label_fr": "Gaz - CCG (MW)",
+      "label_en": "Gaz - CCG (MW)",
+      "description_fr": "Production des Cycles Combinés Gaz",
+      "description_en": "Production des Cycles Combinés Gaz"
+    },
+    {
+      "name": "gaz_autres",
+      "description": "Autres technologies fonctionnant au gaz",
+      "annotations": {},
+      "label": "Gaz - Autres (MW)",
+      "type": "int",
+      "label_fr": "Gaz - Autres (MW)",
+      "label_en": "Gaz - Autres (MW)",
+      "description_fr": "Autres technologies fonctionnant au gaz",
+      "description_en": "Autres technologies fonctionnant au gaz"
+    },
+    {
+      "name": "hydraulique_fil_eau_eclusee",
+      "description": null,
+      "annotations": {},
+      "label": "Hydraulique - Fil de l'eau + éclusée (MW)",
+      "type": "int",
+      "label_fr": "Hydraulique - Fil de l'eau + éclusée (MW)",
+      "label_en": "Hydraulique - Fil de l'eau + éclusée (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "hydraulique_lacs",
+      "description": null,
+      "annotations": {
+        "facetsort": "-count"
+      },
+      "label": "Hydraulique - Lacs (MW)",
+      "type": "int",
+      "label_fr": "Hydraulique - Lacs (MW)",
+      "label_en": "Hydraulique - Lacs (MW)",
+      "description_fr": null,
+      "description_en": null
+    },
+    {
+      "name": "hydraulique_step_turbinage",
+      "description": "Production hydraulique issue des Stations de Transfert d'Energie par Pompage.",
+      "annotations": {},
+      "label": "Hydraulique - STEP turbinage (MW)",
+      "type": "int",
+      "label_fr": "Hydraulique - STEP turbinage (MW)",
+      "label_en": "Hydraulique - STEP turbinage (MW)",
+      "description_fr": "Production hydraulique issue des Stations de Transfert d'Energie par Pompage.",
+      "description_en": "Production hydraulique issue des Stations de Transfert d'Energie par Pompage."
+    },
+    {
+      "name": "bioenergies_dechets",
+      "description": "Production bioénergies réalisée à partir des déchets",
+      "annotations": {},
+      "label": "Bioénergies - Déchets (MW)",
+      "type": "int",
+      "label_fr": "Bioénergies - Déchets (MW)",
+      "label_en": "Bioénergies - Déchets (MW)",
+      "description_fr": "Production bioénergies réalisée à partir des déchets",
+      "description_en": "Production bioénergies réalisée à partir des déchets"
+    },
+    {
+      "name": "bioenergies_biomasse",
+      "description": "Production bioénergies réalisée à partir de la biomasse",
+      "annotations": {},
+      "label": "Bioénergies - Biomasse (MW)",
+      "type": "int",
+      "label_fr": "Bioénergies - Biomasse (MW)",
+      "label_en": "Bioénergies - Biomasse (MW)",
+      "description_fr": "Production bioénergies réalisée à partir de la biomasse",
+      "description_en": "Production bioénergies réalisée à partir de la biomasse"
+    },
+    {
+      "name": "bioenergies_biogaz",
+      "description": "Production bioénergies réalisée à partir du biogaz",
+      "annotations": {},
+      "label": "Bioénergies - Biogaz (MW)",
+      "type": "int",
+      "label_fr": "Bioénergies - Biogaz (MW)",
+      "label_en": "Bioénergies - Biogaz (MW)",
+      "description_fr": "Production bioénergies réalisée à partir du biogaz",
+      "description_en": "Production bioénergies réalisée à partir du biogaz"
+    }
+  ],
+  "dataset_id": "eco2mix-national-cons-def",
+  "dataset_uid": "da_wibb1k",
+  "has_records": true,
+  "features": [
+    "analyze",
+    "timeserie",
+    "custom_view"
+  ],
+  "attachments": [],
+  "alternative_exports": [],
+  "data_visible": true,
+  "metas": {
+    "default": {
+      "title": "Données éCO2mix nationales consolidées et définitives",
+      "title_fr": "Données éCO2mix nationales consolidées et définitives",
+      "title_en": "Données éCO2mix nationales consolidées et définitives",
+      "description": "<p class=\"MsoNormal\"><span style='mso-bidi-font-size:12.0pt;font-family:\"Arial\",sans-serif;\nmso-bidi-font-family:\"Times New Roman\"'>Ce jeu de données, rafraîchi une fois\npar jour, présente les données consolidées et définitives (hors Corse depuis janvier 2012)\nissues de l'application éCO2mix. Elles sont élaborées à partir des comptages et\ncomplétées par des forfaits. Les données sont dites consolidées lorsqu'elles\nont été vérifiées et complétées (livraison au cours des mois suivants). À\nchaque mise à disposition de nouvelles données consolidées, l'ensemble des mois\nde l'année en cours est recalculé afin de fournir la meilleure version\nconsolidée à date. Elles deviennent définitives lorsque tous les partenaires\nont transmis et vérifié l'ensemble de leurs comptages (livraison deuxième\nsemestre A+1).<o:p></o:p></span></p>\n<p>\nVous y trouverez au pas quart d'heure :\n</p>\n<ul>\n<li>Les prévisions de consommation établies la veille (J-1) et celles réactualisées le jour même (J).</li>\n</ul>\n<p>\nVous y trouverez au pas demi-heure :\n</p>\n<ul>\n<li>La consommation réalisée.</li>\n<li>La production selon les différentes filières composant le mix énergétique.</li>\n<li>La consommation des pompes dans les Stations de Transfert d'Energie par Pompage (STEP).</li>\n<li>Les échanges physiques aux frontières.</li>\n<li>Une estimation  des émissions de carbone générées par la production d'électricité en France.</li>\n<li>Les échanges commerciaux aux frontières.</li>\n<li>Le découpage des filières par technologie du mix de production (débute en 2013).</li>\n</ul>\n<p>\nSi vous souhaitez consulter les données \"temps réel\" après la dernière consolidation, vous pouvez suivre ce lien : <a href=\"https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr\" target=\"_blank\">https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr</a>\n</p>\n<p>\nPour en savoir plus, n'hésitez pas à consulter le site éCO<sub>2</sub>mix à cette adresse : <a href=\"http://www.rte-france.com/fr/eco2mix/eco2mix\" target=\"_blank\">http://www.rte-france.com/fr/eco2mix/eco2mix</a>\n</p>\n<p></p>",
+      "description_fr": "<p class=\"MsoNormal\"><span style='mso-bidi-font-size:12.0pt;font-family:\"Arial\",sans-serif;\nmso-bidi-font-family:\"Times New Roman\"'>Ce jeu de données, rafraîchi une fois\npar jour, présente les données consolidées et définitives (hors Corse depuis janvier 2012)\nissues de l'application éCO2mix. Elles sont élaborées à partir des comptages et\ncomplétées par des forfaits. Les données sont dites consolidées lorsqu'elles\nont été vérifiées et complétées (livraison au cours des mois suivants). À\nchaque mise à disposition de nouvelles données consolidées, l'ensemble des mois\nde l'année en cours est recalculé afin de fournir la meilleure version\nconsolidée à date. Elles deviennent définitives lorsque tous les partenaires\nont transmis et vérifié l'ensemble de leurs comptages (livraison deuxième\nsemestre A+1).<o:p></o:p></span></p>\n<p>\nVous y trouverez au pas quart d'heure :\n</p>\n<ul>\n<li>Les prévisions de consommation établies la veille (J-1) et celles réactualisées le jour même (J).</li>\n</ul>\n<p>\nVous y trouverez au pas demi-heure :\n</p>\n<ul>\n<li>La consommation réalisée.</li>\n<li>La production selon les différentes filières composant le mix énergétique.</li>\n<li>La consommation des pompes dans les Stations de Transfert d'Energie par Pompage (STEP).</li>\n<li>Les échanges physiques aux frontières.</li>\n<li>Une estimation  des émissions de carbone générées par la production d'électricité en France.</li>\n<li>Les échanges commerciaux aux frontières.</li>\n<li>Le découpage des filières par technologie du mix de production (débute en 2013).</li>\n</ul>\n<p>\nSi vous souhaitez consulter les données \"temps réel\" après la dernière consolidation, vous pouvez suivre ce lien : <a href=\"https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr\" target=\"_blank\">https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr</a>\n</p>\n<p>\nPour en savoir plus, n'hésitez pas à consulter le site éCO<sub>2</sub>mix à cette adresse : <a href=\"http://www.rte-france.com/fr/eco2mix/eco2mix\" target=\"_blank\">http://www.rte-france.com/fr/eco2mix/eco2mix</a>\n</p>\n<p></p>",
+      "description_en": "<p class=\"MsoNormal\"><span style='mso-bidi-font-size:12.0pt;font-family:\"Arial\",sans-serif;\nmso-bidi-font-family:\"Times New Roman\"'>Ce jeu de données, rafraîchi une fois\npar jour, présente les données consolidées et définitives (hors Corse depuis janvier 2012)\nissues de l'application éCO2mix. Elles sont élaborées à partir des comptages et\ncomplétées par des forfaits. Les données sont dites consolidées lorsqu'elles\nont été vérifiées et complétées (livraison au cours des mois suivants). À\nchaque mise à disposition de nouvelles données consolidées, l'ensemble des mois\nde l'année en cours est recalculé afin de fournir la meilleure version\nconsolidée à date. Elles deviennent définitives lorsque tous les partenaires\nont transmis et vérifié l'ensemble de leurs comptages (livraison deuxième\nsemestre A+1).<o:p></o:p></span></p>\n<p>\nVous y trouverez au pas quart d'heure :\n</p>\n<ul>\n<li>Les prévisions de consommation établies la veille (J-1) et celles réactualisées le jour même (J).</li>\n</ul>\n<p>\nVous y trouverez au pas demi-heure :\n</p>\n<ul>\n<li>La consommation réalisée.</li>\n<li>La production selon les différentes filières composant le mix énergétique.</li>\n<li>La consommation des pompes dans les Stations de Transfert d'Energie par Pompage (STEP).</li>\n<li>Les échanges physiques aux frontières.</li>\n<li>Une estimation  des émissions de carbone générées par la production d'électricité en France.</li>\n<li>Les échanges commerciaux aux frontières.</li>\n<li>Le découpage des filières par technologie du mix de production (débute en 2013).</li>\n</ul>\n<p>\nSi vous souhaitez consulter les données \"temps réel\" après la dernière consolidation, vous pouvez suivre ce lien : <a href=\"https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr\" target=\"_blank\">https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr</a>\n</p>\n<p>\nPour en savoir plus, n'hésitez pas à consulter le site éCO<sub>2</sub>mix à cette adresse : <a href=\"http://www.rte-france.com/fr/eco2mix/eco2mix\" target=\"_blank\">http://www.rte-france.com/fr/eco2mix/eco2mix</a>\n</p>\n<p></p>",
+      "theme": [
+        "Consommation",
+        "Production"
+      ],
+      "theme_fr": [
+        "Consommation",
+        "Production"
+      ],
+      "theme_en": [
+        "Consommation",
+        "Production"
+      ],
+      "keyword": [
+        "éCO2mix",
+        "Interconnexion",
+        "CO2",
+        "Filière"
+      ],
+      "keyword_fr": [
+        "éCO2mix",
+        "Interconnexion",
+        "CO2",
+        "Filière"
+      ],
+      "keyword_en": [
+        "éCO2mix",
+        "Interconnexion",
+        "CO2",
+        "Filière"
+      ],
+      "license": "Licence Ouverte v2.0 (Etalab)",
+      "license_fr": "Licence Ouverte v2.0 (Etalab)",
+      "license_en": "Licence Ouverte v2.0 (Etalab)",
+      "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+      "license_url_fr": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+      "license_url_en": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+      "language": "fr",
+      "modified": "2026-10-06T12:38:44+00:00",
+      "publisher": "RTE",
+      "publisher_fr": "RTE",
+      "publisher_en": "RTE",
+      "references": "http://www.rte-france.com/fr/eco2mix/eco2mix",
+      "attributions": null,
+      "update_frequency": null,
+      "bbox": null,
+      "data_processed": "2026-12-25T16:07:14+00:00",
+      "federated": false,
+      "geographic_reference": [
+        "world_fr"
+      ],
+      "geographic_reference_auto": true,
+      "geometry_types": null,
+      "metadata_languages": [
+        "fr"
+      ],
+      "metadata_processed": "2026-12-25T16:07:14.997000+00:00",
+      "modified_updates_on_data_change": false,
+      "modified_updates_on_metadata_change": false,
+      "parent_domain": "rte",
+      "records_count": 520128,
+      "shared_catalog": null,
+      "source_dataset": null,
+      "source_domain": null,
+      "source_domain_address": null,
+      "source_domain_title": null,
+      "territory": [
+        "France"
+      ],
+      "timezone": null
+    },
+    "dcat": {
+      "created": null,
+      "issued": null,
+      "creator": null,
+      "creator_uri": null,
+      "contributor": null,
+      "contact_name": null,
+      "contact_email": null,
+      "accrualperiodicity": "daily",
+      "spatial": null,
+      "temporal": null,
+      "granularity": null,
+      "dataquality": null,
+      "publisher_type": null,
+      "publisher_uri": null,
+      "conforms_to": null,
+      "temporal_coverage_start": null,
+      "temporal_coverage_end": null,
+      "accessRights": null,
+      "relation": null
+    },
+    "dcat_ap": {
+      "title": "Données éCO2mix nationales consolidées et définitives",
+      "title_fr": "Données éCO2mix nationales consolidées et définitives",
+      "title_en": "Données éCO2mix nationales consolidées et définitives",
+      "description": "<p class=\"MsoNormal\"><span style='mso-bidi-font-size:12.0pt;font-family:\"Arial\",sans-serif;\nmso-bidi-font-family:\"Times New Roman\"'>Ce jeu de données, rafraîchi une fois\npar jour, présente les données consolidées et définitives (hors Corse depuis janvier 2012)\nissues de l'application éCO2mix. Elles sont élaborées à partir des comptages et\ncomplétées par des forfaits. Les données sont dites consolidées lorsqu'elles\nont été vérifiées et complétées (livraison au cours des mois suivants). À\nchaque mise à disposition de nouvelles données consolidées, l'ensemble des mois\nde l'année en cours est recalculé afin de fournir la meilleure version\nconsolidée à date. Elles deviennent définitives lorsque tous les partenaires\nont transmis et vérifié l'ensemble de leurs comptages (livraison deuxième\nsemestre A+1).<o:p></o:p></span></p>\n<p>\nVous y trouverez au pas quart d'heure :\n</p>\n<ul>\n<li>Les prévisions de consommation établies la veille (J-1) et celles réactualisées le jour même (J).</li>\n</ul>\n<p>\nVous y trouverez au pas demi-heure :\n</p>\n<ul>\n<li>La consommation réalisée.</li>\n<li>La production selon les différentes filières composant le mix énergétique.</li>\n<li>La consommation des pompes dans les Stations de Transfert d'Energie par Pompage (STEP).</li>\n<li>Les échanges physiques aux frontières.</li>\n<li>Une estimation  des émissions de carbone générées par la production d'électricité en France.</li>\n<li>Les échanges commerciaux aux frontières.</li>\n<li>Le découpage des filières par technologie du mix de production (débute en 2013).</li>\n</ul>\n<p>\nSi vous souhaitez consulter les données \"temps réel\" après la dernière consolidation, vous pouvez suivre ce lien : <a href=\"https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr\" target=\"_blank\">https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr</a>\n</p>\n<p>\nPour en savoir plus, n'hésitez pas à consulter le site éCO<sub>2</sub>mix à cette adresse : <a href=\"http://www.rte-france.com/fr/eco2mix/eco2mix\" target=\"_blank\">http://www.rte-france.com/fr/eco2mix/eco2mix</a>\n</p>\n<p></p>",
+      "description_fr": "<p class=\"MsoNormal\"><span style='mso-bidi-font-size:12.0pt;font-family:\"Arial\",sans-serif;\nmso-bidi-font-family:\"Times New Roman\"'>Ce jeu de données, rafraîchi une fois\npar jour, présente les données consolidées et définitives (hors Corse depuis janvier 2012)\nissues de l'application éCO2mix. Elles sont élaborées à partir des comptages et\ncomplétées par des forfaits. Les données sont dites consolidées lorsqu'elles\nont été vérifiées et complétées (livraison au cours des mois suivants). À\nchaque mise à disposition de nouvelles données consolidées, l'ensemble des mois\nde l'année en cours est recalculé afin de fournir la meilleure version\nconsolidée à date. Elles deviennent définitives lorsque tous les partenaires\nont transmis et vérifié l'ensemble de leurs comptages (livraison deuxième\nsemestre A+1).<o:p></o:p></span></p>\n<p>\nVous y trouverez au pas quart d'heure :\n</p>\n<ul>\n<li>Les prévisions de consommation établies la veille (J-1) et celles réactualisées le jour même (J).</li>\n</ul>\n<p>\nVous y trouverez au pas demi-heure :\n</p>\n<ul>\n<li>La consommation réalisée.</li>\n<li>La production selon les différentes filières composant le mix énergétique.</li>\n<li>La consommation des pompes dans les Stations de Transfert d'Energie par Pompage (STEP).</li>\n<li>Les échanges physiques aux frontières.</li>\n<li>Une estimation  des émissions de carbone générées par la production d'électricité en France.</li>\n<li>Les échanges commerciaux aux frontières.</li>\n<li>Le découpage des filières par technologie du mix de production (débute en 2013).</li>\n</ul>\n<p>\nSi vous souhaitez consulter les données \"temps réel\" après la dernière consolidation, vous pouvez suivre ce lien : <a href=\"https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr\" target=\"_blank\">https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr</a>\n</p>\n<p>\nPour en savoir plus, n'hésitez pas à consulter le site éCO<sub>2</sub>mix à cette adresse : <a href=\"http://www.rte-france.com/fr/eco2mix/eco2mix\" target=\"_blank\">http://www.rte-france.com/fr/eco2mix/eco2mix</a>\n</p>\n<p></p>",
+      "description_en": "<p class=\"MsoNormal\"><span style='mso-bidi-font-size:12.0pt;font-family:\"Arial\",sans-serif;\nmso-bidi-font-family:\"Times New Roman\"'>Ce jeu de données, rafraîchi une fois\npar jour, présente les données consolidées et définitives (hors Corse depuis janvier 2012)\nissues de l'application éCO2mix. Elles sont élaborées à partir des comptages et\ncomplétées par des forfaits. Les données sont dites consolidées lorsqu'elles\nont été vérifiées et complétées (livraison au cours des mois suivants). À\nchaque mise à disposition de nouvelles données consolidées, l'ensemble des mois\nde l'année en cours est recalculé afin de fournir la meilleure version\nconsolidée à date. Elles deviennent définitives lorsque tous les partenaires\nont transmis et vérifié l'ensemble de leurs comptages (livraison deuxième\nsemestre A+1).<o:p></o:p></span></p>\n<p>\nVous y trouverez au pas quart d'heure :\n</p>\n<ul>\n<li>Les prévisions de consommation établies la veille (J-1) et celles réactualisées le jour même (J).</li>\n</ul>\n<p>\nVous y trouverez au pas demi-heure :\n</p>\n<ul>\n<li>La consommation réalisée.</li>\n<li>La production selon les différentes filières composant le mix énergétique.</li>\n<li>La consommation des pompes dans les Stations de Transfert d'Energie par Pompage (STEP).</li>\n<li>Les échanges physiques aux frontières.</li>\n<li>Une estimation  des émissions de carbone générées par la production d'électricité en France.</li>\n<li>Les échanges commerciaux aux frontières.</li>\n<li>Le découpage des filières par technologie du mix de production (débute en 2013).</li>\n</ul>\n<p>\nSi vous souhaitez consulter les données \"temps réel\" après la dernière consolidation, vous pouvez suivre ce lien : <a href=\"https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr\" target=\"_blank\">https://opendata.reseaux-energies.fr/explore/dataset/eco2mix-national-tr</a>\n</p>\n<p>\nPour en savoir plus, n'hésitez pas à consulter le site éCO<sub>2</sub>mix à cette adresse : <a href=\"http://www.rte-france.com/fr/eco2mix/eco2mix\" target=\"_blank\">http://www.rte-france.com/fr/eco2mix/eco2mix</a>\n</p>\n<p></p>",
+      "keyword": [
+        "éCO2mix",
+        "Interconnexion",
+        "CO2",
+        "Filière"
+      ],
+      "keyword_fr": [
+        "éCO2mix",
+        "Interconnexion",
+        "CO2",
+        "Filière"
+      ],
+      "keyword_en": [
+        "éCO2mix",
+        "Interconnexion",
+        "CO2",
+        "Filière"
+      ],
+      "publisher_name": "RTE",
+      "publisher_name_fr": "RTE",
+      "publisher_name_en": "RTE",
+      "accrualPeriodicity": null,
+      "theme": null,
+      "contact_name": null,
+      "contact_email": null,
+      "publisher_type": null,
+      "temporal_startDate": null,
+      "temporal_endDate": null,
+      "spatial_bbox": null,
+      "spatial_centroid": null
+    },
+    "custom": {
+      "maille-geographique": "National",
+      "pas-temporel": "1/2 Horaire",
+      "profondeur-dhistorique": "2012 - à date (M-1)",
+      "reseaux": [
+        "Distribution",
+        "Transport"
+      ],
+      "energie": [
+        "Électricité"
+      ],
+      "frequence-de-mise-a-jour": null,
+      "version": null,
+      "secteur-dactivite": null
+    },
+    "semantic": {
+      "classes": null,
+      "properties": null,
+      "rml_mapping": null
+    }
+  }
+}

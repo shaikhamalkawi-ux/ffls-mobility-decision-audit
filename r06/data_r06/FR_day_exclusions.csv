@@ -1,0 +1,12 @@
+date,reason,rows
+2021-03-28,not complete unique regular UTC slots,50
+2021-10-31,not complete unique regular UTC slots,46
+2022-03-27,not complete unique regular UTC slots,50
+2022-10-30,not complete unique regular UTC slots,46
+2023-03-26,not complete unique regular UTC slots,50
+2023-10-29,not complete unique regular UTC slots,46
+2024-03-31,not complete unique regular UTC slots,50
+2024-10-27,not complete unique regular UTC slots,46
+2025-03-30,not complete unique regular UTC slots,50
+2025-10-26,not complete unique regular UTC slots,46
+2025-12-31,missing or negative selected MW,48

@@ -1,0 +1,62 @@
+{
+  "GB": {
+    "source": "neso_generation.csv",
+    "source_bytes": 63559928,
+    "source_sha256": "74dbaebf1c63a6b1fa67ffa6cc37f454404818655b246647b166fc7fa07d8c7a",
+    "rows_in_window": 87648,
+    "structural_quarter_hour_placeholders": 0,
+    "raw_rows": 315251,
+    "unparseable_timestamps_all_source": 0,
+    "eligible_days": 1826,
+    "eligible_source_slots": 87648,
+    "frequency_minutes_day_counts": {
+      "30": 1826
+    },
+    "year_eligible_days": {
+      "2021": 365,
+      "2022": 365,
+      "2023": 365,
+      "2024": 366,
+      "2025": 365
+    },
+    "excluded_days": 0,
+    "hourly_rows": 43824,
+    "hourly_sha256": "78f1e60f83f4efd806f94c48ee94060d39c49986a13a89b9cf69a53b9aa6f9a5",
+    "column_target": [
+      "solar",
+      "wind",
+      "gas"
+    ],
+    "source_url": "https://www.neso.energy/data-portal/historic-generation-mix/historic_gb_generation_mix"
+  },
+  "FR": {
+    "source": "rte_france.csv",
+    "source_bytes": 6160026,
+    "source_sha256": "e73efc12a115491001681dd678e5d6b9395f9ce1f9a3c39634d59fe7788f0fff",
+    "rows_in_window": 87648,
+    "structural_quarter_hour_placeholders": 87648,
+    "raw_rows": 175296,
+    "unparseable_timestamps_all_source": 0,
+    "eligible_days": 1815,
+    "eligible_source_slots": 87120,
+    "frequency_minutes_day_counts": {
+      "30": 1815
+    },
+    "year_eligible_days": {
+      "2021": 363,
+      "2022": 363,
+      "2023": 363,
+      "2024": 364,
+      "2025": 362
+    },
+    "excluded_days": 11,
+    "hourly_rows": 43560,
+    "hourly_sha256": "bb08f38cf72ba895513b4802b379fd91854b51bb452400d28d4aa897e7cb3ec2",
+    "column_target": [
+      "solar",
+      "wind",
+      "gas"
+    ],
+    "source_url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-cons-def/exports/csv?select=date_heure%2Ceolien%2Csolaire%2Cgaz&where=date_heure+%3E%3D+%272021-01-01T00%3A00%3A00Z%27+and+date_heure+%3C+%272026-01-01T00%3A00%3A00Z%27&timezone=UTC&use_labels=false&delimiter=%2C"
+  }
+}
