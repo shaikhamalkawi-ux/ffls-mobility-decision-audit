@@ -1,0 +1,469 @@
+origin,target,method,nominal,threshold,n,admitted,covered,covered_admitted,width,issued,errors,error_fraction,defer,total_covered,error_total_in,error_total_out
+GB-grid,GB-grid,FFLS ridge total,9/10,13/20,103,0,103,0,1.0,0,0,,103,96,0,0
+GB-grid,GB-grid,FFLS ridge total,19/20,13/20,103,0,103,0,1.0,0,0,,103,99,0,0
+GB-grid,GB-grid,Pooled prior,raw,13/20,103,103,0,0,0.0,103,14,0.13592233009708737,0,,,
+GB-grid,GB-grid,Pooled prior,9/10,13/20,103,103,91,91,0.3615909606159259,0,0,,103,,,
+GB-grid,GB-grid,Pooled prior,19/20,13/20,103,103,100,100,0.4502301201524179,0,0,,103,,,
+GB-grid,GB-grid,Month prior,raw,13/20,103,103,0,0,0.0,103,14,0.13592233009708737,0,,,
+GB-grid,GB-grid,Month prior,9/10,13/20,103,103,96,96,0.24541948235162922,60,0,0.0,43,,,
+GB-grid,GB-grid,Month prior,19/20,13/20,103,103,99,99,0.27871896475743857,60,0,0.0,43,,,
+GB-grid,GB-grid,Direct ridge,raw,13/20,103,103,0,0,0.0,103,13,0.1262135922330097,0,,,
+GB-grid,GB-grid,Direct ridge,9/10,13/20,103,103,87,87,0.1520450271838506,79,2,0.02531645569620253,24,,,
+GB-grid,GB-grid,Direct ridge,19/20,13/20,103,103,93,93,0.201229793461667,72,0,0.0,31,,,
+GB-grid,GB-grid,Previous week,raw,13/20,103,103,0,0,0.0,103,16,0.1553398058252427,0,,,
+GB-grid,GB-grid,Previous week,9/10,13/20,103,103,90,90,0.2170111058082762,68,1,0.014705882352941176,35,,,
+GB-grid,GB-grid,Previous week,19/20,13/20,103,103,94,94,0.26772930051281524,58,0,0.0,45,,,
+GB-grid,GB-grid,Weekday profile,9/10,13/20,103,103,103,103,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,Weekday profile,19/20,13/20,103,103,103,103,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS ridge total,9/10,3/4,103,0,103,0,1.0,0,0,,103,96,0,0
+GB-grid,GB-grid,FFLS ridge total,19/20,3/4,103,0,103,0,1.0,0,0,,103,99,0,0
+GB-grid,GB-grid,Pooled prior,raw,3/4,103,103,0,0,0.0,103,29,0.2815533980582524,0,,,
+GB-grid,GB-grid,Pooled prior,9/10,3/4,103,103,91,91,0.3615909606159259,0,0,,103,,,
+GB-grid,GB-grid,Pooled prior,19/20,3/4,103,103,100,100,0.4502301201524179,0,0,,103,,,
+GB-grid,GB-grid,Month prior,raw,3/4,103,103,0,0,0.0,103,24,0.23300970873786409,0,,,
+GB-grid,GB-grid,Month prior,9/10,3/4,103,103,96,96,0.24541948235162922,41,0,0.0,62,,,
+GB-grid,GB-grid,Month prior,19/20,3/4,103,103,99,99,0.27871896475743857,41,0,0.0,62,,,
+GB-grid,GB-grid,Direct ridge,raw,3/4,103,103,0,0,0.0,103,9,0.08737864077669903,0,,,
+GB-grid,GB-grid,Direct ridge,9/10,3/4,103,103,87,87,0.1520450271838506,60,2,0.03333333333333333,43,,,
+GB-grid,GB-grid,Direct ridge,19/20,3/4,103,103,93,93,0.201229793461667,46,0,0.0,57,,,
+GB-grid,GB-grid,Previous week,raw,3/4,103,103,0,0,0.0,103,22,0.21359223300970873,0,,,
+GB-grid,GB-grid,Previous week,9/10,3/4,103,103,90,90,0.2170111058082762,58,3,0.05172413793103448,45,,,
+GB-grid,GB-grid,Previous week,19/20,3/4,103,103,94,94,0.26772930051281524,44,1,0.022727272727272728,59,,,
+GB-grid,GB-grid,Weekday profile,9/10,3/4,103,103,103,103,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,Weekday profile,19/20,3/4,103,103,103,103,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS ridge total,9/10,17/20,103,0,103,0,1.0,0,0,,103,96,0,0
+GB-grid,GB-grid,FFLS ridge total,19/20,17/20,103,0,103,0,1.0,0,0,,103,99,0,0
+GB-grid,GB-grid,Pooled prior,raw,17/20,103,103,0,0,0.0,103,49,0.47572815533980584,0,,,
+GB-grid,GB-grid,Pooled prior,9/10,17/20,103,103,91,91,0.3615909606159259,0,0,,103,,,
+GB-grid,GB-grid,Pooled prior,19/20,17/20,103,103,100,100,0.4502301201524179,0,0,,103,,,
+GB-grid,GB-grid,Month prior,raw,17/20,103,103,0,0,0.0,103,12,0.11650485436893204,0,,,
+GB-grid,GB-grid,Month prior,9/10,17/20,103,103,96,96,0.24541948235162922,18,0,0.0,85,,,
+GB-grid,GB-grid,Month prior,19/20,17/20,103,103,99,99,0.27871896475743857,9,0,0.0,94,,,
+GB-grid,GB-grid,Direct ridge,raw,17/20,103,103,0,0,0.0,103,14,0.13592233009708737,0,,,
+GB-grid,GB-grid,Direct ridge,9/10,17/20,103,103,87,87,0.1520450271838506,58,1,0.017241379310344827,45,,,
+GB-grid,GB-grid,Direct ridge,19/20,17/20,103,103,93,93,0.201229793461667,46,1,0.021739130434782608,57,,,
+GB-grid,GB-grid,Previous week,raw,17/20,103,103,0,0,0.0,103,12,0.11650485436893204,0,,,
+GB-grid,GB-grid,Previous week,9/10,17/20,103,103,90,90,0.2170111058082762,29,1,0.034482758620689655,74,,,
+GB-grid,GB-grid,Previous week,19/20,17/20,103,103,94,94,0.26772930051281524,19,0,0.0,84,,,
+GB-grid,GB-grid,Weekday profile,9/10,17/20,103,103,103,103,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,Weekday profile,19/20,17/20,103,103,103,103,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.05,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.05,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.05,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.05,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.05,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.05,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.05,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.05,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.05,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.05,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.05,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.05,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.10,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.10,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.10,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.10,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.10,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.10,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.10,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.10,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.10,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.10,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.10,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.10,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.20,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.20,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.20,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.20,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.20,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.20,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.20,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.20,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.05 e0.20,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.05 e0.20,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.20,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.05 e0.20,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.05,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.05,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.05,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.05,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.05,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.05,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.05,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.05,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.05,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.05,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.05,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.05,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.10,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.10,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.10,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.10,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.10,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.10,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.10,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.10,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.10,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.10,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.10,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.10,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.20,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.20,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.20,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.20,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.20,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.20,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.20,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.20,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.10 e0.20,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.10 e0.20,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.20,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.10 e0.20,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.05,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.05,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.05,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.05,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.05,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.05,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.05,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.05,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.05,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.05,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.05,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.05,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.10,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.10,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.10,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.10,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.10,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.10,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.10,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.10,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.10,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.10,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.10,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.10,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.20,raw,13/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.20,diagnostic,13/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.20,9/10,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.20,19/20,13/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.20,raw,3/4,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.20,diagnostic,3/4,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.20,9/10,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.20,19/20,3/4,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS forecast exact s0.25 e0.20,raw,17/20,103,0,103,0,1.0,0,0,,103,0,0,0
+GB-grid,GB-grid,FFLS observed exact s0.25 e0.20,diagnostic,17/20,103,0,103,0,1.0,0,0,,103,103,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.20,9/10,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+GB-grid,GB-grid,FFLS calibrated total s0.25 e0.20,19/20,17/20,103,0,103,0,1.0,0,0,,103,97,0,0
+Chicago-2025,Chicago-2025,FFLS ridge total,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS ridge total,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,Pooled prior,raw,13/20,51,51,0,0,0.0,51,22,0.43137254901960786,0,,,
+Chicago-2025,Chicago-2025,Pooled prior,9/10,13/20,51,51,42,42,0.28999541365524095,0,0,,51,,,
+Chicago-2025,Chicago-2025,Pooled prior,19/20,13/20,51,51,42,42,0.29217401870329546,0,0,,51,,,
+Chicago-2025,Chicago-2025,Month prior,raw,13/20,51,51,0,0,0.0,51,15,0.29411764705882354,0,,,
+Chicago-2025,Chicago-2025,Month prior,9/10,13/20,51,51,49,49,0.28999541365524095,4,0,0.0,47,,,
+Chicago-2025,Chicago-2025,Month prior,19/20,13/20,51,51,49,49,0.29217401870329546,4,0,0.0,47,,,
+Chicago-2025,Chicago-2025,Direct ridge,raw,13/20,51,51,0,0,0.0,51,3,0.058823529411764705,0,,,
+Chicago-2025,Chicago-2025,Direct ridge,9/10,13/20,51,51,49,49,0.11026900705672518,33,0,0.0,18,,,
+Chicago-2025,Chicago-2025,Direct ridge,19/20,13/20,51,51,51,51,0.27679774805079704,11,0,0.0,40,,,
+Chicago-2025,Chicago-2025,Previous week,raw,13/20,51,51,0,0,0.0,51,2,0.0392156862745098,0,,,
+Chicago-2025,Chicago-2025,Previous week,9/10,13/20,51,51,47,47,0.13624785932793138,27,0,0.0,24,,,
+Chicago-2025,Chicago-2025,Previous week,19/20,13/20,51,51,49,49,0.16570572388676127,19,0,0.0,32,,,
+Chicago-2025,Chicago-2025,Weekday profile,9/10,13/20,51,51,51,51,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,Weekday profile,19/20,13/20,51,51,51,51,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS ridge total,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS ridge total,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,Pooled prior,raw,3/4,51,51,0,0,0.0,51,13,0.2549019607843137,0,,,
+Chicago-2025,Chicago-2025,Pooled prior,9/10,3/4,51,51,42,42,0.28999541365524095,0,0,,51,,,
+Chicago-2025,Chicago-2025,Pooled prior,19/20,3/4,51,51,42,42,0.29217401870329546,0,0,,51,,,
+Chicago-2025,Chicago-2025,Month prior,raw,3/4,51,51,0,0,0.0,51,5,0.09803921568627451,0,,,
+Chicago-2025,Chicago-2025,Month prior,9/10,3/4,51,51,49,49,0.28999541365524095,5,0,0.0,46,,,
+Chicago-2025,Chicago-2025,Month prior,19/20,3/4,51,51,49,49,0.29217401870329546,5,0,0.0,46,,,
+Chicago-2025,Chicago-2025,Direct ridge,raw,3/4,51,51,0,0,0.0,51,1,0.0196078431372549,0,,,
+Chicago-2025,Chicago-2025,Direct ridge,9/10,3/4,51,51,49,49,0.11026900705672518,39,1,0.02564102564102564,12,,,
+Chicago-2025,Chicago-2025,Direct ridge,19/20,3/4,51,51,51,51,0.27679774805079704,16,0,0.0,35,,,
+Chicago-2025,Chicago-2025,Previous week,raw,3/4,51,51,0,0,0.0,51,4,0.0784313725490196,0,,,
+Chicago-2025,Chicago-2025,Previous week,9/10,3/4,51,51,47,47,0.13624785932793138,33,0,0.0,18,,,
+Chicago-2025,Chicago-2025,Previous week,19/20,3/4,51,51,49,49,0.16570572388676127,25,0,0.0,26,,,
+Chicago-2025,Chicago-2025,Weekday profile,9/10,3/4,51,51,51,51,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,Weekday profile,19/20,3/4,51,51,51,51,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS ridge total,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS ridge total,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,Pooled prior,raw,17/20,51,51,0,0,0.0,51,1,0.0196078431372549,0,,,
+Chicago-2025,Chicago-2025,Pooled prior,9/10,17/20,51,51,42,42,0.28999541365524095,51,1,0.0196078431372549,0,,,
+Chicago-2025,Chicago-2025,Pooled prior,19/20,17/20,51,51,42,42,0.29217401870329546,51,1,0.0196078431372549,0,,,
+Chicago-2025,Chicago-2025,Month prior,raw,17/20,51,51,0,0,0.0,51,1,0.0196078431372549,0,,,
+Chicago-2025,Chicago-2025,Month prior,9/10,17/20,51,51,49,49,0.28999541365524095,38,0,0.0,13,,,
+Chicago-2025,Chicago-2025,Month prior,19/20,17/20,51,51,49,49,0.29217401870329546,38,0,0.0,13,,,
+Chicago-2025,Chicago-2025,Direct ridge,raw,17/20,51,51,0,0,0.0,51,2,0.0392156862745098,0,,,
+Chicago-2025,Chicago-2025,Direct ridge,9/10,17/20,51,51,49,49,0.11026900705672518,40,0,0.0,11,,,
+Chicago-2025,Chicago-2025,Direct ridge,19/20,17/20,51,51,51,51,0.27679774805079704,30,0,0.0,21,,,
+Chicago-2025,Chicago-2025,Previous week,raw,17/20,51,51,0,0,0.0,51,2,0.0392156862745098,0,,,
+Chicago-2025,Chicago-2025,Previous week,9/10,17/20,51,51,47,47,0.13624785932793138,40,1,0.025,11,,,
+Chicago-2025,Chicago-2025,Previous week,19/20,17/20,51,51,49,49,0.16570572388676127,40,1,0.025,11,,,
+Chicago-2025,Chicago-2025,Weekday profile,9/10,17/20,51,51,51,51,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,Weekday profile,19/20,17/20,51,51,51,51,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.05,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.05,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.05,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.05,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.05,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.05,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.05,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.05,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.05,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.05,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.05,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.05,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.10,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.10,diagnostic,13/20,51,10,41,0,0.8596563850994502,10,4,0.4,41,51,4,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.10,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.10,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.10,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.10,diagnostic,3/4,51,10,41,0,0.8596563850994502,10,2,0.2,41,51,2,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.10,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.10,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.10,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.10,diagnostic,17/20,51,10,41,0,0.8596563850994502,10,0,0.0,41,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.10,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.10,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.20,raw,13/20,51,51,51,51,0.4918533584072423,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.20,diagnostic,13/20,51,27,45,21,0.7596521807698784,3,1,0.3333333333333333,48,51,1,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.20,9/10,13/20,51,51,51,51,0.6071593301659531,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.20,19/20,13/20,51,51,51,51,0.6128033654275135,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.20,raw,3/4,51,51,51,51,0.4918533584072423,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.20,diagnostic,3/4,51,27,45,21,0.7596521807698784,8,0,0.0,43,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.20,9/10,3/4,51,51,51,51,0.6071593301659531,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.20,19/20,3/4,51,51,51,51,0.6128033654275135,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.05 e0.20,raw,17/20,51,51,51,51,0.4918533584072423,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.05 e0.20,diagnostic,17/20,51,27,45,21,0.7596521807698784,12,0,0.0,39,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.20,9/10,17/20,51,51,51,51,0.6071593301659531,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.05 e0.20,19/20,17/20,51,51,51,51,0.6128033654275135,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.05,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.05,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.05,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.05,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.05,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.05,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.05,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.05,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.05,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.05,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.05,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.05,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.10,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.10,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.10,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.10,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.10,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.10,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.10,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.10,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.10,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.10,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.10,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.10,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.20,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.20,diagnostic,13/20,51,5,50,4,0.97043805346094,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.20,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.20,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.20,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.20,diagnostic,3/4,51,5,50,4,0.97043805346094,5,0,0.0,46,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.20,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.20,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.10 e0.20,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.10 e0.20,diagnostic,17/20,51,5,50,4,0.97043805346094,5,0,0.0,46,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.20,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.10 e0.20,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.05,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.05,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.05,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.05,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.05,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.05,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.05,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.05,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.05,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.05,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.05,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.05,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.10,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.10,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.10,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.10,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.10,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.10,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.10,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.10,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.10,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.10,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.10,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.10,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.20,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.20,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.20,9/10,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.20,19/20,13/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.20,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.20,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.20,9/10,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.20,19/20,3/4,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS forecast exact s0.25 e0.20,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Chicago-2025,Chicago-2025,FFLS observed exact s0.25 e0.20,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.20,9/10,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Chicago-2025,Chicago-2025,FFLS calibrated total s0.25 e0.20,19/20,17/20,51,0,51,0,1.0,0,0,,51,48,0,0
+Boston-2025,Boston-2025,FFLS ridge total,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS ridge total,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,Pooled prior,raw,13/20,51,51,0,0,0.0,51,1,0.0196078431372549,0,,,
+Boston-2025,Boston-2025,Pooled prior,9/10,13/20,51,51,43,43,0.20804116591062208,0,0,,51,,,
+Boston-2025,Boston-2025,Pooled prior,19/20,13/20,51,51,44,44,0.22983823433644793,0,0,,51,,,
+Boston-2025,Boston-2025,Month prior,raw,13/20,51,51,0,0,0.0,51,1,0.0196078431372549,0,,,
+Boston-2025,Boston-2025,Month prior,9/10,13/20,51,51,51,51,0.20804116591062208,13,0,0.0,38,,,
+Boston-2025,Boston-2025,Month prior,19/20,13/20,51,51,51,51,0.22983823433644793,13,0,0.0,38,,,
+Boston-2025,Boston-2025,Direct ridge,raw,13/20,51,51,0,0,0.0,51,4,0.0784313725490196,0,,,
+Boston-2025,Boston-2025,Direct ridge,9/10,13/20,51,51,50,50,0.1484245422417754,22,0,0.0,29,,,
+Boston-2025,Boston-2025,Direct ridge,19/20,13/20,51,51,51,51,0.26220589608015304,15,0,0.0,36,,,
+Boston-2025,Boston-2025,Previous week,raw,13/20,51,51,0,0,0.0,51,2,0.0392156862745098,0,,,
+Boston-2025,Boston-2025,Previous week,9/10,13/20,51,51,43,43,0.07869116076352373,30,0,0.0,21,,,
+Boston-2025,Boston-2025,Previous week,19/20,13/20,51,51,48,48,0.11651642027632132,26,0,0.0,25,,,
+Boston-2025,Boston-2025,Weekday profile,9/10,13/20,51,51,51,51,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,Weekday profile,19/20,13/20,51,51,51,51,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS ridge total,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS ridge total,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,Pooled prior,raw,3/4,51,51,0,0,0.0,51,20,0.39215686274509803,0,,,
+Boston-2025,Boston-2025,Pooled prior,9/10,3/4,51,51,43,43,0.20804116591062208,0,0,,51,,,
+Boston-2025,Boston-2025,Pooled prior,19/20,3/4,51,51,44,44,0.22983823433644793,0,0,,51,,,
+Boston-2025,Boston-2025,Month prior,raw,3/4,51,51,0,0,0.0,51,9,0.17647058823529413,0,,,
+Boston-2025,Boston-2025,Month prior,9/10,3/4,51,51,51,51,0.20804116591062208,0,0,,51,,,
+Boston-2025,Boston-2025,Month prior,19/20,3/4,51,51,51,51,0.22983823433644793,0,0,,51,,,
+Boston-2025,Boston-2025,Direct ridge,raw,3/4,51,51,0,0,0.0,51,2,0.0392156862745098,0,,,
+Boston-2025,Boston-2025,Direct ridge,9/10,3/4,51,51,50,50,0.1484245422417754,26,0,0.0,25,,,
+Boston-2025,Boston-2025,Direct ridge,19/20,3/4,51,51,51,51,0.26220589608015304,1,0,0.0,50,,,
+Boston-2025,Boston-2025,Previous week,raw,3/4,51,51,0,0,0.0,51,4,0.0784313725490196,0,,,
+Boston-2025,Boston-2025,Previous week,9/10,3/4,51,51,43,43,0.07869116076352373,41,2,0.04878048780487805,10,,,
+Boston-2025,Boston-2025,Previous week,19/20,3/4,51,51,48,48,0.11651642027632132,34,2,0.058823529411764705,17,,,
+Boston-2025,Boston-2025,Weekday profile,9/10,3/4,51,51,51,51,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,Weekday profile,19/20,3/4,51,51,51,51,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS ridge total,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS ridge total,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,Pooled prior,raw,17/20,51,51,0,0,0.0,51,7,0.13725490196078433,0,,,
+Boston-2025,Boston-2025,Pooled prior,9/10,17/20,51,51,43,43,0.20804116591062208,51,7,0.13725490196078433,0,,,
+Boston-2025,Boston-2025,Pooled prior,19/20,17/20,51,51,44,44,0.22983823433644793,51,7,0.13725490196078433,0,,,
+Boston-2025,Boston-2025,Month prior,raw,17/20,51,51,0,0,0.0,51,7,0.13725490196078433,0,,,
+Boston-2025,Boston-2025,Month prior,9/10,17/20,51,51,51,51,0.20804116591062208,38,0,0.0,13,,,
+Boston-2025,Boston-2025,Month prior,19/20,17/20,51,51,51,51,0.22983823433644793,38,0,0.0,13,,,
+Boston-2025,Boston-2025,Direct ridge,raw,17/20,51,51,0,0,0.0,51,6,0.11764705882352941,0,,,
+Boston-2025,Boston-2025,Direct ridge,9/10,17/20,51,51,50,50,0.1484245422417754,36,0,0.0,15,,,
+Boston-2025,Boston-2025,Direct ridge,19/20,17/20,51,51,51,51,0.26220589608015304,26,0,0.0,25,,,
+Boston-2025,Boston-2025,Previous week,raw,17/20,51,51,0,0,0.0,51,2,0.0392156862745098,0,,,
+Boston-2025,Boston-2025,Previous week,9/10,17/20,51,51,43,43,0.07869116076352373,38,1,0.02631578947368421,13,,,
+Boston-2025,Boston-2025,Previous week,19/20,17/20,51,51,48,48,0.11651642027632132,35,0,0.0,16,,,
+Boston-2025,Boston-2025,Weekday profile,9/10,17/20,51,51,51,51,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,Weekday profile,19/20,17/20,51,51,51,51,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.05,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.05,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.05,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.05,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.05,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.05,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.05,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.05,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.05,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.05,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.05,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.05,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.10,raw,13/20,51,51,37,37,0.17268320024241013,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.10,diagnostic,13/20,51,28,36,13,0.5992556663507711,11,9,0.8181818181818182,40,51,9,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.10,9/10,13/20,51,51,44,44,0.2682195584481816,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.10,19/20,13/20,51,51,44,44,0.28990597696775017,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.10,raw,3/4,51,51,37,37,0.17268320024241013,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.10,diagnostic,3/4,51,28,36,13,0.5992556663507711,17,3,0.17647058823529413,34,51,3,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.10,9/10,3/4,51,51,44,44,0.2682195584481816,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.10,19/20,3/4,51,51,44,44,0.28990597696775017,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.10,raw,17/20,51,51,37,37,0.17268320024241013,51,7,0.13725490196078433,0,0,0,7
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.10,diagnostic,17/20,51,28,36,13,0.5992556663507711,28,2,0.07142857142857142,23,51,2,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.10,9/10,17/20,51,51,44,44,0.2682195584481816,51,7,0.13725490196078433,0,50,7,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.10,19/20,17/20,51,51,44,44,0.28990597696775017,51,7,0.13725490196078433,0,51,7,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.20,raw,13/20,51,51,51,51,0.38834951015534297,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.20,diagnostic,13/20,51,29,46,24,0.7458287908240251,4,4,1.0,47,51,4,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.20,9/10,13/20,51,51,51,51,0.4898287078163076,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.20,19/20,13/20,51,51,51,51,0.5142371732884041,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.20,raw,3/4,51,51,51,51,0.38834951015534297,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.20,diagnostic,3/4,51,29,46,24,0.7458287908240251,6,1,0.16666666666666666,45,51,1,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.20,9/10,3/4,51,51,51,51,0.4898287078163076,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.20,19/20,3/4,51,51,51,51,0.5142371732884041,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.05 e0.20,raw,17/20,51,51,51,51,0.38834951015534297,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.05 e0.20,diagnostic,17/20,51,29,46,24,0.7458287908240251,9,1,0.1111111111111111,42,51,1,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.20,9/10,17/20,51,51,51,51,0.4898287078163076,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.05 e0.20,19/20,17/20,51,51,51,51,0.5142371732884041,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.05,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.05,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.05,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.05,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.05,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.05,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.05,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.05,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.05,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.05,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.05,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.05,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.10,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.10,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.10,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.10,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.10,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.10,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.10,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.10,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.10,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.10,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.10,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.10,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.20,raw,13/20,51,51,51,51,0.34536640048482026,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.20,diagnostic,13/20,51,28,45,22,0.7475309405446795,4,4,1.0,47,51,4,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.20,9/10,13/20,51,51,51,51,0.4457133075690042,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.20,19/20,13/20,51,51,51,51,0.4695904628985131,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.20,raw,3/4,51,51,51,51,0.34536640048482026,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.20,diagnostic,3/4,51,28,45,22,0.7475309405446795,6,1,0.16666666666666666,45,51,1,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.20,9/10,3/4,51,51,51,51,0.4457133075690042,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.20,19/20,3/4,51,51,51,51,0.4695904628985131,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.10 e0.20,raw,17/20,51,51,51,51,0.34536640048482026,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.10 e0.20,diagnostic,17/20,51,28,45,22,0.7475309405446795,10,1,0.1,41,51,1,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.20,9/10,17/20,51,51,51,51,0.4457133075690042,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.10 e0.20,19/20,17/20,51,51,51,51,0.4695904628985131,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.05,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.05,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.05,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.05,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.05,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.05,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.05,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.05,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.05,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.05,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.05,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.05,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.10,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.10,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.10,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.10,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.10,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.10,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.10,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.10,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.10,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.10,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.10,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.10,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.20,raw,13/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.20,diagnostic,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.20,9/10,13/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.20,19/20,13/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.20,raw,3/4,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.20,diagnostic,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.20,9/10,3/4,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.20,19/20,3/4,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS forecast exact s0.25 e0.20,raw,17/20,51,0,51,0,1.0,0,0,,51,0,0,0
+Boston-2025,Boston-2025,FFLS observed exact s0.25 e0.20,diagnostic,17/20,51,0,51,0,1.0,0,0,,51,51,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.20,9/10,17/20,51,0,51,0,1.0,0,0,,51,50,0,0
+Boston-2025,Boston-2025,FFLS calibrated total s0.25 e0.20,19/20,17/20,51,0,51,0,1.0,0,0,,51,51,0,0

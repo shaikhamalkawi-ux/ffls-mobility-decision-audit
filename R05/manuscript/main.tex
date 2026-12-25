@@ -1,0 +1,150 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,graphicx,cite,url}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\clip}{\operatorname{clip}}
+\input{result_macros}
+\begin{document}
+\title{Forecast-Conditioned Decision Certificates for Fully Fuzzy Linear Systems: Identifiability Across Mobility and Renewable Generation}
+\author{}
+\maketitle
+\begin{abstract}
+A valid fully fuzzy linear system (FFLS) need not be predictively identifiable. We derive exact mass-band threshold certificates, their critical reversal radii, a pooled-forecast invariance identity and a sharp feasibility cap for coefficient uncertainty. A new signed error decomposition separates forecast-mass error from class-profile drift and exhibits amplification by the reciprocal class-profile separation. Using five bike-sharing systems (including \NYCTotal{} NYC and \IndegoTotal{} Philadelphia retained trips), 20,779,214 new Chicago and Boston trips and 104,832 half-hour records from Great Britain's electricity system, we evaluate chronological forecasts and direct baselines. For weekly reported wind/solar generation, the fitted matrix has condition number 1171.24 and the pooled inverse equals its historical prior (MAE 10.68 percentage points versus 4.96 for direct ridge); nonconstant ridge-total inversion has unclipped MAE 2815.40 points. An exploratory 06:00 UTC daily partition improves conditioning to 6.85 but not primary decision issuance: both energy cases defer all held-out periods under the declared primary stress. Direct ridge issues 60/103 weekly and 494/1089 daily decisions with 2 and 10 errors, respectively. The daily evaluation includes a separate 2026 temporal period. Negative results clarify when conditional fuzzy certificates fail to establish predictive usefulness; the exact audit identifies nonidentifiability rather than asserting superiority.
+\end{abstract}
+\begin{IEEEkeywords}
+fully fuzzy linear systems, decision certificates, mass conservation, temporal calibration, identifiability, electricity generation, bike sharing
+\end{IEEEkeywords}
+\section{Introduction}
+Bike-sharing systems record demand by membership category, with implications for pass mix and service planning. Where class labels are delayed rather than unavailable forever, a weekly composition decision might use only aggregate weekday demand. Historical mobility studies identify distinct casual and member behavior \cite{zhou2015,faghih2015}; thus transport of profiles is an empirical hypothesis, not an arithmetic axiom. Probabilistic wind and solar forecasting is a distinct engineering task \cite{hong2016gefcom}. We study a limited aggregate-information composition decision, not an operational generation dispatch forecast.
+
+Fuzzy coefficients and right-hand sides permit uncertainty representations beyond crisp systems \cite{zadeh1965,dubois1978}. Decomposition and positive triangular solutions \cite{dehghan2006comp,dehghan2006decomp,malkawi2014positive,malkawi2014finite} coexist with transmission-average and alternative multiplication rules \cite{abbasi2015ta,abbasi2022,ghanbari2022}, perturbation analysis \cite{guo2023pert}, and verified solution cardinality \cite{malkawi2026cardinality,alazzam2026}. An audit must distinguish arithmetic admission, uniform downstream decisions and actual externally observed composition. Related output verification \cite{malkawi2026rvc} motivates a fail-closed contract.
+
+We extend a three-network observed-mass audit with four contributions: (i) an exact critical radius for loss of threshold uniformity, with endpoint attainment; (ii) a homogeneity identity explaining why pooled total forecasts contain no additional class-discrimination information; (iii) calibrated forecast bands and a separate weekday-profile feasibility benchmark; (iv) real independent NYC and Philadelphia evidence, chronological test and cross-network transfer, including direct statistical baselines and matched issuance budgets. We further introduce an exact decomposition of composition error into total-mass and profile-drift contributions and test it outside mobility using operator-published electricity generation, with a physically informed exploratory daily partition. These are conditional decision tools, not causal or operational deployment claims.
+\section{Support model and admission}
+Let $D_{ijw}$ be nonnegative additive mass in observation period $w$, row $i$ (early/late time partition) and class $j$. In mobility these are weekly trip counts for weekday/weekend and short-/long-term categories; for electricity they are reported solar/wind energy in equal-duration time intervals. Training gives $A_{ij}=\frac{\sum_w D_{ijw}}{\sum_w\sum_{r=1}^2D_{rjw}}$, where the denominator sums rows within column $j$. Thus $\one^\top A=\one^\top$. For per-week column profiles $A^{(w)}$, define $M=s(A-\min_w A^{(w)})$ and $N=s(\max_w A^{(w)}-A)$ elementwise. Assume $A$ nonsingular, positive active products, nonnegative spreads and nonnegative input lower endpoints. For RHS center $b$ and spreads $h=g=\epsilon b$, the positive center-spread approximation and two-term direct transmission-average arithmetic correspond to $k=1,4$, respectively:
+\begin{equation}
+ x=A^{-1}b,\quad y_k=A^{-1}(kh-Mx),\quad z_k=A^{-1}(kg-Nx).
+\end{equation}
+Admit only if $x,y_k,z_k,L_k=x-y_k\geq0$ componentwise; $U_k=x+z_k$. No clipping or repair of candidates. These declared arithmetic rules are not the extension principle. Since $y_4-y_1=z_4-z_1=3\epsilon x$, joint admission implies nested marginal boxes $B_1\subseteq B_4$. We therefore audit the wider $B=B_4$ only after both candidates are admitted. The box is a post-solution support model, not a claim about joint fuzzy dependence.
+\section{Exact mass-band decision and reversal radius}
+Let $W>0$ be observed early-partition total (weekday total in the weekly design); $T_0\ge W$ the forecast total, and $q\ge0$ relative radius. The declared band is $[a,b]=[\max(W,(1-q)T_0),(1+q)T_0]$. For nonnegative $v\in B$ and $S=v_1+v_2>0$, the query is $v_2/S\ge t$, $0<t<1$. Set
+\begin{equation}
+ J=[A_0,B_0]=[\max(a,L_1+L_2),\min(b,U_1+U_2)].
+\end{equation}
+Empty $J$ or nonpositive denominator triggers deferral. For positive $J$, the exact range is
+\begin{align}
+ \ell&=\max\{L_2/S_-,1-U_1/S_-\},\\
+ u&=\min\{U_2/S_+,1-L_1/S_+\},\\
+ S_-&=\clip_J(U_1+L_2),\quad S_+=\clip_J(L_1+U_2).
+\end{align}
+At fixed $S$, feasible $v_2$ lies in $[L_2,U_2]\cap[S-U_1,S-L_1]$. Dividing by $S$ gives these two endpoint functions. One is a maximum of decreasing/increasing terms and the other a minimum; their extrema occur at the clamped intersections. Continuity on a connected compact positive-mass domain yields every intermediate share. Uniform above holds iff $\ell\ge t$, uniform below iff $u<t$; else defer.
+
+\textbf{Theorem 1 (critical forecast radius).} For a jointly admitted candidate and a uniform decision at $q=0$, define $H=[\max(W,\sum L_i),\sum U_i]$. The set of positive masses at which the existing issue fails is
+\begin{equation}
+ V=\begin{cases}
+ H\cap(L_2/t,U_1/(1-t)),&\text{above},\\
+ H\cap[L_1/(1-t),U_2/t],&\text{below}.
+ \end{cases}
+\end{equation}
+If $V=\emptyset$, no widening can reverse the certificate ($q_* =+\infty$). Otherwise the infimum radius for loss of the issue is
+\begin{equation}
+ q_* = \operatorname{dist}(T_0,\overline V)/T_0.
+\end{equation}
+Loss occurs at $q_*$ iff a nearest mass in $\overline V$ belongs to $V$; for $q>q_*$ the gate defers. For $q<q_*$ the original issue persists.
+
+\emph{Proof.} Uniform above fails when $L_2/S<t$ and $1-U_1/S<t$, giving the open interval. Uniform below fails when $U_2/S\ge t$ and $1-L_1/S\ge t$, giving the closed interval. Intersect with the positive feasible masses $H$. For $S\in H$, the widened band reaches $S$ iff $|S-T_0|/T_0\le q$. A violating mass appears exactly at the stated distance, subject to membership at the endpoint. Monotone enlargement preserves all prior feasible shares, so the original issue cannot switch to its opposite. $\square$
+
+A closed singleton in $V$ can be reached; an open singleton is empty. An already deferred forecast has no initial issue to lose. If the query domain allows zero mass, the share there is undefined and the gate must not certify it. The observed $W>0$ prevents that pathology here. The supplement supplies independent endpoint examples and verification counts.
+\section{What information does a pooled forecast add?}
+At the observation cutoff only $W=\sum_jD_{1jw}$ is known (Friday close for weekly cases). Set $\rho=\sum_{\rm fit}b_{2w}/\sum_{\rm fit}b_{1w}$ and $\widehat b=W(1,\rho)^\top$, $T_0=\one^\top\widehat b$.\par
+\textbf{Theorem 2 (pooled forecast invariance).} Let $Q=\sum_{\rm fit} q^*_w$ and $b^{\rm fit}=AQ$. For any $W>0$, $\widehat b=(W/b^{\rm fit}_1)AQ$, hence $x=(W/b^{\rm fit}_1)Q$ and $x_2/\one^\top x=Q_2/\one^\top Q$. With fixed $s,\epsilon,q$, all spreads and mass-band endpoints scale by the same positive factor, so admission, normalized share range and threshold decision are invariant across weeks.
+
+\emph{Proof.} The definition of $\rho$ and invertibility give the first two identities. Each candidate formula is linear in $b$ and $x$; all constraints and $W,T_0$ scale homogeneously. Scaling cancels in ratios. $\square$
+
+\textbf{Corollary (sharp scale feasibility).} For positive pooled $x$, let $p=A^{-1}M_0x$, $r=A^{-1}N_0x$, where $M=sM_0,N=sN_0$, $0\le s\le1$. Define
+\begin{equation}
+ C=\max\{0,\max_{k,i}p_i/(kx_i),\max_{k,i}r_i/(kx_i)\}.
+\end{equation}
+Joint admission is equivalent to
+\[
+ sC\le\epsilon\le\min(1,\min_{k,i}(x_i+sp_i)/(kx_i)).
+\]
+Thus the largest admissible scale is
+\begin{equation}
+ s_* = \min\left\{1,\,1/C,\,\min_{k,i:kC>p_i/x_i}\frac{1}{kC-p_i/x_i}\right\},
+\end{equation}
+where $1/C$ is omitted if $C=0$ and an empty inner minimum is omitted. Indeed, $y_k=k\epsilon x-sp$, $z_k=k\epsilon x-sr$; the inequalities are exactly nonnegative spreads and lower endpoint. Intersecting them with $0\le\epsilon\le1$ gives the interval, and solving its lower-bound versus upper-bound inequalities gives $s_*$. This diagnoses whether a coefficient scale permits any stress, not a license to tune after outcomes.
+
+This is not a new estimator; the pooled FFLS center is algebraically a historical prior. We separately fit a nonconstant ridge total model to log weekend/weekday ratio with standardized $\log W$ and sine/cosine of week-of-year, unpenalized intercept, unit penalty, bounded to the fitting ratio range. The direct ridge comparator uses the same features to predict share, clipped to $[0,1]$ only as a statistical model. Pooled and month priors (pooled fallback for absent months), and the previous available week label (local only) serve as simple baselines. Actual weekend and true total enter only the observed-total diagnostic and evaluation.
+
+\section{Identifiability and exact error attribution}
+Let $a_j=A_{1j}$ be the fitted early-row profile, $d=a_2-a_1\ne0$, and $a_{jw}=D_{1jw}/\sum_iD_{ijw}$ the realized profile for an evaluation period. Denote the true class-2 share $p$, true total $T$, ratio $r=W/T$, forecast total $T_0$ and $r_0=W/T_0$. The unclipped inverse is $\widehat p=(r_0-a_1)/d$ because both matrix columns sum to one. In particular $|d|=|\det A|$.
+
+\textbf{Theorem 3 (sharp ratio sensitivity and signed error attribution).} For a fixed nonsingular fitted matrix,
+\begin{equation}
+ \widehat p-p=\underbrace{\frac{r_0-r}{d}}_{E_T}+
+ \underbrace{\frac{(1-p)(a_{1w}-a_1)+p(a_{2w}-a_2)}{d}}_{E_A}.
+ \label{eq:decomp}
+\end{equation}
+The fixed-profile inverse has exact ratio-error amplification $1/|d|$: for all real $r,r'$ the absolute change is $|r'-r|/|d|$. For a finite positive total band $[a,b]$ with $a\ge W$, its sharp unclipped inverse range is the ascending ordering of
+\[
+ \left\{\frac{W/b-a_1}{d},\frac{W/a-a_1}{d}\right\}.
+\]
+\emph{Proof.} The realized mass identity gives $r=(1-p)a_{1w}+pa_{2w}$. Subtract $a_1+dp$ from $r_0$ and divide by $d$ to obtain (\ref{eq:decomp}). The affine map has slope $1/d$, and $W/S$ is continuous, strictly decreasing on the positive mass band; therefore both endpoints are attained. $\square$
+
+The decomposition is evaluated only after actual mass and labels are revealed. Neither component alone is a forecast error bound unless its assumptions are controlled. The two terms can nearly cancel: the pooled model's modest center MAE can obscure an extremely ill-conditioned inverse. We retain unbounded inverse errors in percentage points and do not silently clip infeasible fuzzy candidates. The early-profile interval from the next section is a separate feasible relaxation, rather than the unclipped crisp range above.
+
+\section{Calibration and competing feasible profile}
+With chronological calibration weeks and no refitting, use scores $R_w=|T_w-T_{0w}|/T_{0w}$. Radius $q$ is the $\lceil(n+1)(1-\alpha)\rceil$-th order statistic; if the rank exceeds $n$, an unbounded total band is required and a finite-band computation defers. Direct predictors use absolute share residuals and symmetric intervals clipped to $[0,1]$. Split calibration is inspired by conformal prediction \cite{angelopoulos2023,romano2019}; temporal dependence and cross-city shift invalidate automatic exchangeable-sample guarantees \cite{gibbs2021}. Total coverage is not share coverage.
+
+For an independent alternative, let $[l_j,u_j]$ be historical weekday fraction ranges. If $p=v_2/S$, then $W/S=(1-p)a_1+pa_2$ for $a_j\in[l_j,u_j]$. For $W/S\in[W/b,W/a]$, existence is equivalent to
+\begin{align}
+ (1-p)l_1+pl_2&\le W/a,\\
+ (1-p)u_1+pu_2&\ge W/b,\quad 0\le p\le1.
+\end{align}
+The two affine inequalities intersect $[0,1]$ exactly. This separate profile relaxation has no FFLS admission requirement; it is not a repair of FFLS.
+\section{Independent data and experimental design}
+\input{split_table}
+DC uses UCI daily counts \cite{bikeuci,fanaee2014}; Chicago and Boston use official historical trip archives \cite{divvydata,hubwaydata}. New evidence comes from all 2022 and 2023 official NYC Citi Bike annual archives, excluding Jersey City files \cite{citidata}, and all twelve official 2023--2025 Philadelphia Indego quarterly files \cite{indegodata}. Dates are local start dates; all valid NYC IDs are checked across files and years, and counts grouped by actual date rather than nominal file month. Philadelphia's target is long-duration pass ($\ge30$ days), contrasted with short ($\le1$ day); intermediate duration is excluded, so this target differs from member/casual. Raw trip rows and identifiers are not redistributed. Complete within-year Monday--Sunday weeks with both classes and day types present constitute the evaluation units.
+
+Table~\ref{tab:split}: NYC earlier year first 26 complete weeks fit, remaining calibrate, later year held out. Historical networks have analogous chronological splits; Philadelphia has three full chronological years. Four origin models transfer retrospectively to NYC 2023 without target fitting or calibration. Philadelphia uses source calibration from 2024, after the NYC target period; it is a retrospective transport stress test, not a prospective 2023 forecast. Historical preflight was used to add the separately named ridge-total comparator before NYC outcomes. Primary stress $s=\epsilon=.10$, threshold $t=.75$, nominal coverage 90\%; thresholds .65/.85, 95\% and $3\times3$ stress sensitivity are retained in the supplement. No model is selected using NYC 2023 results.
+
+We report average absolute share error (all centers, no FFLS clipping), total MAPE, admission, unconditional and admitted-only share containment, width, issued/error/deferred counts. Non-admitted cases force defer and are counted as $[0,1]$ only for unconditional coverage; this must not be confused with informative coverage. At fixed 10/20/40\% budgets (floor of $n$) and native FFLS count, issue ranking uses only threshold margin and chronology; insufficient issues are marked unavailable. Four-week circular block resampling (2,000 repetitions, seed 20261225) quantifies paired descriptive MAE and wrong-issue differences against direct ridge. Repeated thresholds or stress settings are not independent observations.
+\section{Results}
+\input{nyc_results_table}
+\input{transfer_table}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{nyc_total.pdf}\caption{NYC held-out weekly forecast total and nominal 90\% band, compared with realized total. Forecast uses weekday volume only.}\label{fig:forecast}\end{figure}
+\input{results_text}
+
+\section{Independent engineering and contemporary mobility audit}
+\input{r05_primary}
+\input{r05_decomp}
+\begin{figure*}[t]
+\centering\includegraphics[width=.85\textwidth]{r05_conditioning.pdf}
+\caption{Fit-only matrix conditioning and held-out signed-decomposition magnitudes (pooled forecast). The GB weekly inverse is almost nonidentified; strong cancellation of very large components explains its deceptively moderate pooled MAE. The physically motivated daily partition changes the observation unit, so the two cases are not independent replications.}
+\label{fig:conditioning}
+\end{figure*}
+\textbf{Independent source and fixed design.} NESO's Historic GB Generation Mix \cite{neso2026mix} provides reported UTC half-hour MW. We sum \texttt{WIND} and \texttt{WIND\_EMB} as reported wind and use \texttt{SOLAR} as reported solar. The portal documents historical data correction and transmission-connected solar in OTHER; hence this target is not exhaustive British renewable generation. The study itself imputes no record. Each selected value is integer MW; a half-hour contributes one integer tick per 0.5 MWh. All 87,648 observations (2021--2025) form 1,826 complete UTC days without duplicate timestamps, missing, or negative selected values. The weekly partition uses Monday--Friday versus Saturday--Sunday, 2021--2022 fit, 2023 calibration and 2024--2025 holdout. Wind share of the two reported resources is the class-2 query. This retrospective aggregate-only contract intentionally masks fuel data and does not imply that the operator actually withholds them.
+
+\textbf{Exploratory information redesign.} After the weekly result but before inspecting daily outcomes, we specified an early interval 00:00--06:00 UTC versus the remaining 18 hours, physically motivated by solar irradiance timing. A daily decision is made at 06:00 using aggregate wind-plus-solar generation to that point. Same frozen years, thresholds, stress grid and models are used. A further 358 complete days through 24 December 2026 are held out with no refitting; across 2021--2026 there are 104,832 complete half-hour slots, corresponding to 2,184 days. The previous-period label is now the previous day's share; the paired descriptive bootstrap uses 28-day blocks. This is an exploratory same-source redesign, not an independent test of its selection. The additional 2026 period was not used in weekly analysis.
+
+\textbf{New mobility periods.} Twenty-four official monthly Chicago and twenty-four Boston archives (2024--2025) yield 11,413,298 and 9,365,916 retained trips, respectively, including exact within-network ID deduplication and zero cross-year intersection. These four annual datasets span every date. In each network, first 26 eligible weeks of 2024 fit, remaining weeks calibrate, and 51 weeks of 2025 are held out. Incomplete NYC 2024--2025 archives are not analyzed. The original historical and NYC/Philadelphia experiments remain separate.
+
+\textbf{Results.} Table~\ref{tab:r05main} records admission, issue/wrong counts and coverage separately. At primary .75, the GB weekly truth has 74 above and 29 below; the daily truth has 720 above and 369 below. Thus the energy case includes both decision classes. The weekly fitted weekday fractions for solar and wind are nearly identical: the inverse amplifies ratio error by 992.78. The scale cap .000267 explains the absence of admission at all tested scales. By Theorem 3, component MAEs exceed 5,800 pp while pooled net MAE is just 10.68 pp (Table~\ref{tab:r05decomp}); all 103 pooled energy-week error components have opposite signs. Nonconstant ridge-total inversion has unclipped MAE 2815.40 pp; even observed-total inversion has 5880.99 pp. These are errors of an extrapolating inverse, not physical shares.
+
+The daily partition reduces the amplification to 4.31 and gives $s_*=.128000$ (Fig.~\ref{fig:conditioning}), yet primary $s=\epsilon=.10$ does not meet joint admission. Some sensitivity settings admit all days without issuing at .75. At .65, $s=.05$, $\epsilon=.10$, 1089 daily decisions issue with 231 errors and only 563 contained shares. This demonstrates that arithmetic admission and threshold uniformity cannot substitute for predictive validation. At .75 direct ridge issues 494 of 1089 decisions (10 wrong) and is more accurate in MAE; even its nominal share coverage is only 922/1089. On the additional 2026 days, direct ridge MAE is 8.48 pp versus pooled 14.59 pp, with 167 issues/4 wrong; there is no primary FFLS coverage to match. The new Boston and Chicago held-outs likewise show no primary FFLS issue, whereas their direct ridge comparators issue 26/51 and 39/51 with zero and one error, respectively. These empirical findings argue for a fail-closed audit and physically distinct class profiles, not for using FFLS as a high-skill forecast.
+
+\section{Discussion and conclusion}
+Exact arithmetic establishes conditional threshold decisions, not the validity of historical support profiles. In particular, the pooled forecast has no additional share information, and chronological calibration measures total uncertainty rather than membership-model error. A zero-error method that never issues cannot establish predictive skill. Conditional errors must be distinguished from the defer fraction and evaluated at matched decision coverage where possible.
+
+This audit uses noncontemporaneous networks and different label definitions, retrospective reporting rather than a live service, relatively simple predeclared baselines, one electricity system and marginal boxes without joint dependence. GB weekly and daily results are dependent; the daily partition was specified in response to the weekly negative result. The German OPSD alternative could not be downloaded (HTTP 503), so a second independent engineering grid is absent. Operator-reported generation can include estimates and historical cleansing; the masking experiment does not establish a real data-delay workflow or replace meteorological forecasting. The fixed thresholds are study probes, not verified operational constraints. It neither establishes causal transport effects nor makes an unconditional guarantee. Additional prospective periods, contemporary transferable networks and operational decision costs are needed for deployment. The critical-radius theorem and information-set identity generalize within the declared two-class support model; empirical transport remains a separate question.
+\section*{Data and code availability}
+Official sources: \href{https://citibikenyc.com/system-data}{Citi Bike}, \href{https://www.rideindego.com/about/data/}{Indego}, \href{https://doi.org/10.24432/C5W894}{UCI}, \href{https://divvybikes.com/system-data}{Divvy}, and \href{https://bluebikes.com/system-data}{Bluebikes}. Study mobility aggregates, not original trip-level records, are provided subject to provider terms. The GB source is \href{https://www.neso.energy/data-portal/historic-generation-mix}{NESO Historic GB Generation Mix}; Supported by National Energy SO Open Data (\href{https://www.neso.energy/data-portal/neso-open-licence}{NESO Open Data Licence}). Source hashes and replication steps are in the supplement.
+\ifdefined\publiclinks
+\par\noindent \href{https://github.com/shaikhamalkawi-ux/ffls-mobility-decision-audit}{Ghassan Malkawi -- GitHub repository}.\par\noindent\href{https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/}{Ghassan Malkawi -- interactive application}.
+\fi
+\section*{AI disclosure}
+AI assistance was used for code development, verification support and language editing; the authors remain responsible for the study and conclusions.
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

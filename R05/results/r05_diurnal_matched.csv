@@ -1,0 +1,45 @@
+origin,target,method,nominal,budget,k,available,native_issued,errors
+GB-06UTC,GB-06UTC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,108,0,0,
+GB-06UTC,GB-06UTC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,217,0,0,
+GB-06UTC,GB-06UTC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,435,0,0,
+GB-06UTC,GB-06UTC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+GB-06UTC,GB-06UTC,Weekday profile,9/10,fixed10,108,0,0,
+GB-06UTC,GB-06UTC,Weekday profile,9/10,fixed20,217,0,0,
+GB-06UTC,GB-06UTC,Weekday profile,9/10,fixed40,435,0,0,
+GB-06UTC,GB-06UTC,Weekday profile,9/10,FFLS native,0,0,0,
+GB-06UTC,GB-06UTC,FFLS ridge total,9/10,fixed10,108,0,0,
+GB-06UTC,GB-06UTC,FFLS ridge total,9/10,fixed20,217,0,0,
+GB-06UTC,GB-06UTC,FFLS ridge total,9/10,fixed40,435,0,0,
+GB-06UTC,GB-06UTC,FFLS ridge total,9/10,FFLS native,0,0,0,
+GB-06UTC,GB-06UTC,Pooled prior,raw,fixed10,108,1,1089,4
+GB-06UTC,GB-06UTC,Pooled prior,raw,fixed20,217,1,1089,71
+GB-06UTC,GB-06UTC,Pooled prior,raw,fixed40,435,1,1089,93
+GB-06UTC,GB-06UTC,Pooled prior,raw,FFLS native,0,0,1089,
+GB-06UTC,GB-06UTC,Pooled prior,9/10,fixed10,108,0,0,
+GB-06UTC,GB-06UTC,Pooled prior,9/10,fixed20,217,0,0,
+GB-06UTC,GB-06UTC,Pooled prior,9/10,fixed40,435,0,0,
+GB-06UTC,GB-06UTC,Pooled prior,9/10,FFLS native,0,0,0,
+GB-06UTC,GB-06UTC,Month prior,raw,fixed10,108,1,1089,0
+GB-06UTC,GB-06UTC,Month prior,raw,fixed20,217,1,1089,1
+GB-06UTC,GB-06UTC,Month prior,raw,fixed40,435,1,1089,16
+GB-06UTC,GB-06UTC,Month prior,raw,FFLS native,0,0,1089,
+GB-06UTC,GB-06UTC,Month prior,9/10,fixed10,108,1,354,0
+GB-06UTC,GB-06UTC,Month prior,9/10,fixed20,217,1,354,1
+GB-06UTC,GB-06UTC,Month prior,9/10,fixed40,435,0,354,
+GB-06UTC,GB-06UTC,Month prior,9/10,FFLS native,0,0,354,
+GB-06UTC,GB-06UTC,Direct ridge,raw,fixed10,108,1,1089,0
+GB-06UTC,GB-06UTC,Direct ridge,raw,fixed20,217,1,1089,0
+GB-06UTC,GB-06UTC,Direct ridge,raw,fixed40,435,1,1089,5
+GB-06UTC,GB-06UTC,Direct ridge,raw,FFLS native,0,0,1089,
+GB-06UTC,GB-06UTC,Direct ridge,9/10,fixed10,108,1,494,0
+GB-06UTC,GB-06UTC,Direct ridge,9/10,fixed20,217,1,494,0
+GB-06UTC,GB-06UTC,Direct ridge,9/10,fixed40,435,1,494,5
+GB-06UTC,GB-06UTC,Direct ridge,9/10,FFLS native,0,0,494,
+GB-06UTC,GB-06UTC,Previous week,raw,fixed10,108,1,1089,7
+GB-06UTC,GB-06UTC,Previous week,raw,fixed20,217,1,1089,10
+GB-06UTC,GB-06UTC,Previous week,raw,fixed40,435,1,1089,18
+GB-06UTC,GB-06UTC,Previous week,raw,FFLS native,0,0,1089,
+GB-06UTC,GB-06UTC,Previous week,9/10,fixed10,108,1,369,7
+GB-06UTC,GB-06UTC,Previous week,9/10,fixed20,217,1,369,10
+GB-06UTC,GB-06UTC,Previous week,9/10,fixed40,435,0,369,
+GB-06UTC,GB-06UTC,Previous week,9/10,FFLS native,0,0,369,

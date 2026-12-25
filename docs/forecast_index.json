@@ -1,1 +1,67 @@
-[{"origin": "Philadelphia", "target": "Philadelphia", "file": "forecast_Philadelphia_to_Philadelphia.json"}, {"origin": "DC", "target": "DC", "file": "forecast_DC_to_DC.json"}, {"origin": "Chicago", "target": "Chicago", "file": "forecast_Chicago_to_Chicago.json"}, {"origin": "Boston", "target": "Boston", "file": "forecast_Boston_to_Boston.json"}, {"origin": "NYC", "target": "NYC", "file": "forecast_NYC_to_NYC.json"}, {"origin": "Philadelphia", "target": "NYC", "file": "forecast_Philadelphia_to_NYC.json"}, {"origin": "DC", "target": "NYC", "file": "forecast_DC_to_NYC.json"}, {"origin": "Chicago", "target": "NYC", "file": "forecast_Chicago_to_NYC.json"}, {"origin": "Boston", "target": "NYC", "file": "forecast_Boston_to_NYC.json"}]
+[
+  {
+    "origin": "GB-06UTC",
+    "target": "GB-06UTC",
+    "file": "forecast_GB-06UTC_to_GB-06UTC.json"
+  },
+  {
+    "origin": "GB-grid",
+    "target": "GB-grid",
+    "file": "forecast_GB-grid_to_GB-grid.json"
+  },
+  {
+    "origin": "Chicago-2025",
+    "target": "Chicago-2025",
+    "file": "forecast_Chicago-2025_to_Chicago-2025.json"
+  },
+  {
+    "origin": "Boston-2025",
+    "target": "Boston-2025",
+    "file": "forecast_Boston-2025_to_Boston-2025.json"
+  },
+  {
+    "origin": "Philadelphia",
+    "target": "Philadelphia",
+    "file": "forecast_Philadelphia_to_Philadelphia.json"
+  },
+  {
+    "origin": "DC",
+    "target": "DC",
+    "file": "forecast_DC_to_DC.json"
+  },
+  {
+    "origin": "Chicago",
+    "target": "Chicago",
+    "file": "forecast_Chicago_to_Chicago.json"
+  },
+  {
+    "origin": "Boston",
+    "target": "Boston",
+    "file": "forecast_Boston_to_Boston.json"
+  },
+  {
+    "origin": "NYC",
+    "target": "NYC",
+    "file": "forecast_NYC_to_NYC.json"
+  },
+  {
+    "origin": "Philadelphia",
+    "target": "NYC",
+    "file": "forecast_Philadelphia_to_NYC.json"
+  },
+  {
+    "origin": "DC",
+    "target": "NYC",
+    "file": "forecast_DC_to_NYC.json"
+  },
+  {
+    "origin": "Chicago",
+    "target": "NYC",
+    "file": "forecast_Chicago_to_NYC.json"
+  },
+  {
+    "origin": "Boston",
+    "target": "NYC",
+    "file": "forecast_Boston_to_NYC.json"
+  }
+]

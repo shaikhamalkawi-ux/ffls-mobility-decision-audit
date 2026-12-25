@@ -1,0 +1,88 @@
+{
+  "source": "Divvy official historical trip archives; aggregate analytical study only",
+  "archives": [
+    {
+      "archive": "Divvy_Trips_2018_Q1.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2018_Q1.zip",
+      "sha256": "d2531e77db33f21b8cc81ef6be934367ee7c2e3b13d2980343f4abdc69f8ca68",
+      "size": 10031818,
+      "member": "Divvy_Trips_2018_Q1.csv",
+      "rows": 387145,
+      "customer": 22443,
+      "subscriber": 364702
+    },
+    {
+      "archive": "Divvy_Trips_2018_Q2.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2018_Q2.zip",
+      "sha256": "700cd2065eefb691b3936c10ca53e355c46dc79fc6d6596e7877e69f6f0b436c",
+      "size": 27175217,
+      "member": "Divvy_Trips_2018_Q2.csv",
+      "rows": 1059681,
+      "customer": 219544,
+      "subscriber": 840137
+    },
+    {
+      "archive": "Divvy_Trips_2018_Q3.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2018_Q3.zip",
+      "sha256": "237b9684aa026f0e5ca61057e90498780835cd9d32e09c9f94e96f5c50a632c0",
+      "size": 38779477,
+      "member": "Divvy_Trips_2018_Q3.csv",
+      "rows": 1513570,
+      "customer": 372933,
+      "subscriber": 1140637
+    },
+    {
+      "archive": "Divvy_Trips_2018_Q4.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2018_Q4.zip",
+      "sha256": "02b4025a8e6c311bd23adf0d8829a2051377ec0208f4c46f3fbbe3200aee53b6",
+      "size": 16721104,
+      "member": "Divvy_Trips_2018_Q4.csv",
+      "rows": 642686,
+      "customer": 62236,
+      "subscriber": 580450
+    },
+    {
+      "archive": "Divvy_Trips_2019_Q1.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2019_Q1.zip",
+      "sha256": "1f7973129797afd62b75da3ae2075145aa7c18226ef2a2a22892b6c388477d64",
+      "size": 9565886,
+      "member": "Divvy_Trips_2019_Q1.csv",
+      "rows": 365069,
+      "customer": 23163,
+      "subscriber": 341906
+    },
+    {
+      "archive": "Divvy_Trips_2019_Q2.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2019_Q2.zip",
+      "sha256": "e380f629e46e93fa60ebd00577f2af50858a37998d4f43d61be243b224a9f148",
+      "size": 28718468,
+      "member": "Divvy_Trips_2019_Q2.csv",
+      "rows": 1108163,
+      "customer": 259586,
+      "subscriber": 848577
+    },
+    {
+      "archive": "Divvy_Trips_2019_Q3.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2019_Q3.zip",
+      "sha256": "5f4423f41ec7f4c004c55e05b9d510baaed25db63554c7df3da0879677f8f3da",
+      "size": 42361393,
+      "member": "Divvy_Trips_2019_Q3.csv",
+      "rows": 1640718,
+      "customer": 491694,
+      "subscriber": 1149024
+    },
+    {
+      "archive": "Divvy_Trips_2019_Q4.zip",
+      "url": "https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2019_Q4.zip",
+      "sha256": "71160ef9a5803f107547aa95791c842b409fdf99f2fbdfe137ea120bbb157004",
+      "size": 18404594,
+      "member": "Divvy_Trips_2019_Q4.csv",
+      "rows": 704054,
+      "customer": 106194,
+      "subscriber": 597860
+    }
+  ],
+  "days": 730,
+  "rows": 7421086,
+  "daily_sha256": "e8659378429424b13270c692d5ea27d9dbd7ee3c07a2e1b7b366a235ad89095f"
+}

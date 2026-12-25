@@ -1,0 +1,47 @@
+[
+  {
+    "origin": "Philadelphia",
+    "target": "Philadelphia",
+    "file": "forecast_Philadelphia_to_Philadelphia.json"
+  },
+  {
+    "origin": "DC",
+    "target": "DC",
+    "file": "forecast_DC_to_DC.json"
+  },
+  {
+    "origin": "Chicago",
+    "target": "Chicago",
+    "file": "forecast_Chicago_to_Chicago.json"
+  },
+  {
+    "origin": "Boston",
+    "target": "Boston",
+    "file": "forecast_Boston_to_Boston.json"
+  },
+  {
+    "origin": "NYC",
+    "target": "NYC",
+    "file": "forecast_NYC_to_NYC.json"
+  },
+  {
+    "origin": "Philadelphia",
+    "target": "NYC",
+    "file": "forecast_Philadelphia_to_NYC.json"
+  },
+  {
+    "origin": "DC",
+    "target": "NYC",
+    "file": "forecast_DC_to_NYC.json"
+  },
+  {
+    "origin": "Chicago",
+    "target": "NYC",
+    "file": "forecast_Chicago_to_NYC.json"
+  },
+  {
+    "origin": "Boston",
+    "target": "NYC",
+    "file": "forecast_Boston_to_NYC.json"
+  }
+]

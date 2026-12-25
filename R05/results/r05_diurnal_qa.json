@@ -1,0 +1,20 @@
+{
+  "r05_scale_boundary": 4,
+  "masked_future_invariance": 1089,
+  "profile_projection": 6534,
+  "wrong_implies_share_miss": 4490,
+  "forecast_exact_vertex": 3267,
+  "band_vertex_nesting": 19602,
+  "forecast_issue_nesting": 2178,
+  "critical_boundary": 1089,
+  "critical_below": 1089,
+  "critical_above": 1089,
+  "oracle_exact_vertex": 2108,
+  "homogeneity_equals_prior": 1,
+  "r05_profile_error_identity": 1089,
+  "r05_signed_decomposition": 2178,
+  "r05_sharp_crisp_endpoints": 2178,
+  "decision_rows": 169884,
+  "decomposition_rows": 2178,
+  "excluded_days": []
+}

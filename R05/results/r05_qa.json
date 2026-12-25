@@ -1,0 +1,16 @@
+{
+  "r05_scale_boundary": 12,
+  "masked_future_invariance": 205,
+  "profile_projection": 1230,
+  "wrong_implies_share_miss": 454,
+  "homogeneity_equals_prior": 3,
+  "r05_profile_error_identity": 205,
+  "r05_signed_decomposition": 410,
+  "r05_sharp_crisp_endpoints": 410,
+  "forecast_exact_vertex": 204,
+  "band_vertex_nesting": 1224,
+  "oracle_exact_vertex": 127,
+  "forecast_issue_nesting": 102,
+  "decision_rows": 31980,
+  "decomposition_rows": 410
+}

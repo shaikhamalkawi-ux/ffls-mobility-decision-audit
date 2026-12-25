@@ -1,0 +1,5 @@
+network,year,archives,raw_rows,valid_rows,retained,duplicate_removed,conflicting_rows,unique_ids,observed_days,calendar_days,invalid_id,invalid_class,invalid_date,off_month
+divvy,2024,12,5860568,5860568,5860357,211,0,5860357,366,366,0,0,0,1265
+divvy,2025,12,5552994,5552941,5552941,0,0,5552941,365,365,0,0,53,1022
+bluebikes,2024,12,4751790,4751790,4751649,141,0,4751649,366,366,0,0,0,632
+bluebikes,2025,12,4614300,4614267,4614267,0,0,4614267,365,365,0,0,33,578
