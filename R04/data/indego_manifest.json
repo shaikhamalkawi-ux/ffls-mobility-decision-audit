@@ -1,0 +1,569 @@
+{
+  "source": "Official City of Philadelphia Indego trip data",
+  "source_page": "https://www.rideindego.com/about/data/",
+  "dates": 1096,
+  "rows": 3712110,
+  "short": 300909,
+  "long": 3410010,
+  "excluded": 1191,
+  "archives": [
+    {
+      "quarter": "2023Q1",
+      "url": "https://www.rideindego.com/wp-content/uploads/2023/04/indego-trips-2023-q1.zip",
+      "sha256": "252b448f4a0e643321888c9223d2caf2ae29e062d99f0eda455cd2d6c7c3c2e7",
+      "size": 3300212,
+      "member": "indego-trips-2023-q1.csv",
+      "rows": 166858,
+      "short": 6474,
+      "long": 160384,
+      "excluded": 0,
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-03-31 23:59:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 105314
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 54977
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 6474
+        },
+        {
+          "duration": "180",
+          "passholder": "nan",
+          "rows": 58
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 25
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 10
+        }
+      ]
+    },
+    {
+      "quarter": "2023Q2",
+      "url": "https://www.rideindego.com/wp-content/uploads/2023/07/indego-trips-2023-q2.zip",
+      "sha256": "6d3656bf1d4eff9a9f93843c87ad8ba1c00291582f931153fc11b3fb10e9bd4e",
+      "size": 5822495,
+      "member": "indego-trips-2023-q2.csv",
+      "rows": 291894,
+      "short": 23979,
+      "long": 267915,
+      "excluded": 0,
+      "start": "2023-04-01 00:01:00",
+      "end": "2023-06-30 23:59:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 192661
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 74754
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 23979
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 362
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 138
+        }
+      ]
+    },
+    {
+      "quarter": "2023Q3",
+      "url": "https://www.rideindego.com/wp-content/uploads/2023/10/indego-trips-2023-q3.zip",
+      "sha256": "d2831d6d5531eceda15ffb8df6987c2fa753d478b955a6197d2193eb8a2ea85c",
+      "size": 7069624,
+      "member": "indego-trips-2023-q3-2.csv",
+      "rows": 353256,
+      "short": 24258,
+      "long": 328998,
+      "excluded": 0,
+      "start": "2023-07-01 00:00:00",
+      "end": "2023-09-30 23:59:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 239440
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 89104
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 24258
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 299
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 155
+        }
+      ]
+    },
+    {
+      "quarter": "2023Q4",
+      "url": "https://www.rideindego.com/wp-content/uploads/2024/01/indego-trips-2023-q4.zip",
+      "sha256": "65006673e3ba275264f25c148124b882d0ef9e6333bd49ffade1ffa494865697",
+      "size": 5580593,
+      "member": "indego-trips-2023-q4.csv",
+      "rows": 272539,
+      "short": 12371,
+      "long": 260168,
+      "excluded": 0,
+      "start": "2023-10-01 00:00:00",
+      "end": "2023-12-31 23:55:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 176746
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 82903
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 12371
+        },
+        {
+          "duration": "365",
+          "passholder": "nan",
+          "rows": 287
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 148
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 50
+        },
+        {
+          "duration": "30",
+          "passholder": "nan",
+          "rows": 34
+        }
+      ]
+    },
+    {
+      "quarter": "2024Q1",
+      "url": "https://www.rideindego.com/wp-content/uploads/2024/04/indego-trips-2024-q1.zip",
+      "sha256": "97ae3a9dcf4f1b7d4f6fa6a504a021e3cd94e4d114d58840a6185a8634950f6b",
+      "size": 3987421,
+      "member": "indego-trips-2024-q1.csv",
+      "rows": 193770,
+      "short": 6966,
+      "long": 186804,
+      "excluded": 0,
+      "start": "2024-01-01 00:04:00",
+      "end": "2024-03-31 23:58:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 114658
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 71986
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 6966
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 160
+        }
+      ]
+    },
+    {
+      "quarter": "2024Q2",
+      "url": "https://www.rideindego.com/wp-content/uploads/2024/07/indego-trips-2024-q2.zip",
+      "sha256": "1839bee9a1b82bdfbd84dd6ab147e439354f2d92e11f380d56fd6bb0ded07e0f",
+      "size": 7564635,
+      "member": "indego-trips-2024-q2.csv",
+      "rows": 368091,
+      "short": 20926,
+      "long": 347165,
+      "excluded": 0,
+      "start": "2024-04-01 00:00:00",
+      "end": "2024-06-30 23:56:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 231627
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 115198
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 20926
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 282
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 58
+        }
+      ]
+    },
+    {
+      "quarter": "2024Q3",
+      "url": "https://www.rideindego.com/wp-content/uploads/2024/10/indego-trips-2024-q3.zip",
+      "sha256": "05c9aaf660aa0ffb394a0a9b8f094ec0aa8def5c3f760cfc3f20933625a30e1e",
+      "size": 8405821,
+      "member": "indego-trips-2024-q3.csv",
+      "rows": 408408,
+      "short": 36193,
+      "long": 372215,
+      "excluded": 0,
+      "start": "2024-07-01 00:02:00",
+      "end": "2024-09-30 23:59:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 239560
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 132297
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 22885
+        },
+        {
+          "duration": "1",
+          "passholder": "Walk-up",
+          "rows": 13308
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 297
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 61
+        }
+      ]
+    },
+    {
+      "quarter": "2024Q4",
+      "url": "https://www.rideindego.com/wp-content/uploads/2025/01/indego-trips-2024-q4.zip",
+      "sha256": "616f8934eaa9808c1ab1b5de8c3e194e6518ee870f682084dbe49d20eff41d52",
+      "size": 6179517,
+      "member": "indego-trips-2024-q4.csv",
+      "rows": 299121,
+      "short": 25370,
+      "long": 272586,
+      "excluded": 1165,
+      "start": "2024-10-01 00:00:00",
+      "end": "2024-12-31 23:56:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 159717
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 112655
+        },
+        {
+          "duration": "1",
+          "passholder": "Walk-up",
+          "rows": 14659
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 10711
+        },
+        {
+          "duration": "7",
+          "passholder": "nan",
+          "rows": 1165
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 178
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 35
+        },
+        {
+          "duration": "365",
+          "passholder": "IndegoFlex",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "quarter": "2025Q1",
+      "url": "https://www.rideindego.com/wp-content/uploads/2025/04/indego-trips-2025-q1.zip",
+      "sha256": "88237dbb854459e4c86c8d63e4eb37ca2972701ff5f8c164116f15565d62616b",
+      "size": 4168767,
+      "member": "indego-trips-2025-q1.csv",
+      "rows": 201588,
+      "short": 15913,
+      "long": 185675,
+      "excluded": 0,
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-03-31 23:48:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 93847
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 91618
+        },
+        {
+          "duration": "1",
+          "passholder": "Walk-up",
+          "rows": 10419
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 5494
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 197
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 10
+        },
+        {
+          "duration": "365",
+          "passholder": "IndegoFlex",
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "quarter": "2025Q2",
+      "url": "https://www.rideindego.com/wp-content/uploads/2025/07/indego-trips-2025-q2.zip",
+      "sha256": "ac19e12f1acec9bc6ebde527ef759c8b0ffc1898583c40e52fec5074f0924917",
+      "size": 7563961,
+      "member": "indego-trips-2025-q2.csv",
+      "rows": 365760,
+      "short": 43927,
+      "long": 321829,
+      "excluded": 4,
+      "start": "2025-04-01 00:04:00",
+      "end": "2025-06-30 23:57:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 188755
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 132267
+        },
+        {
+          "duration": "1",
+          "passholder": "Walk-up",
+          "rows": 28215
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 15712
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 426
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 380
+        },
+        {
+          "duration": "7",
+          "passholder": "nan",
+          "rows": 4
+        },
+        {
+          "duration": "365",
+          "passholder": "IndegoFlex",
+          "rows": 1
+        }
+      ]
+    },
+    {
+      "quarter": "2025Q3",
+      "url": "https://www.rideindego.com/wp-content/uploads/2025/10/indego-trips-2025-q3.zip",
+      "sha256": "974e3249c7b4e5c3e55b5c4b9566e7bff7095bd3444196d13254d32df0613abb",
+      "size": 9655664,
+      "member": "indego-trips-2025-q3.csv",
+      "rows": 465464,
+      "short": 54867,
+      "long": 410592,
+      "excluded": 5,
+      "start": "2025-07-01 00:06:00",
+      "end": "2025-09-30 23:58:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 252494
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 156802
+        },
+        {
+          "duration": "1",
+          "passholder": "Walk-up",
+          "rows": 36449
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 18418
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 893
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 403
+        },
+        {
+          "duration": "7",
+          "passholder": "nan",
+          "rows": 5
+        }
+      ]
+    },
+    {
+      "quarter": "2025Q4",
+      "url": "https://www.rideindego.com/wp-content/uploads/2026/01/indego-trips-2025-q4.zip",
+      "sha256": "e238a9834eae9ecbcd116a979cd3e1b0f589606a42d32e7d4f989f0ffaa8366a",
+      "size": 6804796,
+      "member": "indego-trips-2025-q4.csv",
+      "rows": 325361,
+      "short": 29665,
+      "long": 295679,
+      "excluded": 17,
+      "start": "2025-10-01 00:00:00",
+      "end": "2025-12-31 23:57:00",
+      "plan_counts": [
+        {
+          "duration": "30",
+          "passholder": "Indego30",
+          "rows": 167670
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego365",
+          "rows": 127317
+        },
+        {
+          "duration": "1",
+          "passholder": "Walk-up",
+          "rows": 20677
+        },
+        {
+          "duration": "1",
+          "passholder": "Day Pass",
+          "rows": 8988
+        },
+        {
+          "duration": "365",
+          "passholder": "Indego30",
+          "rows": 384
+        },
+        {
+          "duration": "180",
+          "passholder": "Indego365",
+          "rows": 308
+        },
+        {
+          "duration": "7",
+          "passholder": "nan",
+          "rows": 17
+        }
+      ]
+    }
+  ],
+  "unique_trip_ids": true,
+  "daily_sha256": "a97d5f06639b6a3595c30c6c56066759716d6afbd981ad7d4d1ab3f904f7078a",
+  "provider_link_issue": "2023 Q4 listed link instead pointed to 2024 Q3; restored official-host 2024/01 URL and verified all rows date to 2023 Q4"
+}

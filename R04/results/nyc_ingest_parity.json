@@ -1,0 +1,112 @@
+{
+  "csv_files": 21,
+  "raw_rows": 18259696,
+  "matching_fields_per_file": 8,
+  "files": [
+    {
+      "year": 2022,
+      "file": "202209-citibike-tripdata_4.csv",
+      "rows": 411866
+    },
+    {
+      "year": 2022,
+      "file": "202209-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2022,
+      "file": "202209-citibike-tripdata_2.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2022,
+      "file": "202209-citibike-tripdata_3.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2022,
+      "file": "202201-citibike-tripdata_2.csv",
+      "rows": 24555
+    },
+    {
+      "year": 2022,
+      "file": "202201-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2022,
+      "file": "202203-citibike-tripdata_2.csv",
+      "rows": 845965
+    },
+    {
+      "year": 2022,
+      "file": "202203-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2022,
+      "file": "202205-citibike-tripdata_3.csv",
+      "rows": 865425
+    },
+    {
+      "year": 2022,
+      "file": "202205-citibike-tripdata_2.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2022,
+      "file": "202205-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202302-citibike-tripdata_2.csv",
+      "rows": 696166
+    },
+    {
+      "year": 2023,
+      "file": "202302-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202308-citibike-tripdata_4.csv",
+      "rows": 964177
+    },
+    {
+      "year": 2023,
+      "file": "202308-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202308-citibike-tripdata_2.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202308-citibike-tripdata_3.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202306-citibike-tripdata_2.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202306-citibike-tripdata_3.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202306-citibike-tripdata_1.csv",
+      "rows": 1000000
+    },
+    {
+      "year": 2023,
+      "file": "202306-citibike-tripdata_4.csv",
+      "rows": 451542
+    }
+  ]
+}

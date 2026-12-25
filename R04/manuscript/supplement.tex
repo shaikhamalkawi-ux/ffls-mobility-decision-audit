@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.82in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,array,url,longtable,float}
+\setcounter{topnumber}{4}\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.95}\renewcommand{\textfraction}{0.05}
+\usepackage[hidelinks]{hyperref}
+\input{result_macros}
+\title{Supporting Information: Forecast-Conditioned Decision Certificates for Fully Fuzzy Linear Systems}
+\author{}
+\date{}
+\begin{document}\maketitle
+\section{Study scope, chronology and information contract}
+This supporting information documents the five-network forecast audit and its predecessor. Data processing and all decisions use reproducible scripts and exact rational endpoints except for ridge fitting and bootstrap interval estimation. The primary target is NYC 2023; the earlier year's first 26 eligible weeks fit the model, remaining weeks calibrate. The primary threshold is .75, stress scale .10, proportional RHS stress .10, nominal calibration 90\%. All four source-only NYC transfers reuse this same target period, and are not independent evaluations. Other historical local experiments are descriptive, and Philadelphia adds a separate full-year temporal test. The Philadelphia-to-NYC transfer uses source calibration from 2024, after the NYC target period, hence is explicitly retrospective. The secondary ridge-total method was specified following preflight on historical systems, before NYC results. No test-dependent change in hyperparameters or selection of a winning model is made. 
+\par
+At Friday close, observed $W$ is a weekday aggregate. Only $W$, calendar week, and earlier model parameters enter forecast computations. The previous-week comparator assumes previous labels are available by Friday; it is not used in zero-shot transfers. Weekend volume, membership labels and future total never enter genuine forecasting. The observed-total diagnostic explicitly sees the weekend total and is a different benchmark. No draws from test labels enter decision ranking. Nominal coverage levels are not guarantees under dependence or distribution shift.
+\section{Official archives and processing}
+\input{supp_nyc}
+\subsection{NYC: complete annual archives}
+All CSV members in the official annual archives (including nested monthly ZIPs) are read; metadata members and separate Jersey City archives are excluded. Each source CSV is recorded by path, CRC32, size, schema, row counts, date range and off-nominal-month count. Valid ride IDs are complete 16-hex-character tokens, dates must be valid local ISO timestamps in the designated annual year, and membership labels must be member/casual. A mutually exclusive exclusion waterfall counts invalid ID, invalid class and invalid/out-of-year start. Valid records are aggregated by actual local date, not filename month. Within-year repeated ID with the same class and day contributes once, and conflicting ID groups are excluded in their entirety. Cross-year ID intersection is audited separately. No raw trip-level data or identifiers are redistributed. Source: \url{https://citibikenyc.com/system-data}; policy: \url{https://citibikenyc.com/data-sharing-policy}.
+\input{supp_hashes}
+\subsection{Philadelphia and the three prior networks}
+Official Indego quarterly archives 2023--2025 contain \IndegoTotal{} retained records; intermediate seven-day pass duration records are excluded, and IDs are audited. Long-term duration (at least 30 days) versus short duration (0--1 day) is an explicit proxy, not identical to NYC member/casual. One 2023 Q4 page link redirects/mislabels a later archive; the official source-host URL was recovered and the record dates checked. All file hashes are in \texttt{data/indego\_manifest.json}. Source: \url{https://www.rideindego.com/about/data/}.
+\par
+DC uses UCI daily counts (\url{https://doi.org/10.24432/C5W894}); Chicago Divvy 2018--2019 quarterly and Boston Hubway 2016--2017 monthly archives were already independently acquired in R03. Their manifests provide source hashes and eligibility. Boston does not expose trip identifiers in those historical CSVs, so a unique-trip-ID audit was not possible there. A Monday--Sunday week must have all seven eligible dates within its calendar year, with positive class/day-type totals; no missing date is imputed. Public study outputs contain aggregated counts and methodology, not stand-alone repackaged provider records.
+\section{Proof details and independently checked endpoints}
+Write $x=A^{-1}b$, $y_k=A^{-1}(k\epsilon b-Mx)$, $z_k=A^{-1}(k\epsilon b-Nx)$. For both candidates admitted, $y_4-y_1=3\epsilon x$, $z_4-z_1=3\epsilon x$. Thus the wider box is admissible only following the two-candidate gate. Exact extrema over a positive mass-constrained box occur at the clamped two breakpoints, as shown in the main paper. The independent oracle enumerates rectangle corners and intersections with both mass boundary lines, rejecting infeasible vertices, then evaluates their ratios. Because a linear-fractional function with positive denominator on a convex polytope attains extrema at vertices (each interior value is a mass-weighted blend of vertex ratios), this is an independent check.
+\par
+For loss of an above-threshold issue the feasible violating masses are open in both threshold bounds; for below they are closed. Empty and singleton intersections with the feasible support-mass interval must be treated separately. Illustrative exact examples, $t=1/2$, $W=1$: 
+\begin{itemize}
+\item $L=(0,2)$, $U=(4,4)$, $T_0=4$. At exact mass, minimum share is $2/4=1/2$ (above). Violating set $(4,8)\cap[2,8]=(4,8)$: radius infimum 0 is not attained. Every positive enlargement defers.
+\item $L=(2,0)$, $U=(4,4)$, $T_0=3$. At exact mass, maximum share is $1/3<1/2$ (below). Violating set $[4,8]\cap[2,8]=[4,8]$. Critical radius $1/3$ attained; the widened band reaches mass 4, allowing equality.
+\item A zero total gives no defined share; an empty slice cannot certify. Under the Friday contract $W>0$ excludes zero from every band.
+\end{itemize}
+\input{supp_example}
+Independent synthetic tests exercise 49,073 assertions: 4,997 exact-slice checks, 11,682 infinite-margin cases, 4,947 critical ties, 4,149 below-critical and 4,947 above-critical checks, 14,991 weekday-profile projections, 3,359 initial-defer checks and one explicit zero-total test. These are checks rather than independent natural observations. Executed per-week rational checks and browser exact-solver parity are recorded separately in the QA files.
+\section{Model training and calibration}
+The pooled historical center matrix has column sums one. The pooled forecast equation $\widehat b=(W/b^{\rm fit}_1)AQ$ proves exact equality of the center share to the historical prior for every positive $W$. The spreads and both support bounds scale with $W$, so the combined certificate at a fixed radius, threshold and stress is independent of the week. 
+\par
+For a nonconstant benchmark, the fitting data provide features $(1,\operatorname{standardize}(\log W),\sin\phi,\cos\phi)$ with $\phi=2\pi(d-1)/365.25$ ($d$ is week start day of year). Ridge coefficient penalty matrix $\operatorname{diag}(0,1,1,1)$. Fit on log weekend/weekday ratio, exponentiate and bound to fitting range. The separate direct regression predicts share, clipped only for this statistical baseline. Fixed fitted coefficients and each calibration rank/radius appear in \texttt{forecast\_metadata.json}. Calibration is chronological, not exchangeable; missing finite rank yields unbounded total band or full share band.
+\par
+For weekday profile feasibility, independent class weekday propensity ranges $[l_j,u_j]$ form the convex combination interval $[(1-p)l_1+pl_2,(1-p)u_1+pu_2]$. A feasible total band induces $[W/b,W/a]$. This interval meets the convex-combination interval iff the two affine inequalities in the main paper hold, including equality. An independent breakpoint oracle verifies the intersection. The model deliberately relaxes inter-class profile dependence.
+\section{Results and sensitivity}
+\input{supp_local}
+\input{supp_mae}
+\input{supp_thresh}
+\input{supp_stress}
+\input{supp_scale_limit}
+The scale cap is a post-outcome diagnosis using fitting parameters only; the primary preregistered stress grid has not been changed. At NYC all tested scales exceed $s_* = 0.04560751$, so no symmetric RHS stress in $[0,1]$ can make both arithmetic candidates admissible, regardless of weekday volume. For .75 (also .65) all 52 NYC observed shares are above the threshold; .85 yields 16 above and 36 below. One-class issue accuracy is not evidence of discrimination. The raw forecast always defers; all primary matched comparisons with its native zero issue budget are undefined.
+\input{supp_matched}
+\clearpage
+\section{Audit lineage and reproducibility}
+The earlier R03 local pooled scenario study has 3,100 fuzzy scenario rows, 42 issues and 29 errors at .75 using exact observed total. There are only 155 unique test network-weeks; 33 ever issue and 20 ever err. Those repeated scenario rows are not independent weeks. R04 adds a different information contract and different chronological fit/calibration splits, so its counts must not be presented as a paired improvement on R03.
+\par
+To regenerate the evidence, use Python 3 and dependencies in \texttt{requirements.txt}; Node.js is needed for an independent JavaScript replay. From the package root:
+\begin{verbatim}
+python code/test_forecast_theorems.py
+python code/forecast_r04.py
+python code/diagnose_stress.py
+python code/render_tables.py
+node code/test_forecast_browser.js forecast_decisions.csv
+\end{verbatim}
+The complete case-by-case CSV has exact fractional endpoints, actual and predicted shares, admission, decision, and total-in-band and error attribution. The weekly data and result metadata allow reproduction without accessing raw trip records. To repeat source intake, place official annual ZIPs privately in a folder and execute \texttt{python code/aggregate\_nyc\_stream.py <folder>} (native compiler, zlib and unzip required). Slower independent Arrow intake is also included; use \texttt{download\_indego.py} and \texttt{aggregate\_indego.py} for Philadelphia. Audit SHA-256 before analysis. Raw source terms remain controlling. The repository/app are public research evidence; the app evaluates stored retrospective weeks, not live predictions.
+\par
+The AI disclosure is consolidated in the main manuscript before the reference list. Authorship and submission are not finalized in this research release.
+\end{document}

@@ -1,0 +1,13 @@
+Across five local held-out networks there are 258 distinct network-weeks; the four transfers reuse the NYC 2023 test weeks. The previous three-network observed-total audit is reproduced: 42 issues and 29 errors in 3,100 scenario rows, but only 155 unique network-weeks, 33 with any issue and 20 with any wrong issue.
+
+In NYC 2023, the pooled total MAPE is 4.56\%, with 49/52 observed totals inside the 90\% band and 51 inside the 95\% band. The ridge total alternative has MAPE 6.75\% and coverage 48/52. Fig.~\ref{fig:forecast} gives the temporal band; NYC local decision results are in Table~\ref{tab:nyc}.
+
+For NYC local, the post-outcome feasibility diagnostic uses fitting parameters only: $s_*=$0.04560751, smaller than every tested positive scale (.05, .10, .25). At $s=.10$ the admissible stress lower bound is 0.519892 and upper bound 0.221737, an empty interval. This establishes why every week defers for all nine settings. No tuning is performed. The fitted $A$ has determinant -0.12246 and 2-norm condition number 9.53.
+
+All 52 NYC test shares exceed .75 (range 75.57--90.08\%); therefore 75\% is a one-class decision test. The raw pooled prior issues 52 correct above-threshold decisions, not evidence of discrimination. At .85, 16 shares are above and 36 below. Calibrated previous-week comparator issues 23 with 1 error, direct ridge 40 with 8 errors; FFLS still defers all weeks. Nominal 90\% direct-share coverage is only 25/52; prior 45/52 and previous-week 50/52. No calibrated share model superiority is inferred from the .75 decision error count.
+
+The pooled center has MAE 4.69 pp, exactly the prior; direct ridge 4.09 pp; previous-week 1.59 pp; ridge-total center 38.13 pp. The 4-week block paired MAE difference (pooled center minus direct ridge) is 0.60 pp, 95\% descriptive interval [-0.77, 1.92]. Observed-total inversion MAE is 25.20 pp and uses unavailable future data.
+
+FFLS exact forecast issues 0 with 0 errors, calibrated band 0 with 0 errors, of which 0 occur when actual total is inside and 0 outside the band. The observed-total diagnostic issues 0 with 0 errors. Calibrated direct ridge issues 23 with 0 errors. Wrong-issue rate difference per week is 0.00 pp [0.00, 0.00]; deferrals cost zero in this statistic, so it cannot rank utility in isolation. Native FFLS matched-budget comparison with calibrated ridge is unavailable (zero or insufficient issues).
+
+Table~\ref{tab:transfer} shows transfer results on the same target weeks, not four independent test sets. Transfer changes both historical profile and calibration, and Philadelphia has a distinct pass-duration target. Full per-week outputs, lower/upper endpoints, decision loss radii and 65/85\% threshold sensitivity are supplied.

@@ -1,0 +1,8 @@
+{
+  "scenarios": 3100,
+  "issues": 42,
+  "errors": 29,
+  "unique_network_weeks": 155,
+  "weeks_with_any_issue": 33,
+  "weeks_with_any_error": 20
+}

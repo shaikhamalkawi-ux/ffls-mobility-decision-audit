@@ -1,0 +1,365 @@
+origin,target,method,nominal,budget,k,available,native_issued,errors
+Philadelphia,Philadelphia,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+Philadelphia,Philadelphia,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+Philadelphia,Philadelphia,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+Philadelphia,Philadelphia,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+Philadelphia,Philadelphia,Weekday profile,9/10,fixed10,5,0,0,
+Philadelphia,Philadelphia,Weekday profile,9/10,fixed20,10,0,0,
+Philadelphia,Philadelphia,Weekday profile,9/10,fixed40,20,0,0,
+Philadelphia,Philadelphia,Weekday profile,9/10,FFLS native,0,0,0,
+Philadelphia,Philadelphia,FFLS ridge total,9/10,fixed10,5,0,0,
+Philadelphia,Philadelphia,FFLS ridge total,9/10,fixed20,10,0,0,
+Philadelphia,Philadelphia,FFLS ridge total,9/10,fixed40,20,0,0,
+Philadelphia,Philadelphia,FFLS ridge total,9/10,FFLS native,0,0,0,
+Philadelphia,Philadelphia,Pooled prior,raw,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Pooled prior,raw,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Pooled prior,raw,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Pooled prior,raw,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Pooled prior,9/10,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Pooled prior,9/10,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Pooled prior,9/10,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Pooled prior,9/10,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Month prior,raw,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Month prior,raw,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Month prior,raw,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Month prior,raw,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Month prior,9/10,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Month prior,9/10,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Month prior,9/10,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Month prior,9/10,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Direct ridge,raw,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Direct ridge,raw,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Direct ridge,raw,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Direct ridge,raw,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Direct ridge,9/10,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Direct ridge,9/10,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Direct ridge,9/10,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Direct ridge,9/10,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Previous week,raw,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Previous week,raw,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Previous week,raw,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Previous week,raw,FFLS native,0,0,51,
+Philadelphia,Philadelphia,Previous week,9/10,fixed10,5,1,51,0
+Philadelphia,Philadelphia,Previous week,9/10,fixed20,10,1,51,0
+Philadelphia,Philadelphia,Previous week,9/10,fixed40,20,1,51,0
+Philadelphia,Philadelphia,Previous week,9/10,FFLS native,0,0,51,
+DC,DC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+DC,DC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+DC,DC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+DC,DC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+DC,DC,Weekday profile,9/10,fixed10,5,0,0,
+DC,DC,Weekday profile,9/10,fixed20,10,0,0,
+DC,DC,Weekday profile,9/10,fixed40,20,0,0,
+DC,DC,Weekday profile,9/10,FFLS native,0,0,0,
+DC,DC,FFLS ridge total,9/10,fixed10,5,0,0,
+DC,DC,FFLS ridge total,9/10,fixed20,10,0,0,
+DC,DC,FFLS ridge total,9/10,fixed40,20,0,0,
+DC,DC,FFLS ridge total,9/10,FFLS native,0,0,0,
+DC,DC,Pooled prior,raw,fixed10,5,1,52,0
+DC,DC,Pooled prior,raw,fixed20,10,1,52,0
+DC,DC,Pooled prior,raw,fixed40,20,1,52,1
+DC,DC,Pooled prior,raw,FFLS native,0,0,52,
+DC,DC,Pooled prior,9/10,fixed10,5,0,0,
+DC,DC,Pooled prior,9/10,fixed20,10,0,0,
+DC,DC,Pooled prior,9/10,fixed40,20,0,0,
+DC,DC,Pooled prior,9/10,FFLS native,0,0,0,
+DC,DC,Month prior,raw,fixed10,5,1,52,0
+DC,DC,Month prior,raw,fixed20,10,1,52,0
+DC,DC,Month prior,raw,fixed40,20,1,52,0
+DC,DC,Month prior,raw,FFLS native,0,0,52,
+DC,DC,Month prior,9/10,fixed10,5,1,5,0
+DC,DC,Month prior,9/10,fixed20,10,0,5,
+DC,DC,Month prior,9/10,fixed40,20,0,5,
+DC,DC,Month prior,9/10,FFLS native,0,0,5,
+DC,DC,Direct ridge,raw,fixed10,5,1,52,0
+DC,DC,Direct ridge,raw,fixed20,10,1,52,0
+DC,DC,Direct ridge,raw,fixed40,20,1,52,0
+DC,DC,Direct ridge,raw,FFLS native,0,0,52,
+DC,DC,Direct ridge,9/10,fixed10,5,1,5,0
+DC,DC,Direct ridge,9/10,fixed20,10,0,5,
+DC,DC,Direct ridge,9/10,fixed40,20,0,5,
+DC,DC,Direct ridge,9/10,FFLS native,0,0,5,
+DC,DC,Previous week,raw,fixed10,5,1,52,0
+DC,DC,Previous week,raw,fixed20,10,1,52,0
+DC,DC,Previous week,raw,fixed40,20,1,52,0
+DC,DC,Previous week,raw,FFLS native,0,0,52,
+DC,DC,Previous week,9/10,fixed10,5,1,17,0
+DC,DC,Previous week,9/10,fixed20,10,1,17,0
+DC,DC,Previous week,9/10,fixed40,20,0,17,
+DC,DC,Previous week,9/10,FFLS native,0,0,17,
+Chicago,Chicago,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+Chicago,Chicago,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+Chicago,Chicago,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+Chicago,Chicago,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+Chicago,Chicago,Weekday profile,9/10,fixed10,5,0,0,
+Chicago,Chicago,Weekday profile,9/10,fixed20,10,0,0,
+Chicago,Chicago,Weekday profile,9/10,fixed40,20,0,0,
+Chicago,Chicago,Weekday profile,9/10,FFLS native,0,0,0,
+Chicago,Chicago,FFLS ridge total,9/10,fixed10,5,0,0,
+Chicago,Chicago,FFLS ridge total,9/10,fixed20,10,0,0,
+Chicago,Chicago,FFLS ridge total,9/10,fixed40,20,0,0,
+Chicago,Chicago,FFLS ridge total,9/10,FFLS native,0,0,0,
+Chicago,Chicago,Pooled prior,raw,fixed10,5,1,51,0
+Chicago,Chicago,Pooled prior,raw,fixed20,10,1,51,0
+Chicago,Chicago,Pooled prior,raw,fixed40,20,1,51,1
+Chicago,Chicago,Pooled prior,raw,FFLS native,0,0,51,
+Chicago,Chicago,Pooled prior,9/10,fixed10,5,0,0,
+Chicago,Chicago,Pooled prior,9/10,fixed20,10,0,0,
+Chicago,Chicago,Pooled prior,9/10,fixed40,20,0,0,
+Chicago,Chicago,Pooled prior,9/10,FFLS native,0,0,0,
+Chicago,Chicago,Month prior,raw,fixed10,5,1,51,0
+Chicago,Chicago,Month prior,raw,fixed20,10,1,51,0
+Chicago,Chicago,Month prior,raw,fixed40,20,1,51,3
+Chicago,Chicago,Month prior,raw,FFLS native,0,0,51,
+Chicago,Chicago,Month prior,9/10,fixed10,5,1,12,0
+Chicago,Chicago,Month prior,9/10,fixed20,10,1,12,0
+Chicago,Chicago,Month prior,9/10,fixed40,20,0,12,
+Chicago,Chicago,Month prior,9/10,FFLS native,0,0,12,
+Chicago,Chicago,Direct ridge,raw,fixed10,5,1,51,0
+Chicago,Chicago,Direct ridge,raw,fixed20,10,1,51,0
+Chicago,Chicago,Direct ridge,raw,fixed40,20,1,51,0
+Chicago,Chicago,Direct ridge,raw,FFLS native,0,0,51,
+Chicago,Chicago,Direct ridge,9/10,fixed10,5,1,25,0
+Chicago,Chicago,Direct ridge,9/10,fixed20,10,1,25,0
+Chicago,Chicago,Direct ridge,9/10,fixed40,20,1,25,0
+Chicago,Chicago,Direct ridge,9/10,FFLS native,0,0,25,
+Chicago,Chicago,Previous week,raw,fixed10,5,1,51,0
+Chicago,Chicago,Previous week,raw,fixed20,10,1,51,0
+Chicago,Chicago,Previous week,raw,fixed40,20,1,51,0
+Chicago,Chicago,Previous week,raw,FFLS native,0,0,51,
+Chicago,Chicago,Previous week,9/10,fixed10,5,1,24,0
+Chicago,Chicago,Previous week,9/10,fixed20,10,1,24,0
+Chicago,Chicago,Previous week,9/10,fixed40,20,1,24,0
+Chicago,Chicago,Previous week,9/10,FFLS native,0,0,24,
+Boston,Boston,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+Boston,Boston,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+Boston,Boston,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+Boston,Boston,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+Boston,Boston,Weekday profile,9/10,fixed10,5,0,0,
+Boston,Boston,Weekday profile,9/10,fixed20,10,0,0,
+Boston,Boston,Weekday profile,9/10,fixed40,20,0,0,
+Boston,Boston,Weekday profile,9/10,FFLS native,0,0,0,
+Boston,Boston,FFLS ridge total,9/10,fixed10,5,0,0,
+Boston,Boston,FFLS ridge total,9/10,fixed20,10,0,0,
+Boston,Boston,FFLS ridge total,9/10,fixed40,20,0,0,
+Boston,Boston,FFLS ridge total,9/10,FFLS native,0,0,0,
+Boston,Boston,Pooled prior,raw,fixed10,5,1,52,5
+Boston,Boston,Pooled prior,raw,fixed20,10,1,52,10
+Boston,Boston,Pooled prior,raw,fixed40,20,1,52,19
+Boston,Boston,Pooled prior,raw,FFLS native,0,0,52,
+Boston,Boston,Pooled prior,9/10,fixed10,5,0,0,
+Boston,Boston,Pooled prior,9/10,fixed20,10,0,0,
+Boston,Boston,Pooled prior,9/10,fixed40,20,0,0,
+Boston,Boston,Pooled prior,9/10,FFLS native,0,0,0,
+Boston,Boston,Month prior,raw,fixed10,5,1,52,5
+Boston,Boston,Month prior,raw,fixed20,10,1,52,7
+Boston,Boston,Month prior,raw,fixed40,20,1,52,7
+Boston,Boston,Month prior,raw,FFLS native,0,0,52,
+Boston,Boston,Month prior,9/10,fixed10,5,0,0,
+Boston,Boston,Month prior,9/10,fixed20,10,0,0,
+Boston,Boston,Month prior,9/10,fixed40,20,0,0,
+Boston,Boston,Month prior,9/10,FFLS native,0,0,0,
+Boston,Boston,Direct ridge,raw,fixed10,5,1,52,0
+Boston,Boston,Direct ridge,raw,fixed20,10,1,52,0
+Boston,Boston,Direct ridge,raw,fixed40,20,1,52,3
+Boston,Boston,Direct ridge,raw,FFLS native,0,0,52,
+Boston,Boston,Direct ridge,9/10,fixed10,5,0,0,
+Boston,Boston,Direct ridge,9/10,fixed20,10,0,0,
+Boston,Boston,Direct ridge,9/10,fixed40,20,0,0,
+Boston,Boston,Direct ridge,9/10,FFLS native,0,0,0,
+Boston,Boston,Previous week,raw,fixed10,5,1,52,0
+Boston,Boston,Previous week,raw,fixed20,10,1,52,0
+Boston,Boston,Previous week,raw,fixed40,20,1,52,0
+Boston,Boston,Previous week,raw,FFLS native,0,0,52,
+Boston,Boston,Previous week,9/10,fixed10,5,1,41,0
+Boston,Boston,Previous week,9/10,fixed20,10,1,41,0
+Boston,Boston,Previous week,9/10,fixed40,20,1,41,0
+Boston,Boston,Previous week,9/10,FFLS native,0,0,41,
+NYC,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+NYC,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+NYC,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+NYC,NYC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+NYC,NYC,Weekday profile,9/10,fixed10,5,0,0,
+NYC,NYC,Weekday profile,9/10,fixed20,10,0,0,
+NYC,NYC,Weekday profile,9/10,fixed40,20,0,0,
+NYC,NYC,Weekday profile,9/10,FFLS native,0,0,0,
+NYC,NYC,FFLS ridge total,9/10,fixed10,5,0,0,
+NYC,NYC,FFLS ridge total,9/10,fixed20,10,0,0,
+NYC,NYC,FFLS ridge total,9/10,fixed40,20,0,0,
+NYC,NYC,FFLS ridge total,9/10,FFLS native,0,0,0,
+NYC,NYC,Pooled prior,raw,fixed10,5,1,52,0
+NYC,NYC,Pooled prior,raw,fixed20,10,1,52,0
+NYC,NYC,Pooled prior,raw,fixed40,20,1,52,0
+NYC,NYC,Pooled prior,raw,FFLS native,0,0,52,
+NYC,NYC,Pooled prior,9/10,fixed10,5,0,0,
+NYC,NYC,Pooled prior,9/10,fixed20,10,0,0,
+NYC,NYC,Pooled prior,9/10,fixed40,20,0,0,
+NYC,NYC,Pooled prior,9/10,FFLS native,0,0,0,
+NYC,NYC,Month prior,raw,fixed10,5,1,52,0
+NYC,NYC,Month prior,raw,fixed20,10,1,52,0
+NYC,NYC,Month prior,raw,fixed40,20,1,52,0
+NYC,NYC,Month prior,raw,FFLS native,0,0,52,
+NYC,NYC,Month prior,9/10,fixed10,5,1,5,0
+NYC,NYC,Month prior,9/10,fixed20,10,0,5,
+NYC,NYC,Month prior,9/10,fixed40,20,0,5,
+NYC,NYC,Month prior,9/10,FFLS native,0,0,5,
+NYC,NYC,Direct ridge,raw,fixed10,5,1,52,0
+NYC,NYC,Direct ridge,raw,fixed20,10,1,52,0
+NYC,NYC,Direct ridge,raw,fixed40,20,1,52,0
+NYC,NYC,Direct ridge,raw,FFLS native,0,0,52,
+NYC,NYC,Direct ridge,9/10,fixed10,5,1,23,0
+NYC,NYC,Direct ridge,9/10,fixed20,10,1,23,0
+NYC,NYC,Direct ridge,9/10,fixed40,20,1,23,0
+NYC,NYC,Direct ridge,9/10,FFLS native,0,0,23,
+NYC,NYC,Previous week,raw,fixed10,5,1,52,0
+NYC,NYC,Previous week,raw,fixed20,10,1,52,0
+NYC,NYC,Previous week,raw,fixed40,20,1,52,0
+NYC,NYC,Previous week,raw,FFLS native,0,0,52,
+NYC,NYC,Previous week,9/10,fixed10,5,1,36,0
+NYC,NYC,Previous week,9/10,fixed20,10,1,36,0
+NYC,NYC,Previous week,9/10,fixed40,20,1,36,0
+NYC,NYC,Previous week,9/10,FFLS native,0,0,36,
+Philadelphia,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+Philadelphia,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+Philadelphia,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+Philadelphia,NYC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+Philadelphia,NYC,Weekday profile,9/10,fixed10,5,0,0,
+Philadelphia,NYC,Weekday profile,9/10,fixed20,10,0,0,
+Philadelphia,NYC,Weekday profile,9/10,fixed40,20,0,0,
+Philadelphia,NYC,Weekday profile,9/10,FFLS native,0,0,0,
+Philadelphia,NYC,FFLS ridge total,9/10,fixed10,5,0,0,
+Philadelphia,NYC,FFLS ridge total,9/10,fixed20,10,0,0,
+Philadelphia,NYC,FFLS ridge total,9/10,fixed40,20,0,0,
+Philadelphia,NYC,FFLS ridge total,9/10,FFLS native,0,0,0,
+Philadelphia,NYC,Pooled prior,raw,fixed10,5,1,52,0
+Philadelphia,NYC,Pooled prior,raw,fixed20,10,1,52,0
+Philadelphia,NYC,Pooled prior,raw,fixed40,20,1,52,0
+Philadelphia,NYC,Pooled prior,raw,FFLS native,0,0,52,
+Philadelphia,NYC,Pooled prior,9/10,fixed10,5,1,52,0
+Philadelphia,NYC,Pooled prior,9/10,fixed20,10,1,52,0
+Philadelphia,NYC,Pooled prior,9/10,fixed40,20,1,52,0
+Philadelphia,NYC,Pooled prior,9/10,FFLS native,0,0,52,
+Philadelphia,NYC,Month prior,raw,fixed10,5,1,52,0
+Philadelphia,NYC,Month prior,raw,fixed20,10,1,52,0
+Philadelphia,NYC,Month prior,raw,fixed40,20,1,52,0
+Philadelphia,NYC,Month prior,raw,FFLS native,0,0,52,
+Philadelphia,NYC,Month prior,9/10,fixed10,5,1,52,0
+Philadelphia,NYC,Month prior,9/10,fixed20,10,1,52,0
+Philadelphia,NYC,Month prior,9/10,fixed40,20,1,52,0
+Philadelphia,NYC,Month prior,9/10,FFLS native,0,0,52,
+Philadelphia,NYC,Direct ridge,raw,fixed10,5,1,52,0
+Philadelphia,NYC,Direct ridge,raw,fixed20,10,1,52,0
+Philadelphia,NYC,Direct ridge,raw,fixed40,20,1,52,0
+Philadelphia,NYC,Direct ridge,raw,FFLS native,0,0,52,
+Philadelphia,NYC,Direct ridge,9/10,fixed10,5,1,52,0
+Philadelphia,NYC,Direct ridge,9/10,fixed20,10,1,52,0
+Philadelphia,NYC,Direct ridge,9/10,fixed40,20,1,52,0
+Philadelphia,NYC,Direct ridge,9/10,FFLS native,0,0,52,
+DC,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+DC,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+DC,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+DC,NYC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+DC,NYC,Weekday profile,9/10,fixed10,5,0,0,
+DC,NYC,Weekday profile,9/10,fixed20,10,0,0,
+DC,NYC,Weekday profile,9/10,fixed40,20,0,0,
+DC,NYC,Weekday profile,9/10,FFLS native,0,0,0,
+DC,NYC,FFLS ridge total,9/10,fixed10,5,0,0,
+DC,NYC,FFLS ridge total,9/10,fixed20,10,0,0,
+DC,NYC,FFLS ridge total,9/10,fixed40,20,0,0,
+DC,NYC,FFLS ridge total,9/10,FFLS native,0,0,0,
+DC,NYC,Pooled prior,raw,fixed10,5,1,52,0
+DC,NYC,Pooled prior,raw,fixed20,10,1,52,0
+DC,NYC,Pooled prior,raw,fixed40,20,1,52,0
+DC,NYC,Pooled prior,raw,FFLS native,0,0,52,
+DC,NYC,Pooled prior,9/10,fixed10,5,0,0,
+DC,NYC,Pooled prior,9/10,fixed20,10,0,0,
+DC,NYC,Pooled prior,9/10,fixed40,20,0,0,
+DC,NYC,Pooled prior,9/10,FFLS native,0,0,0,
+DC,NYC,Month prior,raw,fixed10,5,1,52,0
+DC,NYC,Month prior,raw,fixed20,10,1,52,0
+DC,NYC,Month prior,raw,fixed40,20,1,52,0
+DC,NYC,Month prior,raw,FFLS native,0,0,52,
+DC,NYC,Month prior,9/10,fixed10,5,1,5,0
+DC,NYC,Month prior,9/10,fixed20,10,0,5,
+DC,NYC,Month prior,9/10,fixed40,20,0,5,
+DC,NYC,Month prior,9/10,FFLS native,0,0,5,
+DC,NYC,Direct ridge,raw,fixed10,5,1,52,5
+DC,NYC,Direct ridge,raw,fixed20,10,1,52,10
+DC,NYC,Direct ridge,raw,fixed40,20,1,52,20
+DC,NYC,Direct ridge,raw,FFLS native,0,0,52,
+DC,NYC,Direct ridge,9/10,fixed10,5,0,1,
+DC,NYC,Direct ridge,9/10,fixed20,10,0,1,
+DC,NYC,Direct ridge,9/10,fixed40,20,0,1,
+DC,NYC,Direct ridge,9/10,FFLS native,0,0,1,
+Chicago,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+Chicago,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+Chicago,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+Chicago,NYC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+Chicago,NYC,Weekday profile,9/10,fixed10,5,0,0,
+Chicago,NYC,Weekday profile,9/10,fixed20,10,0,0,
+Chicago,NYC,Weekday profile,9/10,fixed40,20,0,0,
+Chicago,NYC,Weekday profile,9/10,FFLS native,0,0,0,
+Chicago,NYC,FFLS ridge total,9/10,fixed10,5,0,0,
+Chicago,NYC,FFLS ridge total,9/10,fixed20,10,0,0,
+Chicago,NYC,FFLS ridge total,9/10,fixed40,20,0,0,
+Chicago,NYC,FFLS ridge total,9/10,FFLS native,0,0,0,
+Chicago,NYC,Pooled prior,raw,fixed10,5,1,52,0
+Chicago,NYC,Pooled prior,raw,fixed20,10,1,52,0
+Chicago,NYC,Pooled prior,raw,fixed40,20,1,52,0
+Chicago,NYC,Pooled prior,raw,FFLS native,0,0,52,
+Chicago,NYC,Pooled prior,9/10,fixed10,5,0,0,
+Chicago,NYC,Pooled prior,9/10,fixed20,10,0,0,
+Chicago,NYC,Pooled prior,9/10,fixed40,20,0,0,
+Chicago,NYC,Pooled prior,9/10,FFLS native,0,0,0,
+Chicago,NYC,Month prior,raw,fixed10,5,1,52,0
+Chicago,NYC,Month prior,raw,fixed20,10,1,52,0
+Chicago,NYC,Month prior,raw,fixed40,20,1,52,0
+Chicago,NYC,Month prior,raw,FFLS native,0,0,52,
+Chicago,NYC,Month prior,9/10,fixed10,5,1,13,0
+Chicago,NYC,Month prior,9/10,fixed20,10,1,13,0
+Chicago,NYC,Month prior,9/10,fixed40,20,0,13,
+Chicago,NYC,Month prior,9/10,FFLS native,0,0,13,
+Chicago,NYC,Direct ridge,raw,fixed10,5,1,52,5
+Chicago,NYC,Direct ridge,raw,fixed20,10,1,52,10
+Chicago,NYC,Direct ridge,raw,fixed40,20,1,52,20
+Chicago,NYC,Direct ridge,raw,FFLS native,0,0,52,
+Chicago,NYC,Direct ridge,9/10,fixed10,5,1,25,5
+Chicago,NYC,Direct ridge,9/10,fixed20,10,1,25,10
+Chicago,NYC,Direct ridge,9/10,fixed40,20,1,25,20
+Chicago,NYC,Direct ridge,9/10,FFLS native,0,0,25,
+Boston,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed10,5,0,0,
+Boston,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed20,10,0,0,
+Boston,NYC,FFLS calibrated total s0.10 e0.10,9/10,fixed40,20,0,0,
+Boston,NYC,FFLS calibrated total s0.10 e0.10,9/10,FFLS native,0,0,0,
+Boston,NYC,Weekday profile,9/10,fixed10,5,0,0,
+Boston,NYC,Weekday profile,9/10,fixed20,10,0,0,
+Boston,NYC,Weekday profile,9/10,fixed40,20,0,0,
+Boston,NYC,Weekday profile,9/10,FFLS native,0,0,0,
+Boston,NYC,FFLS ridge total,9/10,fixed10,5,0,0,
+Boston,NYC,FFLS ridge total,9/10,fixed20,10,0,0,
+Boston,NYC,FFLS ridge total,9/10,fixed40,20,0,0,
+Boston,NYC,FFLS ridge total,9/10,FFLS native,0,0,0,
+Boston,NYC,Pooled prior,raw,fixed10,5,1,52,5
+Boston,NYC,Pooled prior,raw,fixed20,10,1,52,10
+Boston,NYC,Pooled prior,raw,fixed40,20,1,52,20
+Boston,NYC,Pooled prior,raw,FFLS native,0,0,52,
+Boston,NYC,Pooled prior,9/10,fixed10,5,0,0,
+Boston,NYC,Pooled prior,9/10,fixed20,10,0,0,
+Boston,NYC,Pooled prior,9/10,fixed40,20,0,0,
+Boston,NYC,Pooled prior,9/10,FFLS native,0,0,0,
+Boston,NYC,Month prior,raw,fixed10,5,1,52,5
+Boston,NYC,Month prior,raw,fixed20,10,1,52,8
+Boston,NYC,Month prior,raw,fixed40,20,1,52,8
+Boston,NYC,Month prior,raw,FFLS native,0,0,52,
+Boston,NYC,Month prior,9/10,fixed10,5,0,0,
+Boston,NYC,Month prior,9/10,fixed20,10,0,0,
+Boston,NYC,Month prior,9/10,fixed40,20,0,0,
+Boston,NYC,Month prior,9/10,FFLS native,0,0,0,
+Boston,NYC,Direct ridge,raw,fixed10,5,1,52,5
+Boston,NYC,Direct ridge,raw,fixed20,10,1,52,10
+Boston,NYC,Direct ridge,raw,fixed40,20,1,52,20
+Boston,NYC,Direct ridge,raw,FFLS native,0,0,52,
+Boston,NYC,Direct ridge,9/10,fixed10,5,0,0,
+Boston,NYC,Direct ridge,9/10,fixed20,10,0,0,
+Boston,NYC,Direct ridge,9/10,fixed40,20,0,0,
+Boston,NYC,Direct ridge,9/10,FFLS native,0,0,0,

@@ -1,0 +1,14 @@
+{
+  "masked_future_invariance": 466,
+  "profile_projection": 2796,
+  "oracle_exact_vertex": 654,
+  "wrong_implies_share_miss": 1464,
+  "homogeneity_equals_prior": 9,
+  "forecast_exact_vertex": 519,
+  "critical_boundary": 207,
+  "critical_below": 207,
+  "critical_above": 207,
+  "band_vertex_nesting": 3114,
+  "forecast_issue_nesting": 206,
+  "decision_rows": 70824
+}
