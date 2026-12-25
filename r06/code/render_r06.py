@@ -43,7 +43,7 @@ for _,v in m.iterrows():body+=f'{v.case} & {int(v.n)} & {int(v.above_truth)} & {
 body+=r'\bottomrule\end{tabular}\end{table}'
 tab('mobility.tex',body)
 # Chart: rate and width frontier, distinct proxy contracts. Annotation actual N issue/errors
-plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'font.family':'DejaVu Sans'})
+plt.rcParams.update({'font.size':9,'axes.spines.top':False,'axes.spines.right':False,'font.family':'DejaVu Sans','pdf.fonttype':42})
 fig,axs=plt.subplots(1,2,figsize=(7.1,2.5),layout='constrained')
 x=np.arange(3);cmap=['#718096','#2b6cb0','#147d72']
 contracts=[None,'Target-labelled','All-labelled'];labels=['Aggregate','Wind labelled','All labelled']
