@@ -1,0 +1,261 @@
+source,target,contract,test,reference,n,delta,lo,hi
+Elexon,accepted,Generation,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,accepted,Generation,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,accepted,Generation,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,accepted,Generation,2025-H2,Mass point,184,-0.0013071439754487463,-0.003921431926346239,0.0
+Elexon,accepted,Generation,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,accepted,Generation,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,accepted,Generation,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,accepted,Generation,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,accepted,Generation,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,accepted,Generation,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,accepted,Generation,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,accepted,Generation,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,accepted,Operations,2025-H2,Ridge,184,0.0002909277538184375,0.0,0.0008727832614553124
+Elexon,accepted,Operations,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,accepted,Operations,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,accepted,Operations,2025-H2,Mass point,184,-0.001126241256820758,-0.0042515070319175865,0.0008727832614553124
+Elexon,accepted,Operations,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,accepted,Operations,2025-H2,Prefix,184,-0.029259622096852646,-0.05279646287170895,-0.010310069749710278
+Elexon,accepted,Operations,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,accepted,Operations,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,accepted,Operations,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,accepted,Operations,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,accepted,Operations,2026-Q1,Mass point,89,-0.00023909228872543063,-0.0007172768661762919,0.0
+Elexon,accepted,Operations,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,accepted,Operations,2026-Q1,Prefix,89,-0.006573260133232161,-0.0160289693950032,-4.781634341869716e-05
+Elexon,accepted,Operations,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,exposure,Generation,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,exposure,Generation,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,exposure,Generation,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,exposure,Generation,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,exposure,Generation,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,exposure,Generation,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,exposure,Generation,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,exposure,Generation,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,exposure,Generation,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,exposure,Generation,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,exposure,Generation,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,exposure,Generation,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,Prefix,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,Prefix,89,0.0,0.0,0.0
+Elexon,exposure,Operations,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,volume,Generation,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,volume,Generation,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,volume,Generation,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,volume,Generation,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,volume,Generation,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,volume,Generation,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,volume,Generation,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,volume,Generation,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,volume,Generation,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,volume,Generation,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,volume,Generation,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,volume,Generation,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,Prefix,184,0.0,0.0,0.0
+Elexon,volume,Operations,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,Prefix,89,0.0,0.0,0.0
+Elexon,volume,Operations,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2025-H2,HGB,184,-0.0023715212449570873,-0.007114563734871262,0.0
+Elexon,accepted-2h,Generation,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,accepted-2h,Generation,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,accepted-2h,Operations,2025-H2,Ridge,184,-0.0021487506152902754,-0.009163197683679498,0.0051845725270125795
+Elexon,accepted-2h,Operations,2025-H2,HGB,184,0.00014120480847668444,-0.0033783854692935565,0.0034835183410343805
+Elexon,accepted-2h,Operations,2025-H2,CQR,184,0.004044249007507703,0.0,0.00861823110448467
+Elexon,accepted-2h,Operations,2025-H2,Mass point,184,-0.002530315108880896,-0.007337279266417567,0.002060734335868235
+Elexon,accepted-2h,Operations,2025-H2,Prior,184,0.004044249007507703,0.0,0.00861823110448467
+Elexon,accepted-2h,Operations,2025-H2,Prefix,184,0.0028385994215105177,-0.008199504827514555,0.016914636661651897
+Elexon,accepted-2h,Operations,2025-H2,Hybrid 95+95,184,-0.0001793626606553922,-0.003698438762167463,0.003319595564495495
+Elexon,accepted-2h,Operations,2026-Q1,Ridge,89,0.0008712883392186301,-0.002468307803073578,0.004210884481510838
+Elexon,accepted-2h,Operations,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,accepted-2h,Operations,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,accepted-2h,Operations,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,accepted-2h,Operations,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,accepted-2h,Operations,2026-Q1,Prefix,89,-0.007163413255568292,-0.0241853702184287,0.003902195875237968
+Elexon,accepted-2h,Operations,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2025-H2,Ridge,182,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2025-H2,HGB,182,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2025-H2,CQR,182,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2025-H2,Mass point,182,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2025-H2,Prior,182,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2025-H2,Hybrid 95+95,182,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,exposure-2h,Generation,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,Ridge,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,HGB,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,CQR,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,Mass point,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,Prior,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,Prefix,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2025-H2,Hybrid 95+95,182,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,Prefix,89,0.0,0.0,0.0
+Elexon,exposure-2h,Operations,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,volume-2h,Generation,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,Ridge,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,HGB,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,CQR,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,Mass point,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,Prior,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,Prefix,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2025-H2,Hybrid 95+95,184,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,Ridge,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,HGB,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,CQR,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,Mass point,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,Prior,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,Prefix,89,0.0,0.0,0.0
+Elexon,volume-2h,Operations,2026-Q1,Hybrid 95+95,89,0.0,0.0,0.0
+NESO,cost,Generation,2024-25,Ridge,723,0.0,0.0,0.0
+NESO,cost,Generation,2024-25,HGB,723,0.0,0.0,0.0
+NESO,cost,Generation,2024-25,CQR,723,0.0,0.0,0.0
+NESO,cost,Generation,2024-25,Mass point,723,0.0,0.0,0.0
+NESO,cost,Generation,2024-25,Prior,723,0.0,0.0,0.0
+NESO,cost,Generation,2024-25,Hybrid 95+95,723,0.0,0.0,0.0
+NESO,cost,Generation,2026,Ridge,338,0.0,0.0,0.0
+NESO,cost,Generation,2026,HGB,338,0.0,0.0,0.0
+NESO,cost,Generation,2026,CQR,338,0.0,0.0,0.0
+NESO,cost,Generation,2026,Mass point,338,0.0,0.0,0.0
+NESO,cost,Generation,2026,Prior,338,0.0,0.0,0.0
+NESO,cost,Generation,2026,Hybrid 95+95,338,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,Ridge,723,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,HGB,723,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,CQR,723,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,Mass point,723,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,Prior,723,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,Prefix,723,0.0,0.0,0.0
+NESO,cost,Operations,2024-25,Hybrid 95+95,723,0.0,0.0,0.0
+NESO,cost,Operations,2026,Ridge,338,0.0,0.0,0.0
+NESO,cost,Operations,2026,HGB,338,0.0,0.0,0.0
+NESO,cost,Operations,2026,CQR,338,0.0,0.0,0.0
+NESO,cost,Operations,2026,Mass point,338,0.0,0.0,0.0
+NESO,cost,Operations,2026,Prior,338,0.0,0.0,0.0
+NESO,cost,Operations,2026,Prefix,338,0.0,0.0,0.0
+NESO,cost,Operations,2026,Hybrid 95+95,338,0.0,0.0,0.0
+NESO,volume,Generation,2024-25,Ridge,725,0.0,0.0,0.0
+NESO,volume,Generation,2024-25,HGB,725,0.0,0.0,0.0
+NESO,volume,Generation,2024-25,CQR,725,0.0,0.0,0.0
+NESO,volume,Generation,2024-25,Mass point,725,0.0,0.0,0.0
+NESO,volume,Generation,2024-25,Prior,725,0.0,0.0,0.0
+NESO,volume,Generation,2024-25,Hybrid 95+95,725,0.0,0.0,0.0
+NESO,volume,Generation,2026,Ridge,339,0.0,0.0,0.0
+NESO,volume,Generation,2026,HGB,339,0.0,0.0,0.0
+NESO,volume,Generation,2026,CQR,339,0.0,0.0,0.0
+NESO,volume,Generation,2026,Mass point,339,0.0,0.0,0.0
+NESO,volume,Generation,2026,Prior,339,0.0,0.0,0.0
+NESO,volume,Generation,2026,Hybrid 95+95,339,0.0,0.0,0.0
+NESO,volume,Operations,2024-25,Ridge,725,0.0,0.0,0.0
+NESO,volume,Operations,2024-25,HGB,725,0.0,0.0,0.0
+NESO,volume,Operations,2024-25,CQR,725,0.0,0.0,0.0
+NESO,volume,Operations,2024-25,Mass point,725,-0.0004723597092625113,-0.0012742872955636114,0.0
+NESO,volume,Operations,2024-25,Prior,725,0.0,0.0,0.0
+NESO,volume,Operations,2024-25,Prefix,725,0.0,0.0,0.0
+NESO,volume,Operations,2024-25,Hybrid 95+95,725,0.0,0.0,0.0
+NESO,volume,Operations,2026,Ridge,339,0.0,0.0,0.0
+NESO,volume,Operations,2026,HGB,339,0.0,0.0,0.0
+NESO,volume,Operations,2026,CQR,339,0.0,0.0,0.0
+NESO,volume,Operations,2026,Mass point,339,0.0,0.0,0.0
+NESO,volume,Operations,2026,Prior,339,0.0,0.0,0.0
+NESO,volume,Operations,2026,Prefix,339,0.0,0.0,0.0
+NESO,volume,Operations,2026,Hybrid 95+95,339,0.0,0.0,0.0
+NESO,cost-2h,Generation,2024-25,Ridge,725,0.0,0.0,0.0
+NESO,cost-2h,Generation,2024-25,HGB,725,0.0,0.0,0.0
+NESO,cost-2h,Generation,2024-25,CQR,725,0.0,0.0,0.0
+NESO,cost-2h,Generation,2024-25,Mass point,725,0.0,0.0,0.0
+NESO,cost-2h,Generation,2024-25,Prior,725,0.0,0.0,0.0
+NESO,cost-2h,Generation,2024-25,Hybrid 95+95,725,0.0,0.0,0.0
+NESO,cost-2h,Generation,2026,Ridge,339,0.0,0.0,0.0
+NESO,cost-2h,Generation,2026,HGB,339,0.0,0.0,0.0
+NESO,cost-2h,Generation,2026,CQR,339,0.0,0.0,0.0
+NESO,cost-2h,Generation,2026,Mass point,339,0.0,0.0,0.0
+NESO,cost-2h,Generation,2026,Prior,339,0.0,0.0,0.0
+NESO,cost-2h,Generation,2026,Hybrid 95+95,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,Ridge,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,HGB,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,CQR,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,Mass point,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,Prior,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,Prefix,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2024-25,Hybrid 95+95,725,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,Ridge,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,HGB,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,CQR,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,Mass point,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,Prior,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,Prefix,339,0.0,0.0,0.0
+NESO,cost-2h,Operations,2026,Hybrid 95+95,339,0.0,0.0,0.0
+NESO,volume-2h,Generation,2024-25,Ridge,725,0.0,0.0,0.0
+NESO,volume-2h,Generation,2024-25,HGB,725,0.0,0.0,0.0
+NESO,volume-2h,Generation,2024-25,CQR,725,0.0,0.0,0.0
+NESO,volume-2h,Generation,2024-25,Mass point,725,0.0,0.0,0.0
+NESO,volume-2h,Generation,2024-25,Prior,725,0.0,0.0,0.0
+NESO,volume-2h,Generation,2024-25,Hybrid 95+95,725,0.0,0.0,0.0
+NESO,volume-2h,Generation,2026,Ridge,339,0.0,0.0,0.0
+NESO,volume-2h,Generation,2026,HGB,339,0.0,0.0,0.0
+NESO,volume-2h,Generation,2026,CQR,339,0.0,0.0,0.0
+NESO,volume-2h,Generation,2026,Mass point,339,0.0,0.0,0.0
+NESO,volume-2h,Generation,2026,Prior,339,0.0,0.0,0.0
+NESO,volume-2h,Generation,2026,Hybrid 95+95,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,Ridge,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,HGB,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,CQR,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,Mass point,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,Prior,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,Prefix,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2024-25,Hybrid 95+95,725,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,Ridge,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,HGB,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,CQR,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,Mass point,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,Prior,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,Prefix,339,0.0,0.0,0.0
+NESO,volume-2h,Operations,2026,Hybrid 95+95,339,0.0,0.0,0.0

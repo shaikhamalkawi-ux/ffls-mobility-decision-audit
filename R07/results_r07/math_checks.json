@@ -1,0 +1,10 @@
+{
+  "closed_form_regret": 6000,
+  "worst_loss": 6000,
+  "decision": 6800,
+  "lp_box_synthetic": 600,
+  "lp_box_real": 1600,
+  "joint_containment": 21989,
+  "maximum_lp_error": 8.881784197001252e-16,
+  "realized_regret_bound": 472968
+}
