@@ -20,3 +20,6 @@ See [PROTOCOL.md](PROTOCOL.md). Aggregates are in the public results directory a
 
 ## Reproducibility boundary
 No new source dataset or raw records are posted. Per-period outputs and the prior data archive are retained privately. All public numerical exports are cohort-level aggregates. Code follows the repository's existing licensing terms.
+
+## Reusable toolkit and exact-input manifest (v1.0.0)
+The independent [cross-domain toolkit](../toolkit/README.md) ships six synthetic examples and a standard-library Python API. The [historical adapter](../toolkit/historical_baseline/README.md) supplies the required baseline modules, split metadata, named prepared-input hashes and a validator; the private inputs themselves are not published. The original R09 results are unchanged.
