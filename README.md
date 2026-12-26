@@ -1,3 +1,9 @@
+# When Is Information Sufficient? Sharp Fuzzy Decision Certificates under Partial Observations
+
+**R09 (27 December 2026)** adds the partial-prefix theorem, fixed-support frontier, exploratory nested joint experiment, and public aggregate evidence: [R09 reproducibility package](R09/README.md), [interactive app](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/). Previous R08/R07 records remain below.
+
+---
+
 # From Fuzzy Inversion to Sharp Decision Certificates: Mobility and Power-Grid Balancing
 The eight-page R08 conference edition preserves the frozen R07 results without refitting. [Technical notes and aggregate evidence](R08/Technical_Notes.md) replace a separate conference supplement.
 
