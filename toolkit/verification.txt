@@ -1,0 +1,13 @@
+test_boundary (test_reference.TestReference.test_boundary) ... ok
+test_fixtures (test_reference.TestReference.test_fixtures) ... ok
+test_lp_all_subsets (test_reference.TestReference.test_lp_all_subsets) ... ok
+test_monotonic (test_reference.TestReference.test_monotonic) ... ok
+test_rescale (test_reference.TestReference.test_rescale) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.968s
+
+OK
+Independent LP: 48 subset cases; 90 finite endpoints; 3 infeasible; max absolute error 1.11e-16
+Browser/Python parity: 20 trace stages, max absolute endpoint difference 0 (Node.js).
+No historical data loaded; no large experiments rerun.
