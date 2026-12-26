@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use the FFLS Information Sufficiency Frontier toolkit, please cite this software release."
+title: "FFLS Information Sufficiency Frontier: Domain-Independent Conditional Share Certificates"
+type: software
+version: "1.0.0"
+date-released: 2026-12-27
+authors:
+  - family-names: Alsbakhi
+    given-names: Abdulhamid
+  - family-names: Malkawi
+    given-names: Ghassan
+    orcid: "https://orcid.org/0000-0002-5320-7561"
+  - family-names: Elsayed
+    given-names: Ahmed
+  - family-names: Terefe
+    given-names: Ephrem
+  - family-names: Altigani
+    given-names: Abdelrahman
+  - family-names: Naserelden
+    given-names: Shiraz
+  - family-names: Elsersy
+    given-names: Mohamed
+repository-code: "https://github.com/shaikhamalkawi-ux/ffls-mobility-decision-audit"
+url: "https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/toolkit.html"
+abstract: "Domain-independent software implementing sharp conditional class-share projection under total and partial prefix constraints, with public synthetic fixtures and browser calculator. Historical results in the companion repository are aggregates only; private inputs are not included."
+keywords:
+  - fully fuzzy linear systems
+  - partial observations
+  - information sufficiency
+  - decision certificates
+  - reproducibility
