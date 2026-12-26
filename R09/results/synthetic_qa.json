@@ -1,0 +1,6 @@
+{
+  "synthetic_cases": 600,
+  "feasible_endpoint_comparisons": 874,
+  "empty_cases": 163,
+  "max_abs_difference": 2.220446049250313e-16
+}
