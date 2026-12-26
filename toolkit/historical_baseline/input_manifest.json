@@ -1,0 +1,67 @@
+[
+  {
+    "path": "data_r06/GB_hourly.csv",
+    "bytes": 1481426,
+    "sha256": "78f1e60f83f4efd806f94c48ee94060d39c49986a13a89b9cf69a53b9aa6f9a5"
+  },
+  {
+    "path": "data_r06/GB_2026_hourly.csv",
+    "bytes": 291086,
+    "sha256": "588b1f03b973f59d317f561d51bb4f9cdfb6afabdf582afad7eecd8a95d7bbf3"
+  },
+  {
+    "path": "data_r06/FR_hourly.csv",
+    "bytes": 1432532,
+    "sha256": "bb08f38cf72ba895513b4802b379fd91854b51bb452400d28d4aa897e7cb3ec2"
+  },
+  {
+    "path": "data_r06/mobility/bluebikes_2024_daily.csv",
+    "bytes": 8198,
+    "sha256": "f10e02a2cabf0b2c01f8dfd2e6a5f779e444528a6489071e674ede2772ca5f4c"
+  },
+  {
+    "path": "data_r06/mobility/bluebikes_2025_daily.csv",
+    "bytes": 8138,
+    "sha256": "df76b066ae5368cf5a0d5f3045828921d5347c73deaaf298c7c0aa0e2a17478c"
+  },
+  {
+    "path": "data_r06/mobility/boston_daily_study.csv",
+    "bytes": 15143,
+    "sha256": "5821209a07f595eb8ec938352b090d74e9cfecb67eb86f49bae577209afb7230"
+  },
+  {
+    "path": "data_r06/mobility/day.csv",
+    "bytes": 57569,
+    "sha256": "a6bcf826782d3c0fbfdcbeead17cd0884185a0dafe8ff10cd48a874ee7ba18be"
+  },
+  {
+    "path": "data_r06/mobility/divvy_2024_daily.csv",
+    "bytes": 8310,
+    "sha256": "27c50b17b9aa3e5d389592ed21be81beb2ed86a4c477b011e1d8fb47fee6dc50"
+  },
+  {
+    "path": "data_r06/mobility/divvy_2025_daily.csv",
+    "bytes": 8229,
+    "sha256": "064dde86542bad0e442efd38a02ed7a01d26a864d92884c2c593cda9cf09450d"
+  },
+  {
+    "path": "data_r06/mobility/divvy_daily_study.csv",
+    "bytes": 15890,
+    "sha256": "e8659378429424b13270c692d5ea27d9dbd7ee3c07a2e1b7b366a235ad89095f"
+  },
+  {
+    "path": "data_r06/mobility/indego_daily_study.csv",
+    "bytes": 23815,
+    "sha256": "a97d5f06639b6a3595c30c6c56066759716d6afbd981ad7d4d1ab3f904f7078a"
+  },
+  {
+    "path": "data_r06/mobility/nyc_2022_daily.csv",
+    "bytes": 8315,
+    "sha256": "40b0151b61c28595b4b903a084ec230b95f855badd331eab451fe8fb76e58b22"
+  },
+  {
+    "path": "data_r06/mobility/nyc_2023_daily.csv",
+    "bytes": 8392,
+    "sha256": "8b7a21836bba9d8e442e0242f50062c3398540a8e4673fa459b807d1a071f2ea"
+  }
+]
