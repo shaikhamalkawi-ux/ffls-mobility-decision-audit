@@ -1,4 +1,6 @@
-# Fully fuzzy linear inversion and cost-aware decision certificates
+# From Fuzzy Inversion to Sharp Decision Certificates: Mobility and Power-Grid Balancing
+The eight-page R08 conference edition preserves the frozen R07 results without refitting. [Technical notes and aggregate evidence](R08/Technical_Notes.md) replace a separate conference supplement.
+
 R07 (26 December 2026) adds an exact finite-action minimax-regret certificate and new actual GB balancing evidence from NESO/Elexon. Prior releases and their files remain in Git history. Earlier results were not rerun.
 
 - [R07 methods, reproduction and limitations](R07/README.md)
