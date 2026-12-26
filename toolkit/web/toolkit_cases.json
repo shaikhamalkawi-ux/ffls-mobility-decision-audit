@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Manufacturing \u2014 target component share",
+    "domain": "Manufacturing",
+    "labels": [
+      "Component A",
+      "Component B",
+      "Component C"
+    ],
+    "lower": [
+      2,
+      2,
+      1
+    ],
+    "upper": [
+      9,
+      9,
+      3
+    ],
+    "total": [
+      11,
+      14
+    ],
+    "prefix_total": 8,
+    "prefix": [
+      6,
+      1,
+      1
+    ],
+    "target": 0,
+    "threshold": 0.4,
+    "query_order": [
+      0,
+      1
+    ]
+  },
+  {
+    "name": "Water \u2014 reclaimed-water share",
+    "domain": "Water management",
+    "labels": [
+      "Reclaimed",
+      "Fresh",
+      "Other"
+    ],
+    "lower": [
+      2,
+      3,
+      1
+    ],
+    "upper": [
+      6,
+      10,
+      5
+    ],
+    "total": [
+      12,
+      16
+    ],
+    "prefix_total": 9,
+    "prefix": [
+      1,
+      7,
+      1
+    ],
+    "target": 0,
+    "threshold": 0.45,
+    "query_order": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "name": "Logistics \u2014 zone A delivery share",
+    "domain": "Logistics",
+    "labels": [
+      "Zone A",
+      "Zone B",
+      "Zone C",
+      "Zone D"
+    ],
+    "lower": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "upper": [
+      9,
+      8,
+      6,
+      5
+    ],
+    "total": [
+      14,
+      18
+    ],
+    "prefix_total": 10,
+    "prefix": [
+      8,
+      1,
+      1,
+      0
+    ],
+    "target": 0,
+    "threshold": 0.4,
+    "query_order": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "name": "Telecommunications \u2014 traffic class share",
+    "domain": "Telecommunications",
+    "labels": [
+      "Class A",
+      "Class B",
+      "Class C"
+    ],
+    "lower": [
+      1,
+      2,
+      1
+    ],
+    "upper": [
+      8,
+      8,
+      8
+    ],
+    "total": [
+      12,
+      17
+    ],
+    "prefix_total": 9,
+    "prefix": [
+      2,
+      4,
+      3
+    ],
+    "target": 0,
+    "threshold": 0.4,
+    "query_order": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "name": "Materials sorting \u2014 target stream share",
+    "domain": "Materials recovery",
+    "labels": [
+      "Target",
+      "Other"
+    ],
+    "lower": [
+      7,
+      1
+    ],
+    "upper": [
+      9,
+      3
+    ],
+    "total": [
+      9,
+      12
+    ],
+    "prefix_total": 4,
+    "prefix": [
+      3,
+      1
+    ],
+    "target": 0,
+    "threshold": 0.55,
+    "query_order": [
+      0
+    ]
+  },
+  {
+    "name": "Inventory \u2014 incompatible class measurement",
+    "domain": "Inventory (infeasible measurement)",
+    "labels": [
+      "Class A",
+      "Class B"
+    ],
+    "lower": [
+      1,
+      1
+    ],
+    "upper": [
+      4,
+      9
+    ],
+    "total": [
+      10,
+      13
+    ],
+    "prefix_total": 7,
+    "prefix": [
+      6,
+      1
+    ],
+    "target": 0,
+    "threshold": 0.4,
+    "query_order": [
+      0,
+      1
+    ]
+  }
+]
