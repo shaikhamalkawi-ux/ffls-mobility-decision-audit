@@ -1,0 +1,8 @@
+{
+  "real_lp_endpoints": 336,
+  "max_endpoint_diff": 2.220446049250313e-16,
+  "nesting_checks": 68220,
+  "nonempty_to_empty": 18,
+  "score_containment_checks": 45233,
+  "oracle_order_checks": 414
+}
