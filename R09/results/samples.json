@@ -1,0 +1,112 @@
+[
+  {
+    "case": "GB",
+    "domain": "energy",
+    "fit": 730,
+    "cal": 365,
+    "test": 731,
+    "class_count": 3,
+    "target": 0.4,
+    "first_test": "2024-01-01",
+    "last_test": "2025-12-31"
+  },
+  {
+    "case": "FR",
+    "domain": "energy",
+    "fit": 726,
+    "cal": 363,
+    "test": 726,
+    "class_count": 3,
+    "target": 0.4,
+    "first_test": "2024-01-01",
+    "last_test": "2025-12-30"
+  },
+  {
+    "case": "GB-2026",
+    "domain": "energy",
+    "fit": 730,
+    "cal": 365,
+    "test": 358,
+    "class_count": 3,
+    "target": 0.4,
+    "first_test": "2026-01-01",
+    "last_test": "2026-12-24"
+  },
+  {
+    "case": "DC",
+    "domain": "mobility",
+    "fit": 26,
+    "cal": 25,
+    "test": 52,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2012-01-02",
+    "last_test": "2012-12-24"
+  },
+  {
+    "case": "Chicago-old",
+    "domain": "mobility",
+    "fit": 26,
+    "cal": 26,
+    "test": 51,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2019-01-07",
+    "last_test": "2019-12-23"
+  },
+  {
+    "case": "Boston-old",
+    "domain": "mobility",
+    "fit": 26,
+    "cal": 25,
+    "test": 52,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2017-01-02",
+    "last_test": "2017-12-25"
+  },
+  {
+    "case": "NYC",
+    "domain": "mobility",
+    "fit": 26,
+    "cal": 25,
+    "test": 52,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2023-01-02",
+    "last_test": "2023-12-25"
+  },
+  {
+    "case": "Philadelphia",
+    "domain": "mobility",
+    "fit": 52,
+    "cal": 52,
+    "test": 51,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2025-01-06",
+    "last_test": "2025-12-22"
+  },
+  {
+    "case": "Chicago-2025",
+    "domain": "mobility",
+    "fit": 26,
+    "cal": 26,
+    "test": 51,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2025-01-06",
+    "last_test": "2025-12-22"
+  },
+  {
+    "case": "Boston-2025",
+    "domain": "mobility",
+    "fit": 26,
+    "cal": 26,
+    "test": 51,
+    "class_count": 2,
+    "target": 0.75,
+    "first_test": "2025-01-06",
+    "last_test": "2025-12-22"
+  }
+]
