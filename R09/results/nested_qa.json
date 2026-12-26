@@ -1,0 +1,6 @@
+{
+  "nesting_checks": 15960,
+  "joint_containment_checks": 19941,
+  "nested_vs_stage_checks": 24533,
+  "nonempty_to_empty": 127
+}
