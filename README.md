@@ -1,3 +1,9 @@
+# FFLS Information Sufficiency Frontier
+
+**Reusable toolkit v1.0.0 (27 December 2026)** — [Live cross-domain calculator](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/toolkit.html) · [Python API and synthetic benchmark](toolkit/README.md) · [Citation metadata](CITATION.cff) · [Historical exact-input adapter](toolkit/historical_baseline/README.md). Six synthetic non-energy examples, 48 independent LP subset checks, 90 feasible endpoint comparisons, 3 infeasible cases, and 20 Python/browser trace stages. No historical experiment has been rerun; the R09 conference PDF and results remain unchanged. Code and synthetic examples are CC0; historical data terms remain unchanged.
+
+---
+
 # When Is Information Sufficient? Sharp Fuzzy Decision Certificates under Partial Observations
 
 **R09 (27 December 2026)** adds the partial-prefix theorem, fixed-support frontier, exploratory nested joint experiment, and public aggregate evidence: [R09 reproducibility package](R09/README.md), [interactive app](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/). Previous R08/R07 records remain below.
