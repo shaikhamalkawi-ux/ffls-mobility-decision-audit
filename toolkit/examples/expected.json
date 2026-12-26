@@ -1,0 +1,290 @@
+[
+  {
+    "name": "Manufacturing \u2014 target component share",
+    "stages": [
+      {
+        "stage": 0,
+        "queried": [],
+        "observed": {},
+        "lower": 0.14285714285714285,
+        "upper": 0.75,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 1,
+        "queried": [
+          0
+        ],
+        "observed": {
+          "0": 6
+        },
+        "lower": 0.42857142857142855,
+        "upper": 0.75,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 2,
+        "queried": [
+          0,
+          1
+        ],
+        "observed": {
+          "0": 6,
+          "1": 1
+        },
+        "lower": 0.42857142857142855,
+        "upper": 0.75,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      }
+    ]
+  },
+  {
+    "name": "Water \u2014 reclaimed-water share",
+    "stages": [
+      {
+        "stage": 0,
+        "queried": [],
+        "observed": {},
+        "lower": 0.125,
+        "upper": 0.5,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 1,
+        "queried": [
+          1
+        ],
+        "observed": {
+          "1": 7
+        },
+        "lower": 0.125,
+        "upper": 0.42857142857142855,
+        "decision": "below",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 2,
+        "queried": [
+          1,
+          2
+        ],
+        "observed": {
+          "1": 7,
+          "2": 1
+        },
+        "lower": 0.125,
+        "upper": 0.42857142857142855,
+        "decision": "below",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 3,
+        "queried": [
+          1,
+          2,
+          0
+        ],
+        "observed": {
+          "1": 7,
+          "2": 1,
+          "0": 1
+        },
+        "lower": 0.125,
+        "upper": 0.42857142857142855,
+        "decision": "below",
+        "reason": "conditional on feasible support"
+      }
+    ]
+  },
+  {
+    "name": "Logistics \u2014 zone A delivery share",
+    "stages": [
+      {
+        "stage": 0,
+        "queried": [],
+        "observed": {},
+        "lower": 0.05555555555555555,
+        "upper": 0.6428571428571428,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 1,
+        "queried": [
+          0
+        ],
+        "observed": {
+          "0": 8
+        },
+        "lower": 0.4444444444444444,
+        "upper": 0.6428571428571428,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 2,
+        "queried": [
+          0,
+          1
+        ],
+        "observed": {
+          "0": 8,
+          "1": 1
+        },
+        "lower": 0.4444444444444444,
+        "upper": 0.6428571428571428,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 3,
+        "queried": [
+          0,
+          1,
+          2
+        ],
+        "observed": {
+          "0": 8,
+          "1": 1,
+          "2": 1
+        },
+        "lower": 0.4444444444444444,
+        "upper": 0.6428571428571428,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      }
+    ]
+  },
+  {
+    "name": "Telecommunications \u2014 traffic class share",
+    "stages": [
+      {
+        "stage": 0,
+        "queried": [],
+        "observed": {},
+        "lower": 0.05882352941176472,
+        "upper": 0.6666666666666666,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 1,
+        "queried": [
+          1
+        ],
+        "observed": {
+          "1": 4
+        },
+        "lower": 0.05882352941176472,
+        "upper": 0.6153846153846154,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 2,
+        "queried": [
+          1,
+          2
+        ],
+        "observed": {
+          "1": 4,
+          "2": 3
+        },
+        "lower": 0.11764705882352944,
+        "upper": 0.5333333333333333,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 3,
+        "queried": [
+          1,
+          2,
+          0
+        ],
+        "observed": {
+          "1": 4,
+          "2": 3,
+          "0": 2
+        },
+        "lower": 0.11764705882352941,
+        "upper": 0.5333333333333333,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      }
+    ]
+  },
+  {
+    "name": "Materials sorting \u2014 target stream share",
+    "stages": [
+      {
+        "stage": 0,
+        "queried": [],
+        "observed": {},
+        "lower": 0.7000000000000001,
+        "upper": 0.8999999999999999,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 1,
+        "queried": [
+          0
+        ],
+        "observed": {
+          "0": 3
+        },
+        "lower": 0.7000000000000001,
+        "upper": 0.8999999999999999,
+        "decision": "above",
+        "reason": "conditional on feasible support"
+      }
+    ]
+  },
+  {
+    "name": "Inventory \u2014 incompatible class measurement",
+    "stages": [
+      {
+        "stage": 0,
+        "queried": [],
+        "observed": {},
+        "lower": 0.10000000000000009,
+        "upper": 0.4,
+        "decision": "defer",
+        "reason": "conditional on feasible support"
+      },
+      {
+        "stage": 1,
+        "queried": [
+          0
+        ],
+        "observed": {
+          "0": 6
+        },
+        "lower": null,
+        "upper": null,
+        "decision": "infeasible",
+        "reason": "observed class exceeds its upper bound"
+      },
+      {
+        "stage": 2,
+        "queried": [
+          0,
+          1
+        ],
+        "observed": {
+          "0": 6,
+          "1": 1
+        },
+        "lower": null,
+        "upper": null,
+        "decision": "infeasible",
+        "reason": "observed class exceeds its upper bound"
+      }
+    ]
+  }
+]
