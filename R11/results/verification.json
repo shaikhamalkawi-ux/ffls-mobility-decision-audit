@@ -1,0 +1,31 @@
+{
+  "extraction": {
+    "R10": {
+      "archive_rows_verified": 8,
+      "independent_lp_endpoints": 12,
+      "max_lp_endpoint_error": 1.1102230246251565e-16,
+      "max_archived_width_error": 5.551115123125783e-17
+    },
+    "R11_new_case": {
+      "archive_rows_verified": 7,
+      "independent_lp_endpoints": 8,
+      "max_lp_endpoint_error": 1.1102230246251565e-16,
+      "max_archived_width_error": 1.1102230246251565e-16
+    }
+  },
+  "python_replay": {
+    "cases": 3,
+    "endpoint_comparisons": 20,
+    "max_endpoint_error": 1.1102230246251565e-16,
+    "passed": true
+  },
+  "table_calculator_tests": {
+    "historical_cases": 3,
+    "certificates": 10,
+    "endpoint_comparisons": 20,
+    "max_endpoint_error": 1.1102230246251565e-16,
+    "validation_and_csv_checks": 11,
+    "passed": true
+  },
+  "R10_two_cases_preserved_exactly": true
+}
