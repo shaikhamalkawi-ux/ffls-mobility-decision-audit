@@ -1,0 +1,205 @@
+{
+  "version": "R10",
+  "provenance": "Two retrospective, illustrative decisions from R09; no new test periods, tuning or performance claims. Source records not redistributed. Mass bounds normalized by observed prefix total W.",
+  "cases": [
+    {
+      "id": "GB",
+      "domain": "Electricity generation",
+      "source": "NESO Historic GB Generation Mix",
+      "source_url": "https://www.neso.energy/data-portal/historic-generation-mix",
+      "start_date": "2024-01-01",
+      "end_date": "2024-01-01",
+      "cutoff": "12:00 UTC",
+      "classes": [
+        "Solar",
+        "Wind",
+        "Gas"
+      ],
+      "target_index": 1,
+      "target": "Wind",
+      "unit": "MWh",
+      "threshold": 0.4,
+      "nominal_level": 0.9,
+      "prefix_total": 212237.0,
+      "queried_target_prefix": 170363.5,
+      "actual_total": 441509.0,
+      "actual_target": 325681.0,
+      "actual_share": 0.7376542720533443,
+      "stages": [
+        {
+          "query_count": 0,
+          "known_prefix_ratios": {},
+          "lower": [
+            0.0,
+            0.3955601998620648,
+            0.0
+          ],
+          "upper": [
+            0.16592310671970442,
+            2.7356347880726557,
+            1.6270701985463063
+          ],
+          "total": [
+            1.7705520632553093,
+            2.3614609623400766
+          ],
+          "interval": [
+            0.18074047490052858,
+            1.0
+          ],
+          "action": "defer"
+        },
+        {
+          "query_count": 1,
+          "known_prefix_ratios": {
+            "1": 0.8027040525450322
+          },
+          "lower": [
+            0.0,
+            1.2288341630547546,
+            0.06314745398282984
+          ],
+          "upper": [
+            0.16592310671970442,
+            2.1682663502388317,
+            0.8473260255346298
+          ],
+          "total": [
+            1.9084646058548873,
+            2.3614609623400766
+          ],
+          "interval": [
+            0.5480769450562942,
+            0.9164517429670069
+          ],
+          "action": "above"
+        }
+      ],
+      "fixed_after_query": {
+        "lower": [
+          0.0,
+          0.5449151139680721,
+          0.0
+        ],
+        "upper": [
+          0.1462857285768416,
+          2.5862798739666486,
+          1.4817095753023843
+        ],
+        "total": [
+          1.8082667362456122,
+          2.323746289349774
+        ],
+        "known_prefix_ratios": {
+          "1": 0.8027040525450322
+        },
+        "interval": [
+          0.3454353240816334,
+          0.9150957450220718
+        ],
+        "action": "defer"
+      },
+      "selection": "First chronologically certified at query 1 in the named R09 cohort; selected without filtering realized correctness.",
+      "joint_score_le_rank": true
+    },
+    {
+      "id": "Chicago-2025",
+      "domain": "Bike sharing",
+      "source": "Divvy System Data",
+      "source_url": "https://divvybikes.com/system-data",
+      "start_date": "2025-05-12",
+      "end_date": "2025-05-18",
+      "cutoff": "End of Friday (first five days of week)",
+      "classes": [
+        "Casual/customer",
+        "Subscriber/member"
+      ],
+      "target_index": 1,
+      "target": "Subscriber/member",
+      "unit": "rides",
+      "threshold": 0.75,
+      "nominal_level": 0.9,
+      "prefix_total": 100861.0,
+      "queried_target_prefix": 66495.0,
+      "actual_total": 137203.0,
+      "actual_target": 85274.0,
+      "actual_share": 0.6215170222225461,
+      "stages": [
+        {
+          "query_count": 0,
+          "known_prefix_ratios": {},
+          "lower": [
+            0.09592830327557167,
+            0.7664073449655705
+          ],
+          "upper": [
+            0.728633772989173,
+            1.1797990926297346
+          ],
+          "total": [
+            1.1323650930274807,
+            1.638403420832569
+          ],
+          "interval": [
+            0.5126329542120128,
+            0.9248050143130326
+          ],
+          "action": "defer"
+        },
+        {
+          "query_count": 1,
+          "known_prefix_ratios": {
+            "1": 0.6592736538404339
+          },
+          "lower": [
+            0.32718342837843606,
+            0.7722631750245765
+          ],
+          "upper": [
+            0.669710114327849,
+            1.0016117961291882
+          ],
+          "total": [
+            1.132365093027481,
+            1.638403420832569
+          ],
+          "interval": [
+            0.5355599723843647,
+            0.7461695116711721
+          ],
+          "action": "below"
+        }
+      ],
+      "fixed_after_query": {
+        "lower": [
+          0.09592830327557167,
+          0.7664073449655705
+        ],
+        "upper": [
+          0.728633772989173,
+          1.1797990926297346
+        ],
+        "total": [
+          1.1323650930274807,
+          1.638403420832569
+        ],
+        "known_prefix_ratios": {
+          "1": 0.6592736538404339
+        },
+        "interval": [
+          0.5126329542120128,
+          0.775915392490332
+        ],
+        "action": "defer"
+      },
+      "selection": "First chronologically certified at query 1 in the named R09 cohort; selected without filtering realized correctness.",
+      "joint_score_le_rank": true
+    }
+  ],
+  "qa": {
+    "archive_rows_verified": 8,
+    "independent_lp_endpoints": 12,
+    "max_lp_endpoint_error": 1.1102230246251565e-16,
+    "max_archived_width_error": 5.551115123125783e-17
+  }
+}
