@@ -1,0 +1,83 @@
+{
+  "purpose": "Exact input fingerprints for the R11 historical deferral extraction. Private inputs are not distributed.",
+  "files": [
+    {
+      "archive": "R07",
+      "path": "code/certificate.py",
+      "bytes": 4430,
+      "sha256": "9ad391291f1963966ad4c06aa740d76ddcc5e1c8dfff59e297d7ab0f42930335"
+    },
+    {
+      "archive": "R07",
+      "path": "code/run_r06.py",
+      "bytes": 9526,
+      "sha256": "424b37d961323190ca1bd9675e025633009d5fbb4c5b42a8f6999fe982497ba8"
+    },
+    {
+      "archive": "R07",
+      "path": "code/run_labelled.py",
+      "bytes": 5324,
+      "sha256": "10f338dd934db2d0da2887cfff0bd329d906cca0a0c92e35b3b7f4e3ce02412f"
+    },
+    {
+      "archive": "R07",
+      "path": "results/r06_temporal_metadata.json",
+      "bytes": 3188,
+      "sha256": "62fe1d82d12089df89e64b29ac948719909fc9b6f8e1b8b44dc83290afd3370f"
+    },
+    {
+      "archive": "R07",
+      "path": "data_r06/GB_hourly.csv",
+      "bytes": 1481426,
+      "sha256": "78f1e60f83f4efd806f94c48ee94060d39c49986a13a89b9cf69a53b9aa6f9a5"
+    },
+    {
+      "archive": "R07",
+      "path": "data_r06/GB_2026_hourly.csv",
+      "bytes": 291086,
+      "sha256": "588b1f03b973f59d317f561d51bb4f9cdfb6afabdf582afad7eecd8a95d7bbf3"
+    },
+    {
+      "archive": "R09",
+      "path": "code/run_r09.py",
+      "bytes": 9152,
+      "sha256": "6a2bb5c80c4c4ea959f33499e3e2164bd25d67d0d9a6a2beca2119b911a28f94"
+    },
+    {
+      "archive": "R09",
+      "path": "code/information_frontier.py",
+      "bytes": 2702,
+      "sha256": "6c6f5d6e05fa1bf276172f8805d18b2e3fcef65e450732cb6a4052106882918a"
+    },
+    {
+      "archive": "R09",
+      "path": "code/run_nested.py",
+      "bytes": 5503,
+      "sha256": "78c0ede6230e8cb56ed482fa1ec803dc420967bd0374d986c68ba6a512cdd969"
+    },
+    {
+      "archive": "R09",
+      "path": "results/nested_policy_rows.csv.gz",
+      "bytes": 255630,
+      "sha256": "d54aac89c33e5af378946eaaa912b831bb6b791d8cde96d64db8e0ccdaca18f3"
+    },
+    {
+      "archive": "R09",
+      "path": "results/nested_stage_rows.csv.gz",
+      "bytes": 416981,
+      "sha256": "0238cca5209257d3f7acba9418b6a6c317f716749fd215305be19d5ed07c7a22"
+    },
+    {
+      "archive": "R09",
+      "path": "results/stage_rows.csv.gz",
+      "bytes": 678902,
+      "sha256": "15c3c33651e3f66674f99157b889f1ccbbaf2976c1f4a83bb2bd92d4863b56b4"
+    },
+    {
+      "archive": "R10",
+      "path": "results/r10_cases.json",
+      "bytes": 5418,
+      "sha256": "c051f7240820b418216d2a90028425c4e8ceebaf9e178c734602d01168d71f75"
+    }
+  ]
+}
