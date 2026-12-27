@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two real decision walkthroughs | FFLS</title>
+<style>
+:root{--ink:#142f38;--muted:#506773;--teal:#08776a;--bg:#eff4f4;--line:#d4e0e2;--amber:#955b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{background:#153f48;padding:30px max(18px,calc((100vw - 1000px)/2));color:white}header h1{margin:12px 0 7px;font-size:clamp(24px,4vw,39px);line-height:1.15}header p{margin:0;max-width:780px}header a{color:#d7f7ee;white-space:nowrap}
+main{max-width:1040px;margin:auto;padding:22px 20px 40px}section{background:white;padding:22px;margin-bottom:16px;border:1px solid var(--line);border-radius:13px}h2{font-size:23px;margin:0 0 11px;line-height:1.3}h3{font-size:17px;margin:0 0 7px}.selector{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}label{display:block;font-weight:650;font-size:14px}select,button{font:inherit;min-height:44px;border-radius:7px}select{padding:7px;border:1px solid #96adb1;background:white;color:var(--ink)}button{background:var(--teal);color:white;border:1px solid var(--teal);padding:9px 15px;font-weight:650;cursor:pointer}button.secondary{background:white;color:var(--teal)}button:disabled{opacity:.45;cursor:default}select:focus,button:focus,a:focus{outline:3px solid #20ad97;outline-offset:3px}.muted,.note{color:var(--muted);font-size:14px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.fact{background:#eff6f5;border-radius:9px;padding:12px}.fact span{display:block;color:var(--muted);font-size:13px}.fact strong{font-size:20px;font-variant-numeric:tabular-nums}.question{font-size:20px;font-weight:650;margin:16px 0 8px}.result{background:#f4f8f7;border-radius:10px;padding:16px;margin:12px 0}.status{display:inline-block;font-weight:700;color:var(--amber);background:#fff3d9;border-radius:6px;padding:4px 9px}.status.issued{background:#dff4e8;color:#135a36}.bounds{font-weight:750;font-size:clamp(25px,4vw,35px);margin:8px 0}.track{height:23px;border-radius:5px;background:#dce6e6;position:relative;margin:18px 0 8px}.interval{position:absolute;background:var(--teal);height:100%;border-radius:5px}.threshold{position:absolute;top:-6px;bottom:-6px;background:#b66813;width:3px;z-index:2}.truth{position:absolute;top:-3px;bottom:-3px;background:#18324a;width:3px;border:1px solid white;z-index:3}.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}.legend{display:flex;gap:15px;flex-wrap:wrap;margin:8px 0 0;font-size:14px}.legend i{display:inline-block;vertical-align:middle;width:15px;height:6px;background:var(--teal);margin-right:5px}.legend i.threshold-key{height:15px;width:3px;background:#b66813}.legend i.truth-key{height:15px;width:3px;background:#18324a}.controls{display:flex;gap:9px;flex-wrap:wrap}.comparison{border-left:3px solid #9e681f;background:#fff7e9;padding:12px;margin-top:12px}.verified{border-left:3px solid var(--teal);background:#eaf6f0;padding:12px;margin-top:12px}a{color:#086b60}footer{font-size:13px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:600px){main{padding:12px}section{padding:15px}.facts{grid-template-columns:1fr}.selector{align-items:stretch}select{width:100%}}
+</style></head><body>
+<header>
+<p><a href="index.html">Research dashboard</a> · <a href="toolkit.html">Reusable calculator</a></p>
+<h1>When is the information sufficient?</h1>
+<p>Walk through two real, dated decisions from the conference study. No equations needed.</p>
+</header>
+<main>
+<section aria-label="Real historical cases">
+<div class="selector"><div><label for="case">Choose a real case</label><select id="case" disabled><option>Loading…</option></select></div><button id="reset" class="secondary" disabled>Restart case</button></div>
+<p class="note" id="source"></p><div id="error" role="alert"></div>
+<div id="content" hidden>
+<div class="question" id="question"></div>
+<p id="context"></p>
+<div class="facts"><div class="fact"><span id="prefixLabel">Observed total</span><strong id="prefix"></strong></div><div class="fact"><span>Decision threshold</span><strong id="thresholdValue"></strong></div></div>
+<div class="result" aria-live="polite">
+<h3 id="stageTitle"></h3><span class="status" id="status"></span>
+<div class="bounds" id="bounds"></div>
+<div class="track" aria-hidden="true"><div class="interval" id="interval"></div><div class="threshold" id="thresholdLine"></div><div class="truth" id="truthLine" hidden></div></div>
+<div class="scale"><span>0%</span><span>100%</span></div>
+<div class="legend"><span><i></i>Feasible share</span><span><i class="threshold-key"></i>Decision threshold</span><span id="truthLegend" hidden><i class="truth-key"></i>Observed final share</span></div>
+<p id="explain"></p>
+</div>
+<div class="controls"><button id="reveal">Reveal the additional measurement</button><button id="actual" class="secondary" disabled>Check the actual outcome</button></div>
+<div id="comparison" class="comparison" hidden></div><div id="verification" class="verified" hidden></div>
+</div></section>
+<section><h2>What does this show?</h2><p>Both cases initially cross the threshold. A real extra measurement plus a stage-updated forecast yields a definite direction. The fixed-support comparator still defers, so a measurement alone is not the whole story.</p><p class="note">The dates are the first chronological one-query certificates in the chosen GB and Chicago-2025 cohorts, from R09's static, jointly calibrated 90% nominal arm. They were selected retrospectively for instruction, not to estimate accuracy. The mathematical certificate is conditional on the unknown true mass belonging to the support. The records are historical/revised, not a timestamped deployment trial. No actual operational decision or cost saving is claimed.</p><p><a href="r10_cases.json">Download two derived aggregate case inputs (JSON)</a> · <a href="https://github.com/shaikhamalkawi-ux/ffls-mobility-decision-audit/tree/main/R10">Reproduce the examples in Python</a></p></section>
+<footer>R10 · NESO data: Supported by National Energy SO Open Data (NESO Open Data Licence). Chicago data: Divvy System Data. The underlying trip and hourly records are not redistributed.</footer>
+</main>
+<script src="frontier.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+let data=null,c=null,step=0,showTruth=false;
+const num=x=>x.toLocaleString("en-US",{maximumFractionDigits:1});
+const pct=x=>(100*x).toFixed(1)+"%";
+const fmt=r=>(Math.floor(r.lower*1000+1e-10)/10).toFixed(1)+"% – "+(Math.ceil(r.upper*1000-1e-10)/10).toFixed(1)+"%";
+function calc(s){
+ const r=FFLSFrontier.certificate(s.lower,s.upper,s.total,1,s.known_prefix_ratios,c.target_index,c.threshold);
+ if(r.lower===null||Math.max(Math.abs(r.lower-s.interval[0]),Math.abs(r.upper-s.interval[1]))>1e-10||r.decision!==s.action)throw Error("Case evidence failed its numerical consistency check.");
+ return r;
+}
+function start(){
+ c=data.cases[Number($("case").value)];step=0;showTruth=false;render();
+}
+function render(){
+ let s=c.stages[step],r=calc(s),fixed=calc(c.fixed_after_query),energy=c.id==="GB";
+ $("prefixLabel").textContent=energy?"Generation known by noon":"Rides known by Friday";
+ $("prefix").textContent=num(c.prefix_total)+" "+c.unit;
+ $("thresholdValue").textContent=pct(c.threshold);
+ $("question").textContent=energy?"Will wind account for at least 40% of the day's selected generation?":"Will members account for at least 75% of the week's rides?";
+ $("context").textContent=energy?"Great Britain • "+c.start_date+" • Solar, wind and gas only; cutoff 12:00 UTC.":"Chicago • "+c.start_date+" to "+c.end_date+" • Member and casual rides; cutoff end of Friday.";
+ $("source").replaceChildren(document.createTextNode("Source: "));let link=document.createElement("a");link.href=c.source_url;link.textContent=c.source;$("source").append(link);
+ $("stageTitle").textContent=step?"After one additional measurement and forecast update":"Before the additional measurement";
+ $("status").textContent=r.decision==="defer"?"Defer: information insufficient":r.decision==="above"?"Certify above threshold":"Certify below threshold";
+ $("status").classList.toggle("issued",r.decision!=="defer");$("bounds").textContent=fmt(r);
+ $("interval").style.left=(r.lower*100)+"%";$("interval").style.width=((r.upper-r.lower)*100)+"%";
+ $("thresholdLine").style.left=(c.threshold*100)+"%";
+ $("explain").textContent=step?(energy?"The revealed morning wind mass is ":"The revealed member rides through Friday total ")+num(c.queried_target_prefix)+" "+c.unit+". With the updated nested support, all feasible shares are "+(r.decision==="above"?"above":"below")+" "+pct(c.threshold)+". Stop on this path.":"The interval includes outcomes on both sides of the threshold. Do not issue a direction yet.";
+ $("reveal").disabled=step===1;$("actual").disabled=step===0||showTruth;
+ $("comparison").hidden=step===0;
+ $("comparison").textContent="Same measurement, fixed forecast: "+fmt(fixed)+"; "+fixed.decision+". The updated forecast is essential to this case's certificate.";
+ $("verification").hidden=!showTruth;$("truthLine").hidden=!showTruth;$("truthLegend").hidden=!showTruth;
+ $("truthLine").style.left=c.actual_share*100+"%";
+ $("verification").textContent="Observed final share: "+num(c.actual_target)+" / "+num(c.actual_total)+" "+c.unit+" = "+pct(c.actual_share)+". It is contained in the certified interval and agrees with the issued direction for this historical case.";
+}
+$("case").onchange=start;$("reset").onclick=start;$("reveal").onclick=()=>{step=1;render()};$("actual").onclick=()=>{showTruth=true;render()};
+fetch("r10_cases.json").then(r=>{if(!r.ok)throw Error("Case file unavailable");return r.json()}).then(d=>{data=d;$("case").replaceChildren();for(const [i,c] of d.cases.entries()){const o=document.createElement("option");o.value=i;o.textContent=c.id==="GB"?"GB electricity — 1 January 2024":"Chicago bike sharing — 12–18 May 2025";$("case").append(o)}$("case").disabled=false;$("reset").disabled=false;start();$("content").hidden=false}).catch(e=>{$("error").textContent=e.message});
+</script></body></html>
