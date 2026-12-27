@@ -1,5 +1,7 @@
 # FFLS Information Sufficiency Frontier
 
+**R11 (27 December 2026)** — [No-code table calculator](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/r11_practitioner.html) · [Three real decision walkthroughs](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/r11_cases.html) · [R11 code and replay](R11/README.md). R11 adds a real nonempty terminal deferral and a reusable table-based interface with CSV report and browser Print/Save PDF. No new evaluation periods or model changes; DOI deferred until acceptance.
+
 **R10 (27 December 2026)** — [two dated historical decision walkthroughs](R10/README.md) · [live cases](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/r10_cases.html). R09 evaluation and the immutable toolkit v1.0.0 reference commit are unchanged; R10 recovers two historical case certificates using the established models. No DOI before conference acceptance.
 
 **Reusable toolkit v1.0.0 (27 December 2026)** — [Live cross-domain calculator](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/toolkit.html) · [Python API and synthetic benchmark](toolkit/README.md) · [Citation metadata](CITATION.cff) · [Historical exact-input adapter](toolkit/historical_baseline/README.md). Six synthetic non-energy examples, 48 independent LP subset checks, 90 feasible endpoint comparisons, 3 infeasible cases, and 20 Python/browser trace stages. The R09 conference PDF and results remain unchanged. Code and synthetic examples are CC0; historical data terms remain unchanged.
