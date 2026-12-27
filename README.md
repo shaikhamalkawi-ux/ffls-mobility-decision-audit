@@ -1,6 +1,8 @@
 # FFLS Information Sufficiency Frontier
 
-**Reusable toolkit v1.0.0 (27 December 2026)** — [Live cross-domain calculator](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/toolkit.html) · [Python API and synthetic benchmark](toolkit/README.md) · [Citation metadata](CITATION.cff) · [Historical exact-input adapter](toolkit/historical_baseline/README.md). Six synthetic non-energy examples, 48 independent LP subset checks, 90 feasible endpoint comparisons, 3 infeasible cases, and 20 Python/browser trace stages. No historical experiment has been rerun; the R09 conference PDF and results remain unchanged. Code and synthetic examples are CC0; historical data terms remain unchanged.
+**R10 (27 December 2026)** — [two dated historical decision walkthroughs](R10/README.md) · [live cases](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/r10_cases.html). R09 evaluation and the immutable toolkit v1.0.0 reference commit are unchanged; R10 recovers two historical case certificates using the established models. No DOI before conference acceptance.
+
+**Reusable toolkit v1.0.0 (27 December 2026)** — [Live cross-domain calculator](https://shaikhamalkawi-ux.github.io/ffls-mobility-decision-audit/toolkit.html) · [Python API and synthetic benchmark](toolkit/README.md) · [Citation metadata](CITATION.cff) · [Historical exact-input adapter](toolkit/historical_baseline/README.md). Six synthetic non-energy examples, 48 independent LP subset checks, 90 feasible endpoint comparisons, 3 infeasible cases, and 20 Python/browser trace stages. The R09 conference PDF and results remain unchanged. Code and synthetic examples are CC0; historical data terms remain unchanged.
 
 ---
 
